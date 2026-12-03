@@ -62,7 +62,7 @@ function sampleFor(item) {
 }
 
 function CreativePreview({ item }) {
-  return <img className="cl-creative-artwork" src={`/images/creative-library/dayform/${item.id}.svg`} alt={`DAYFORM reusable bottle example in the ${item.title} creative format`} loading="lazy" decoding="async" />
+  return <img className="cl-creative-artwork" src={`/images/creative-library/dayform-final/${item.id}.webp`} alt={`DAYFORM reusable bottle example in the ${item.title} creative format`} loading="lazy" decoding="async" />
 }
 
 function CreativeCard({ item, onOpen }) {
