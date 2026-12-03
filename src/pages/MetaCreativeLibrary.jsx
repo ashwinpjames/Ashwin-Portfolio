@@ -30,32 +30,39 @@ const formats = [
 
 const categories = ['All formats', 'Comparison', 'Native & UGC', 'Proof', 'Education', 'Offer', 'Story', 'Product']
 
+const productSamples = {
+  comparison: ['THE USUAL WAY', 'Grab a cup when you need one.', 'A REUSABLE ROUTINE', 'Bring DAYFORM along.', 'Choose the carry that fits your day.'],
+  'iphone-notes': ['Note to self:', 'Pack the bottle before I leave.', 'One less thing to remember later.'],
+  'feature-callouts': ['Reusable form', 'Loop cap', 'Stainless steel body', 'Illustrative product details. Verify specifications before publishing.'],
+  'customer-review': ['“It fits the rhythm of my everyday.”', 'Illustrative sample only. Replace with an approved, real customer quote.'],
+  'stat-led': ['1 reusable bottle.', 'Many everyday moments.', 'Product idea only. Not a performance statistic.'],
+  'how-it-works': ['01  Fill before you go.', '02  Carry it your way.', '03  Refill when it suits.', 'Start with the routine that works for you.'],
+  'social-post': ['What is the one thing you always pack?', 'A bottle to bring along.', 'Explore the fictional DAYFORM product.'],
+  'benefit-carousel': ['01 / Meet the DAYFORM bottle.', '02 / For the commute.', '03 / And the next stop.', '04 / Choose the carry that fits your day.'],
+  offer: ['SAMPLE OFFER CONCEPT', 'Everyday starter set', 'Bottle + care guide', 'Illustrative offer. Confirm availability and terms before use.'],
+  'objection-answer': ['“Will I remember to bring it?”', 'Put it beside something you already take.', 'Keys. Work bag. The everyday essentials.', 'Start with the habit that works for you.'],
+  'process-before-after': ['BEFORE  Grab a cup in the moment.', 'AFTER  Bring a bottle in your bag.', 'A small process change for everyday carry.'],
+  'creator-demo': ['“What I pack for a regular workday.”', 'Show the bottle in a real routine.', 'Illustrative demo concept, not a customer endorsement.'],
+  'founder-story': ['“Good design starts with the moments we repeat.”', 'Fictional founder point of view for the DAYFORM brand.'],
+  'myth-reality': ['MYTH  A reusable bottle is only for the gym.', 'REALITY  Bring it where your day takes you.', 'Commute · desk · weekend'],
+  'decision-checklist': ['Before you choose, ask:', 'Does the size suit your day?', 'Is the lid easy for you to use?', 'Can you clean it comfortably?', 'Check the real product specifications.'],
+  'vertical-explainer': ['ONE SMALL THING', 'I pack for the day.', 'DAYFORM · SAMPLE REEL', '9:16 story / Reels concept'],
+  'faq-stack': ['Can I carry it to work?', 'Choose a shape and size that fit your routine.', 'What should I compare?', 'Lid, cleaning, size and what is included.', 'Example answers. Verify product details.'],
+  'product-hero': ['DAYFORM reusable bottle', 'Bring your own pace.', 'A simple everyday carry.', 'Meet DAYFORM.'],
+  'unboxing-demo': ['See what is included.', 'Bottle + packaging only.', 'A fictional product mockup. Verify the actual box contents.'],
+  listicle: ['3 everyday moments:', '01  The morning commute', '02  A long desk session', '03  A weekend out', 'Pack the carry that works for you.'],
+  'pov-hook': ['POV:', 'You found the one thing you nearly left at home.', 'That bottle by the door.', 'A small familiar moment.'],
+  'testimonial-montage': ['“It comes along on my commute.”', '“It stays by my desk.”', '“I pack it for the weekend.”', 'Sample lines only. Use real, permissioned customer clips.'],
+  'problem-solution': ['PROBLEM  Forgot the bottle again?', 'APPROACH  Keep it with your everyday bag.', 'NEXT STEP  Choose a place to keep it.', 'Fictional product story.'],
+  meme: ['ME: “I’ll remember it.” (I did not.)', 'ALSO ME: It is still waiting by the door.', 'Put the everyday carry where you will see it.', 'Relatable sample concept.']
+}
+
+function sampleFor(item) {
+  return productSamples[item.id] || item.copy
+}
+
 function CreativePreview({ item }) {
-  const visual = item.visual
-  if (visual === 'comparison') return <div className="cl-art-split"><div><small>THE USUAL WAY</small><b>Scattered<br/>updates</b><span>Unclear next step</span></div><div><small>A CLEARER WAY</small><b>One clear<br/>process</b><span>Written next steps</span></div></div>
-  if (visual === 'notes') return <div className="cl-note"><small>Notes · Today</small><strong>Note to self:</strong><p>Ask what happens after I enquire.</p><span>Before I decide.</span></div>
-  if (visual === 'features') return <div className="cl-feature-art"><div className="cl-product-shape"><i>BRAND<br/>DETAIL</i></div><span>• Named contact</span><span>Written steps →</span></div>
-  if (visual === 'review') return <div className="cl-review-art"><div className="cl-stars">★★★★★</div><strong>“I knew what would happen at each step.”</strong><small>APPROVED CUSTOMER QUOTE</small></div>
-  if (visual === 'stat') return <div className="cl-stat-art"><strong>3 steps</strong><span>to understand the process</span><small>ADD A VERIFIED SOURCE</small></div>
-  if (visual === 'steps') return <div className="cl-steps-art"><div><b>01</b><span>Tell us what you need</span></div><i>→</i><div><b>02</b><span>Review options</span></div><i>→</i><div><b>03</b><span>Choose next step</span></div></div>
-  if (visual === 'social') return <div className="cl-post-art"><div><i/> brand <small>Sponsored · · ·</small></div><b>A question we hear often:</b><p>What should I compare before I choose?</p><span>Start with what is included.</span></div>
-  if (visual === 'carousel') return <div className="cl-carousel-art"><div><small>01 / 04</small><b>What matters<br/>when choosing?</b></div><div><small>02 / 04</small><b>Clear steps</b></div><div><small>03 / 04</small><b>Real support</b></div></div>
-  if (visual === 'offer') return <div className="cl-offer-art"><small>A CLEAR PLACE TO START</small><strong>Free first<br/>review</strong><span>Check eligibility</span></div>
-  if (visual === 'objection') return <div className="cl-objection-art"><small>A FAIR QUESTION</small><strong>“What if I am not ready?”</strong><span>Start with information. Decide when you are ready.</span></div>
-  if (visual === 'beforeafter') return <div className="cl-before-art"><div><small>BEFORE</small><b>Unclear<br/>process</b></div><div><small>AFTER</small><b>Clear next<br/>steps</b></div></div>
-  if (visual === 'creator') return <div className="cl-creator-art"><div className="cl-creator-person"><i/></div><span className="cl-play">▶</span><small>“Here is the step I wanted explained…”</small></div>
-  if (visual === 'founder') return <div className="cl-founder-art"><div className="cl-founder-person"/><span>BUILD THE PROCESS<br/>AROUND THE CUSTOMER.</span></div>
-  if (visual === 'myth') return <div className="cl-myth-art"><div><small>MYTH</small><b>One option fits everyone.</b></div><div><small>REALITY</small><b>It depends on your situation.</b></div></div>
-  if (visual === 'checklist') return <div className="cl-check-art"><strong>Before you choose</strong><span>□ What is included?</span><span>□ Who handles each step?</span><span>□ What costs may apply?</span></div>
-  if (visual === 'video') return <div className="cl-video-art"><div className="cl-video-person"/><span className="cl-play">▶</span><b>3 questions to ask</b><small>before you compare providers</small><i>SUBTITLES ON</i></div>
-  if (visual === 'faq') return <div className="cl-faq-art"><span>How do I know where to start?</span><b>Start with a review of your situation.</b><span>What happens next?</span></div>
-  if (visual === 'product') return <div className="cl-product-hero"><div className="cl-product-shape"><i>YOUR<br/>BRAND</i></div><b>One clear next step.</b></div>
-  if (visual === 'unbox') return <div className="cl-unbox-art"><div className="cl-box">OPEN<br/>ME</div><i>+</i><div className="cl-deliverable">THE<br/>REAL<br/>KIT</div><small>SHOW WHAT IS INCLUDED</small></div>
-  if (visual === 'listicle') return <div className="cl-list-art"><strong>3 signs your<br/>message needs clarity</strong><span>01  Offer takes too long to explain</span><span>02  First frame feels generic</span><span>03  CTA is unclear</span></div>
-  if (visual === 'pov') return <div className="cl-pov-art"><small>POV:</small><strong>Five tabs open.<br/>Still unsure what<br/>to compare.</strong><span>Here is a clearer way.</span></div>
-  if (visual === 'montage') return <div className="cl-montage-art"><div>“The steps<br/>were clear.”</div><div>“I knew who<br/>to contact.”</div><div>REAL CUSTOMER<br/>CLIPS</div></div>
-  if (visual === 'problem') return <div className="cl-problem-art"><div><small>PROBLEM</small><b>Too many<br/>unknowns</b></div><i>→</i><div><small>APPROACH</small><b>Clear next<br/>steps</b></div></div>
-  return <div className="cl-meme-art"><small>ME: ONE MORE COMPARISON TAB</small><strong>14 tabs open.<br/>Still unsure.</strong><span>Use this simple checklist →</span></div>
+  return <img className="cl-creative-artwork" src={`/images/creative-library/dayform/${item.id}.svg`} alt={`DAYFORM reusable bottle example in the ${item.title} creative format`} loading="lazy" decoding="async" />
 }
 
 function CreativeCard({ item, onOpen }) {
@@ -89,7 +96,7 @@ export default function CreativeLibrary() {
   async function copySample() {
     if (!selected) return
     try {
-      await navigator.clipboard.writeText(selected.copy.join('\n'))
+      await navigator.clipboard.writeText(sampleFor(selected).join('\n'))
       setCopied(true)
       window.setTimeout(() => setCopied(false), 1800)
     } catch {
@@ -120,13 +127,13 @@ export default function CreativeLibrary() {
     </section>
     <section className="cl-principle-strip"><div className="container"><span><b>Use the pattern.</b> Bring your own evidence.</span><span>HOOK → PROOF → VALUE → NEXT STEP</span></div></section>
     <section className="cl-library container" id="creative-formats">
-      <div className="cl-section-heading"><div><p className="cl-section-kicker">THE CREATIVE LIBRARY</p><h2>Different formats.<br/><span>Different jobs.</span></h2></div><p>Choose the format that helps your audience understand the message. Every sample below is fictional and designed as a starting point, not a performance claim.</p></div>
+      <div className="cl-section-heading"><div><p className="cl-section-kicker">THE CREATIVE LIBRARY</p><h2>Different formats.<br/><span>Different jobs.</span></h2></div><p>Choose the format that helps your audience understand the message. These fictional DAYFORM reusable bottle examples are starting points, not performance claims. Quotes, offers and product details are illustrative and must be verified before use.</p></div>
       <div className="cl-controls"><div className="cl-categories" role="group" aria-label="Filter creative formats">{categories.map((item) => <button type="button" key={item} className={category === item ? 'active' : ''} onClick={() => setCategory(item)}>{item}</button>)}</div><label className="cl-search"><span aria-hidden="true">⌕</span><input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search formats, angles or ideas…" aria-label="Search creative formats"/>{query && <button type="button" onClick={() => setQuery('')} aria-label="Clear search">×</button>}</label></div>
       <div className="cl-results" aria-live="polite"><span>{filtered.length} creative {filtered.length === 1 ? 'format' : 'formats'}</span><span>Choose a card for the breakdown and remix prompt</span></div>
       {filtered.length ? <div className="cl-grid">{filtered.map((item) => <CreativeCard key={item.id} item={item} onOpen={setSelected}/>)}</div> : <div className="cl-empty"><strong>No formats found</strong><p>Try another search or choose a different category.</p><button type="button" onClick={() => { setQuery(''); setCategory('All formats') }}>Show all formats</button></div>}
     </section>
     <section className="cl-workflow"><div className="container cl-workflow-inner"><div className="cl-workflow-copy"><p className="cl-section-kicker">A BETTER WAY TO USE A SWIPE FILE</p><h2>Borrow the pattern.<br/><span>Bring your own proof.</span></h2><p>Formats do not guarantee results. Use this page to turn an idea into a clear test, then judge it by qualified outcomes and what happens after the click.</p><a className="cl-secondary-button" href="https://www.facebook.com/business/inspiration" target="_blank" rel="noreferrer">Explore Meta Creative Inspiration →</a></div><div className="cl-workflow-steps"><article><b>01</b><div><h3>Pick the audience question</h3><p>What does this person need to understand at this stage?</p></div></article><article><b>02</b><div><h3>Choose a format</h3><p>Match the execution to the idea: compare, explain, demonstrate or prove.</p></div></article><article><b>03</b><div><h3>Make the evidence real</h3><p>Use verified features, approved reviews and accurate offer terms.</p></div></article><article><b>04</b><div><h3>Test the business outcome</h3><p>Track qualified leads, bookings or sales alongside cost and creative engagement.</p></div></article></div></div></section>
     <section className="cl-sources container"><div><p className="cl-section-kicker">SOURCES & ATTRIBUTION</p><h2>Study live ads. Build original work.</h2><p>These sample layouts and copy are original fictional examples. For third-party creatives, inspect the advertiser’s original placement and credit the brand or creator when discussing their work. Do not present a sample here as a real ad, customer quote or result.</p></div><div className="cl-source-links"><a href="https://www.facebook.com/ads/library/" target="_blank" rel="noreferrer"><span>Meta Ad Library</span><small>Search active and past ads →</small></a><a href="https://www.facebook.com/business/inspiration" target="_blank" rel="noreferrer"><span>Meta Creative Inspiration</span><small>Explore platform examples →</small></a><a href="https://www.facebook.com/business/ads" target="_blank" rel="noreferrer"><span>Meta for Business</span><small>Formats and ad guidance →</small></a></div></section>
-    {selected && <div className="cl-modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setSelected(null) }}><section className="cl-modal" role="dialog" aria-modal="true" aria-labelledby="cl-modal-title"><button className="cl-modal-close" type="button" aria-label="Close breakdown" onClick={() => setSelected(null)}>×</button><p className="cl-section-kicker">{selected.category.toUpperCase()} · {selected.intent.toUpperCase()}</p><h2 id="cl-modal-title">{selected.title}</h2><p className="cl-modal-summary">{selected.summary}</p><div className="cl-modal-preview"><CreativePreview item={selected}/></div><div className="cl-modal-columns"><div className="cl-modal-panel"><h3>Build the creative</h3><ul>{selected.build.map((step) => <li key={step}>{step}</li>)}</ul></div><div className="cl-modal-panel"><h3>What to test</h3><p>{selected.test}</p></div></div><div className="cl-sample-copy"><div><small>FICTIONAL SAMPLE COPY · ADAPT BEFORE USE</small><button type="button" onClick={copySample}>{copied ? 'Copied ✓' : 'Copy sample'}</button></div><p>{selected.copy.map((line, index) => <span key={index}>{line}</span>)}</p></div><div className="cl-remix"><strong>Remix prompt</strong><p>{selected.remix}</p></div></section></div>}
+    {selected && <div className="cl-modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setSelected(null) }}><section className="cl-modal" role="dialog" aria-modal="true" aria-labelledby="cl-modal-title"><button className="cl-modal-close" type="button" aria-label="Close breakdown" onClick={() => setSelected(null)}>×</button><p className="cl-section-kicker">{selected.category.toUpperCase()} · {selected.intent.toUpperCase()}</p><h2 id="cl-modal-title">{selected.title}</h2><p className="cl-modal-summary">{selected.summary}</p><div className="cl-modal-preview"><CreativePreview item={selected}/></div><div className="cl-modal-columns"><div className="cl-modal-panel"><h3>Build the creative</h3><ul>{selected.build.map((step) => <li key={step}>{step}</li>)}</ul></div><div className="cl-modal-panel"><h3>What to test</h3><p>{selected.test}</p></div></div><div className="cl-sample-copy"><div><small>FICTIONAL SAMPLE COPY · ADAPT BEFORE USE</small><button type="button" onClick={copySample}>{copied ? 'Copied ✓' : 'Copy sample'}</button></div><p>{sampleFor(selected).map((line, index) => <span key={index}>{line}</span>)}</p></div><div className="cl-remix"><strong>Remix prompt</strong><p>{selected.remix}</p></div></section></div>}
   </main>
 }
