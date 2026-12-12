@@ -6,7 +6,7 @@ function ToolCard({ tool }) {
   const category = toolCategories.find((item) => item.id === tool.category)?.label
   const platformLabels = tool.platforms.map((id) => toolPlatforms.find((item) => item.id === id)?.label).filter(Boolean)
   const live = tool.status === 'live'
-  return <article className={`resource-card ${tool.featured ? 'featured' : ''}`}><div className="resource-card-top"><div className="resource-icon">{tool.icon}</div><span className={`resource-status ${live ? 'live' : ''}`}>{live ? 'Live' : 'Coming soon'}</span></div><div className="resource-type">{tool.type} · {category}</div><h3>{tool.title}</h3><p>{tool.description}</p><div className="resource-platforms">{platformLabels.map((label) => <span key={label}>{label}</span>)}</div>{live ? <Link className="resource-card-link" to={tool.route}>Open tool <span>→</span></Link> : <span className="resource-card-link muted">Coming next <span>→</span></span>}</article>
+  return <article className={`resource-card ${tool.featured ? 'featured' : ''}`}><div className="resource-card-top"><div className="resource-icon">{tool.icon}</div><span className={`resource-status ${live ? 'live' : ''}`}>{live ? 'Live' : 'Coming soon'}</span></div><div className="resource-type">{tool.type} · {category}</div><h3>{tool.title}</h3><p>{tool.description}</p><div className="resource-platforms">{platformLabels.map((label) => <span key={label}>{label}</span>)}</div>{live ? (tool.href ? <a className="resource-card-link" href={tool.href} target="_blank" rel="noopener noreferrer">Open tool <span>↗</span></a> : <Link className="resource-card-link" to={tool.route}>Open tool <span>→</span></Link>) :<span className="resource-card-link muted">Coming next <span>→</span></span>}</article>
 }
 
 function ToolGrid({ items }) {

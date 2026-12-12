@@ -7,6 +7,7 @@ export const toolCategories = [
   { id: 'cro', label: 'Website & CRO' },
   { id: 'frameworks', label: 'Frameworks & Checklists' },
   { id: 'ai', label: 'AI & Content' },
+  { id: 'workflow', label: 'Team & Workflow' },
 ]
 
 export const toolPlatforms = [
@@ -25,4 +26,6 @@ export const tools = [
   { id: 'lead-quality-framework', title: 'Lead Quality Framework', description: 'Connect acquisition metrics with sales qualification and downstream commercial outcomes.', type: 'Framework', category: 'lead-generation', platforms: ['meta', 'google', 'hubspot'], route: '/resources/lead-quality-framework', icon: '↗', status: 'live' },
   { id: 'utm-builder', title: 'UTM Builder', description: 'Build consistent campaign tracking parameters for Meta, Google, content and partner campaigns.', type: 'Tool', category: 'analytics', platforms: ['meta', 'google', 'analytics', 'hubspot'], route: '/resources/utm-builder', icon: '⌘', status: 'live' },
   { id: 'blog-prompt-architect', title: 'SEO Blog Builder', description: 'Build reusable SEO blog prompts from your brief, save website defaults and run a transparent first pass on generated articles.', type: 'SEO Tool', category: 'ai', platforms: ['ai', 'website'], route: '/resources/blog-prompt-architect', icon: '✦', status: 'live', featured: true },
+  { id: 'meta-creative-library', title: 'Meta Ads Creative Library', description: 'Browse 24 Meta ad creative formats with illustrated examples to plan, brief and test stronger ad creative.', type: 'Library', category: 'creative', platforms: ['meta'], route: '/resources/meta-creative-library', icon: '▦', status: 'live' },
+  { id: 'briefroom', title: 'Briefroom', description: 'A team workspace to assign tasks, track deadlines, review submissions and chat in one place, with multi-brand support for agencies and group companies.', type: 'Web App', category: 'workflow', platforms: [], href: 'https://briefroom-live.vercel.app/', icon: '◧', status: 'live', featured: true },
 ]
