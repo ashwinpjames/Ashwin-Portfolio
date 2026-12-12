@@ -12,7 +12,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'How to Build a Google Search Ads Campaign for Lead Generation',
   description: 'A practical guide to building Google Search Ads campaigns for lead generation, covering intent, campaign structure, keywords, ads, landing pages, tracking, lead quality, budgets and optimisation.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

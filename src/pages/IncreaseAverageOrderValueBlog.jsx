@@ -3,7 +3,7 @@ import aovMarkdown from '../content/increase-average-order-value.md?raw'
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: '10 Practical Ways to Increase Average Order Value Without Simply Raising Prices',
   description: 'Learn how to increase average order value with bundles, upsells, cross sells, free shipping thresholds and funnel optimisation without relying on price increases.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

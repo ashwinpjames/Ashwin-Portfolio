@@ -11,7 +11,7 @@ const faq = [
 ]
 
 const articleSchema = {
-  '@context': 'https://schema.org', '@type': 'BlogPosting',
+  '@context': 'https://schema.org', '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Why Your Marketing Sales Funnel Works but Your Sales Pipeline Does Not',
   description: 'Understand why a marketing sales funnel can generate leads while the sales pipeline struggles, and how sales and marketing alignment can reveal the real bottleneck.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

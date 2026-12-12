@@ -50,7 +50,7 @@ const sources = [
 export default function LeadQualityBenchmarksBlog() {
   const articleSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Article',
+    '@type': 'Article', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
     headline: "More leads walked in. Revenue didn't move.",
     description: 'A look at 2026 funnel benchmarks and why lead quality can matter more than lead volume.',
     author: { '@type': 'Person', name: 'Ashwin James' },

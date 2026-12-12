@@ -26,7 +26,7 @@ const implications = [
 export default function MetaAndromedaUpdate2026Blog() {
   const articleSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Article',
+    '@type': 'Article', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
     headline: 'Meta Andromeda Update 2026: What Changed and What Advertisers Should Do',
     description: 'A practical explanation of Meta’s October 2026 Andromeda update, its new ads retrieval architecture and the implications for creative testing and campaign measurement.',
     author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

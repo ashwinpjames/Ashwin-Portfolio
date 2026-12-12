@@ -12,7 +12,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'GA4 for Performance Marketers: What Should You Actually Track?',
   description: 'A practical guide to GA4 for performance marketing, covering acquisition, events, key events, conversion rate, landing pages, attribution, GA4 analytics and business outcomes.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

@@ -34,8 +34,13 @@ const buildPage = async (pathname, [title, description]) => {
   return html
 }
 
+const lastModified = {}
+const isoDate = (value) => /^\d{4}-\d{2}-\d{2}/.test(value || '') ? value.slice(0, 10) : null
+
 for (const [pathname, metadata] of Object.entries(allRouteMeta)) {
   const html = await buildPage(pathname, metadata)
+  const dates = [...html.matchAll(/"(?:dateModified|datePublished)":"([^"]+)"/g)].map(([, value]) => isoDate(value)).filter(Boolean).sort()
+  if (dates.length) lastModified[pathname] = dates.at(-1)
   if (pathname === '/') {
     fs.writeFileSync(templatePath, html, 'utf8')
     continue
@@ -48,3 +53,14 @@ for (const [pathname, metadata] of Object.entries(allRouteMeta)) {
 console.log(`Prerendered full HTML for ${Object.keys(allRouteMeta).length} routes.`)
 
 fs.writeFileSync(path.join(distDir, '404.html'), await buildPage('/404', notFoundMeta), 'utf8')
+
+// Add <lastmod> to the sitemap for pages whose structured data carries a real publish/modified date.
+const sitemapFile = path.join(distDir, 'sitemap.xml')
+if (fs.existsSync(sitemapFile)) {
+  const sitemap = fs.readFileSync(sitemapFile, 'utf8').replace(/<url><loc>https:\/\/www\.ashwinjames\.com([^<]*)<\/loc><\/url>/g, (match, route) => {
+    const date = lastModified[route || '/']
+    return date ? `<url><loc>https://www.ashwinjames.com${route}</loc><lastmod>${date}</lastmod></url>` : match
+  })
+  fs.writeFileSync(sitemapFile, sitemap, 'utf8')
+  console.log(`Added lastmod to ${Object.keys(lastModified).length} sitemap URLs.`)
+}

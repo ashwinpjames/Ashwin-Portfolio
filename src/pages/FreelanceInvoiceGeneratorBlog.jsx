@@ -3,7 +3,7 @@ import articleMarkdown from '../content/free-invoice-generator-for-freelancers.m
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Free Invoice Generator for Freelancers: Create Professional Invoices',
   description: 'Learn why proper invoicing matters for freelancers, what a professional invoice should include, how to invoice for freelance marketing services and how to build a simple invoicing process.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

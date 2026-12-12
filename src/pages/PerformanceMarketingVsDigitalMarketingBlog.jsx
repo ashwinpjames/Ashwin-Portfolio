@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/performance-marketing-vs-digital-marketing.md?raw'
 
 const articleSchema = {
-  '@context': 'https://schema.org', '@type': 'BlogPosting',
+  '@context': 'https://schema.org', '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Performance Marketing vs Digital Marketing: What Is the Difference?',
   description: 'A practical comparison of performance marketing and digital marketing, including their scope, channels, measurement, use cases and how businesses can combine both approaches.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

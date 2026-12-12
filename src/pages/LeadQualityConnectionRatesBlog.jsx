@@ -18,7 +18,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Beyond Cost Per Lead: 15 Ways to Improve Lead Quality, Connection Rates and Conversion Performance',
   description: pageDescription,
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

@@ -17,6 +17,11 @@
       "permanent": true
     },
     {
+      "source": "/performance-marketing-specialist-in-dubai",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/services/performance-marketing-specialist",
       "destination": "/services/performance-marketing-services",
       "permanent": true

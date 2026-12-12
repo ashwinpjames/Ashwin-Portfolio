@@ -11,7 +11,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Meta Ads for Lead Generation: A Practical Guide for UAE Businesses',
   description: 'A practical guide to Meta Ads lead generation for UAE businesses, covering Facebook Ads lead generation, Instagram Ads, creative, lead forms, qualification and measurement.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

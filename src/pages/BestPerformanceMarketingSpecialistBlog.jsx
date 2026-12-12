@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Article',
+  '@type': 'Article', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Best Performance Marketing Specialist: How to Choose the Right Expert in Dubai',
   description: 'Discover how to choose the best performance marketing specialist in Dubai. Learn which skills, metrics, and case studies matter when evaluating marketing expertise.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/about' },
@@ -94,7 +94,7 @@ export default function BestPerformanceMarketingSpecialistBlog() {
             <li><strong>Lead quality analysis:</strong> Understand which campaigns generate qualified prospects, not just enquiries.</li>
             <li><strong>Performance reporting:</strong> Evaluate cost, conversion rates and sales outcomes to identify opportunities for improvement.</li>
           </ul>
-          <p>The most effective specialist understands that advertising is one component of a larger growth system. Learn more about my approach as a <Link to="/">Performance Marketing Specialist</Link>.</p>
+          <p>The most effective specialist understands that advertising is one component of a larger growth system. Learn more about my approach as a <Link to="/">performance marketing specialist in Dubai</Link>.</p>
 
           <h2 id="qualities">7 qualities to look for in the best performance marketing specialist</h2>
           <h3>1. A focus on business outcomes, not just lead volume</h3>

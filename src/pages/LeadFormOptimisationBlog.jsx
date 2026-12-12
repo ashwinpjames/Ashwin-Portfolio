@@ -11,7 +11,7 @@ const faq = [
 ]
 
 const articleSchema = {
-  '@context': 'https://schema.org', '@type': 'BlogPosting',
+  '@context': 'https://schema.org', '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'How Lead Forms Affect Paid Advertising Performance',
   description: 'Learn how lead forms affect paid advertising performance, lead quality, CPL, qualification and downstream campaign outcomes, with a practical lead form optimisation framework.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

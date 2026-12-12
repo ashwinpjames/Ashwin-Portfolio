@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/performance-marketing-specialist.md?raw'
 
 const articleSchema = {
-  '@context': 'https://schema.org', '@type': 'BlogPosting',
+  '@context': 'https://schema.org', '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'What Is a Performance Marketing Specialist and What Do They Do?',
   description: 'A detailed guide to what a performance marketing specialist does, the skills and tools they use, how they measure success, and how performance marketing connects acquisition with revenue.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },
@@ -79,6 +79,6 @@ export default function PerformanceMarketingSpecialistBlog() {
     <FunnelGraphic />
     <div className="pms-article-grid"><aside className="pms-toc"><span>ON THIS PAGE</span><a href="#what-does-a-performance-marketing-specialist-do">What they do</a><a href="#key-responsibilities-of-a-performance-marketing-specialist">Key responsibilities</a><a href="#what-skills-does-a-performance-marketing-specialist-need">Skills</a><a href="#what-tools-does-a-performance-marketing-specialist-use">Tools</a><a href="#how-does-a-performance-marketing-specialist-measure-success">Measurement</a><a href="#understanding-the-performance-marketing-funnel">Funnel</a><a href="#how-to-become-a-performance-marketing-specialist">How to become one</a></aside><div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} /></div>
     <MetricCards /><SkillMap /><MistakeCards /><LearningPath /><FAQSection />
-    <footer className="pms-cta"><span>PERFORMANCE MARKETING</span><h2>Do not optimize the dashboard. Optimize the business.</h2><p>When acquisition, tracking, lead quality, sales and revenue are connected, performance marketing becomes a growth system rather than a collection of ads.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
+    <footer className="pms-cta"><span>PERFORMANCE MARKETING</span><h2>Do not optimize the dashboard. Optimize the business.</h2><p>When acquisition, tracking, lead quality, sales and revenue are connected, performance marketing becomes a growth system rather than a collection of ads. Looking for hands-on help? Work with a <Link to="/">performance marketing specialist in Dubai</Link>.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
   </article></main>
 }

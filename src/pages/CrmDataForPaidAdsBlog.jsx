@@ -12,7 +12,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'How CRM Data Can Improve Meta and Google Ads Optimisation',
   description: 'Learn how CRM data for paid ads connects lead quality, first party data and campaign optimisation across Meta Ads and Google Ads.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

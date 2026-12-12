@@ -3,7 +3,7 @@ import articleMarkdown from '../content/cpm-explained.md?raw'
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Why Is Your Meta Ads CPM So High? A Data-Driven Diagnostic Framework',
   description: 'A technical guide to diagnosing high Meta Ads CPM using auction mechanics, CTR, frequency, placement breakdowns, conversion rates and cost per qualified lead.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

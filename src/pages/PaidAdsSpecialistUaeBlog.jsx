@@ -3,7 +3,7 @@ import articleMarkdown from '../content/paid-ads-specialist-uae.md?raw'
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Paid Ads Specialist in UAE: What They Do, What They Manage and How to Choose One',
   description: 'Learn what a paid ads specialist does, which platforms they manage, how paid advertising should be measured and how UAE businesses can choose the right specialist.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

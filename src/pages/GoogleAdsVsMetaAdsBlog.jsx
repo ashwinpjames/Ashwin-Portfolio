@@ -12,7 +12,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Google Ads vs Meta Ads for Lead Generation: Which Is Better for UAE Businesses?',
   description: 'A practical comparison of Google Ads vs Meta Ads for lead generation, covering intent, creative, lead quality, budgets, measurement and UAE use cases.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

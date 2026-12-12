@@ -13,7 +13,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Google Ads Conversion Tracking: What Businesses Need to Measure',
   description: 'A practical guide to Google Ads conversion tracking, including what to measure, how GA4 and Google Tag Manager fit together, and how to diagnose tracking problems.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

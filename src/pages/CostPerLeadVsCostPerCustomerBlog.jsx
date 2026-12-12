@@ -12,7 +12,7 @@ const faq = [
 ]
 
 const articleSchema = {
-  '@context': 'https://schema.org', '@type': 'BlogPosting',
+  '@context': 'https://schema.org', '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Cost Per Lead vs Cost Per Customer: Which Should You Optimise For?',
   description: 'Learn how a marketing sales funnel connects lead generation, sales and customer acquisition, and how sales and marketing alignment can improve acquisition decisions.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

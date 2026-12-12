@@ -13,7 +13,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'What Is Performance Marketing? A Dubai Business Guide',
   description: 'Learn what performance marketing is, how it works, which metrics matter, and how Dubai businesses can build measurable acquisition campaigns.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },
@@ -78,6 +78,6 @@ export default function PerformanceMarketingDubaiGuideBlog() {
     <FunnelGraphic />
     <div className="pms-article-grid"><aside className="pms-toc"><span>ON THIS PAGE</span><a href="#what-is-performance-marketing">What it is</a><a href="#how-does-performance-marketing-work">How it works</a><a href="#performance-marketing-vs-traditional-digital-marketing">Performance vs digital</a><a href="#what-are-the-most-important-performance-marketing-metrics">Metrics</a><a href="#why-conversion-tracking-matters-in-dubai-campaigns">Tracking</a><a href="#a-practical-performance-marketing-framework-for-dubai-businesses">Framework</a><a href="#common-performance-marketing-mistakes">Mistakes</a><a href="#frequently-asked-questions">FAQ</a></aside><div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} /></div>
     <MetricCards /><FAQSection />
-    <footer className="pms-cta"><span>DUBAI PERFORMANCE MARKETING</span><h2>Do not optimize the dashboard. Optimize the business.</h2><p>Connect acquisition, tracking, lead quality, sales and revenue before deciding where the next marketing dirham should go.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
+    <footer className="pms-cta"><span>DUBAI PERFORMANCE MARKETING</span><h2>Do not optimize the dashboard. Optimize the business.</h2><p>Connect acquisition, tracking, lead quality, sales and revenue before deciding where the next marketing dirham should go. Looking for hands-on help? Work with a <Link to="/">performance marketing specialist in Dubai</Link>.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
   </article></main>
 }

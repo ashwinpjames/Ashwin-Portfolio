@@ -56,7 +56,7 @@ export default function Services() {
 
           <p className="services-eyebrow">PERFORMANCE MARKETING · DUBAI · UAE</p>
 
-          <h1>Performance Marketing Services in Dubai for <span>Measurable Growth.</span></h1>
+          <h1>Marketing Services in Dubai for <span>Measurable Growth.</span></h1>
 
           <p className="services-hero-description">As a Performance Marketing Specialist, I provide data driven digital marketing services for businesses in Dubai and across the UAE, helping improve lead quality, reduce wasted ad spend, and build scalable marketing systems that drive measurable business growth.</p>
 

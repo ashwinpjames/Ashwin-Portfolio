@@ -11,7 +11,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Google Ads Keyword Intent: Informational vs Commercial vs Transactional',
   description: 'Learn how to classify Google Ads keyword intent as informational, commercial or transactional and use search intent to improve campaign structure, ads, landing pages and measurement.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

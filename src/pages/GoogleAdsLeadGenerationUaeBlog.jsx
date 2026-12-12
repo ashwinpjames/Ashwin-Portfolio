@@ -11,7 +11,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Google Ads for Lead Generation: A Practical Guide for UAE Businesses',
   description: 'A practical guide to Google Ads lead generation for UAE businesses, covering search intent, campaign structure, keywords, landing pages, tracking, lead quality and optimisation.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

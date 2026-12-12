@@ -32,7 +32,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Article',
+  '@type': 'Article', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: '17 Marketing Psychology Concepts Every Modern Marketer Should Know',
   description: 'A practical guide to 17 marketing psychology concepts with examples, performance marketing applications, experiments and visual frameworks.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

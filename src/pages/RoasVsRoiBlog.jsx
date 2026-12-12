@@ -11,7 +11,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'ROAS vs ROI: What Is the Difference?',
   description: 'Understand the difference between ROAS and ROI, how to calculate each metric, when to use them and how they affect advertising decisions.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

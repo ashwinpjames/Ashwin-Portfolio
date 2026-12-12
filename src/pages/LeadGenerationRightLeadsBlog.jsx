@@ -3,7 +3,7 @@ import articleMarkdown from '../content/lead-generation-right-leads.md?raw'
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: "Lead Generation Is Not About More Leads. It's About the Right Leads.",
   description: "Cheap leads aren't the same as good leads. Learn how targeting, creative, offer, and form design work together as a filtering system for lead quality.",
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

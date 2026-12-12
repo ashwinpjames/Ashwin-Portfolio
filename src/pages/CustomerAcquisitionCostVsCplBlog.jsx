@@ -13,7 +13,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'What Is Customer Acquisition Cost and Why Does It Matter More Than CPL?',
   description: 'Understand customer acquisition cost, CAC vs CPL, why a lower CPL can produce a higher CAC, and how to connect paid acquisition with customer outcomes.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

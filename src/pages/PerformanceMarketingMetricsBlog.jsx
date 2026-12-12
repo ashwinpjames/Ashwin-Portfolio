@@ -10,7 +10,7 @@ const faq = [
 ]
 
 const articleSchema = {
-  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: 'What Should You Measure in Performance Marketing?',
+  '@context': 'https://schema.org', '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png', headline: 'What Should You Measure in Performance Marketing?',
   description: 'A practical guide to performance marketing metrics including CAC, CPL, ROAS, CPA and conversion rate, and how to connect them to business outcomes.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' }, publisher: { '@type': 'Person', name: 'Ashwin James' },
   datePublished: '2026-09-14', dateModified: '2026-09-14', mainEntityOfPage: 'https://www.ashwinjames.com/blog/performance-marketing-metrics',

@@ -14,7 +14,7 @@ const faq = [
   ['How can HubSpot help with lead response time?', 'HubSpot workflows, assignment rules, task notifications and timestamp properties can support faster routing and monitoring when configured and maintained correctly.'],
 ]
 const schema = {
-  '@context':'https://schema.org', '@type':'BlogPosting',
+  '@context':'https://schema.org', '@type':'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline:'Lead Response Time: How Fast Do Sales Leads Go Cold?',
   description:'Explore the Harvard Business Review lead response time study with an animated chart, its limitations and a practical CRM follow-up framework.',
   datePublished:'2026-11-15', dateModified:'2026-11-15',

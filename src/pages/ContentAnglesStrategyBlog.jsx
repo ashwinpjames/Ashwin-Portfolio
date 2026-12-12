@@ -3,7 +3,7 @@ import articleMarkdown from '../content/content-angles-strategy.md?raw'
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Article',
+  '@type': 'Article', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'There Are No Boring Topics, Only Boring Angles',
   description: 'A practical content strategy framework for turning one topic into multiple useful angles by starting with audience questions, tensions, objections, desires and intent.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

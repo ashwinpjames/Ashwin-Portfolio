@@ -11,7 +11,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'How to Structure Meta Ads Campaigns for Lead Generation',
   description: 'A practical guide to Meta Ads campaign structure for lead generation, including Facebook Ads campaign structure, ad creative testing and Facebook Ads testing.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

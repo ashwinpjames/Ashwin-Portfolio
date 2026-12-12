@@ -20,7 +20,7 @@ const layers = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Article',
+  '@type': 'Article', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'SEO Is No Longer Just About Keywords: How Search Engines and AI Understand Websites in 2026',
   description: 'SEO is evolving beyond keywords. Learn how search intent, entities, evidence, authority, topical relevance and AI powered search shape discoverability in 2026.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

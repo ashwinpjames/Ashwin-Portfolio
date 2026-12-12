@@ -12,7 +12,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Meta Ads Targeting: Broad vs Detailed Targeting',
   description: 'A practical guide to Meta Ads targeting, comparing broad targeting and detailed targeting, with frameworks for audience testing, creative testing and lead quality.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

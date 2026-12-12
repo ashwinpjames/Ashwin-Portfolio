@@ -12,7 +12,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'How to Optimise Google Ads for Qualified Leads Instead of More Leads',
   description: 'Learn how to improve Google Ads lead quality by aligning search intent, ad messaging, landing pages, qualification, conversion tracking and CRM outcomes.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

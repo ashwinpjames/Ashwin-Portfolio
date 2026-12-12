@@ -11,7 +11,7 @@ const faq = [
 ]
 
 const articleSchema = {
-  '@context': 'https://schema.org', '@type': 'BlogPosting',
+  '@context': 'https://schema.org', '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Lead Generation vs Lead Qualification: What Is the Difference?',
   description: 'Understand the difference between lead generation and lead qualification, how they work together, which metrics matter and how to connect marketing with sales outcomes.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

@@ -11,7 +11,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Why Google Ads Clicks Are Not Turning Into Leads',
   description: 'A practical guide to diagnosing why Google Ads clicks are not turning into leads, covering search intent, landing pages, offers, forms, conversion tracking, lead quality and optimisation.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

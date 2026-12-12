@@ -12,7 +12,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'How to Build a Performance Marketing Strategy for a UAE Business',
   description: 'A practical guide to building a performance marketing strategy for a UAE business, covering objectives, audience, channels, conversion tracking, budgets, lead quality, CRM and optimisation.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

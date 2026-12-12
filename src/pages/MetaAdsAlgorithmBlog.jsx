@@ -31,7 +31,7 @@ const takeaways = [
 export default function MetaAdsAlgorithmBlog() {
   const articleSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Article',
+    '@type': 'Article', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
     headline: "How Meta's Ad Algorithm Actually Works in 2026",
     description: "A structured breakdown of Meta Ads retrieval, ranking and auction mechanics for performance marketers.",
     author: { '@type': 'Person', name: 'Ashwin James' },

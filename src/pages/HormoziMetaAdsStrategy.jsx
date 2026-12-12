@@ -17,7 +17,7 @@ const faq = [
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Article',
+  '@type': 'Article', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Steal Like an Artist: What Alex Hormozi’s Meta Ads Strategy Reveals About Creative Targeting',
   description: 'An analysis of Alex Hormozi’s Meta Ads creative strategy, business specific callouts, creative volume, format diversity and the role of Andromeda.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

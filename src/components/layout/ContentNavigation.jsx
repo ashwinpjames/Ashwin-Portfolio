@@ -1,11 +1,12 @@
 import { Link, useLocation } from 'react-router-dom'
-import { breadcrumbsFor, breadcrumbSchema, relatedContentFor } from '../../utils/content-navigation.js'
+import { breadcrumbsFor, breadcrumbSchema, relatedContentFor, serviceSchemaFor } from '../../utils/content-navigation.js'
 import '../../styles/content-navigation.css'
 
 export default function ContentNavigation() {
   const { pathname } = useLocation()
   const crumbs = breadcrumbsFor(pathname)
   const related = relatedContentFor(pathname)
+  const service = serviceSchemaFor(pathname)
   const article = pathname.startsWith('/blog/') && crumbs.length > 0
   if (!crumbs.length) return null
   return <div className="content-navigation">
@@ -20,5 +21,6 @@ export default function ContentNavigation() {
     </section>}
     <nav className="container seo-breadcrumbs" aria-label="Breadcrumb"><ol>{crumbs.map(({ path, label }, index) => <li key={path}>{index === crumbs.length - 1 ? <span aria-current="page">{label}</span> : <Link to={path}>{label}</Link>}</li>)}</ol></nav>
     <script type="application/ld+json">{JSON.stringify(breadcrumbSchema(crumbs))}</script>
+    {service && <script type="application/ld+json">{JSON.stringify(service)}</script>}
   </div>
 }

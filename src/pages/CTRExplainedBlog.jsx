@@ -3,7 +3,7 @@ import articleMarkdown from '../content/ctr-explained.md?raw'
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'CTR Explained: Why This One Metric Can Make or Break Your Ad Campaign',
   description: "CTR looks simple but gets misread constantly. Learn what click-through rate actually measures, why it matters, and how to improve it the right way.",
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

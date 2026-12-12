@@ -11,7 +11,7 @@ const faq = [
 ]
 
 const articleSchema = {
-  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: 'Why Conversion Tracking Matters in Performance Marketing',
+  '@context': 'https://schema.org', '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png', headline: 'Why Conversion Tracking Matters in Performance Marketing',
   description: 'Understand why conversion tracking matters in performance marketing, how it changes optimisation decisions and how performance marketing analytics connects advertising activity with business outcomes.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' }, publisher: { '@type': 'Person', name: 'Ashwin James' },
   datePublished: '2026-09-15', dateModified: '2026-09-15', mainEntityOfPage: 'https://www.ashwinjames.com/blog/conversion-tracking-performance-marketing',

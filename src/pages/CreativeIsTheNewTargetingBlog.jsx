@@ -9,7 +9,7 @@ const faq = [
 ]
 
 const articleSchema = {
-  '@context': 'https://schema.org', '@type': 'Article',
+  '@context': 'https://schema.org', '@type': 'Article', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Creative Is the New Targeting: How the Right Message Finds the Right Customer',
   description: 'Targeting and creative are no longer separate levers in Meta Ads. Learn how the right message pre-qualifies leads, shapes response, and improves lead quality — not just CTR.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },

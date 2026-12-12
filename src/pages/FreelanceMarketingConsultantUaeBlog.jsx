@@ -3,7 +3,7 @@ import articleMarkdown from '../content/freelance-marketing-consultant-uae.md?ra
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': 'BlogPosting', image: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1790681971/opengraph.png',
   headline: 'Freelance Marketing Consultant in UAE: What They Do, When You Need One and How to Choose',
   description: 'Learn what a freelance marketing consultant does, when a UAE business should hire one, consultant versus agency differences, and how performance marketing connects acquisition to revenue.',
   author: { '@type': 'Person', name: 'Ashwin James', url: 'https://www.ashwinjames.com/' },
