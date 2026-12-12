@@ -1,5 +1,59 @@
 export const acquisitionArticleMeta = [
   {
+    "slug": "google-ads-cost-dubai",
+    "seoTitle": "How Much Do Google Ads Cost in Dubai? (2026 Guide)",
+    "title": "How Much Do Google Ads Cost in Dubai? A Practical 2026 Budget Guide",
+    "description": "What Google Ads really costs in Dubai: what drives CPC, why published ranges disagree and how to set a budget around cost per qualified lead.",
+    "category": "Google Ads",
+    "date": "2026-12-12",
+    "readTime": "6 min read"
+  },
+  {
+    "slug": "meta-ads-cost-uae",
+    "seoTitle": "How Much Do Meta Ads Cost in the UAE? (2026 Guide)",
+    "title": "How Much Do Meta Ads Cost in the UAE? CPM, CPL and Budget Planning",
+    "description": "What Facebook and Instagram ads cost in the UAE, why CPM changes through the year and how to budget Meta Ads around qualified leads.",
+    "category": "Meta Ads",
+    "date": "2026-12-12",
+    "readTime": "5 min read"
+  },
+  {
+    "slug": "performance-marketing-cost-dubai",
+    "seoTitle": "Performance Marketing Cost in Dubai: Pricing Models",
+    "title": "How Much Does Performance Marketing Cost in Dubai? Pricing Models Explained",
+    "description": "Retainers, percentage of ad spend and project fees: how performance marketing is priced in Dubai, what each model includes and what to ask before you sign.",
+    "category": "Performance Marketing",
+    "date": "2026-12-12",
+    "readTime": "5 min read"
+  },
+  {
+    "slug": "performance-max-lead-generation",
+    "seoTitle": "Performance Max for Lead Generation: Avoid Junk Leads",
+    "title": "Performance Max for Lead Generation: How to Avoid Junk Leads",
+    "description": "Why Performance Max often fills lead forms with poor enquiries, and how offline conversions, CRM data and the right goals make it work for lead generation.",
+    "category": "Google Ads",
+    "date": "2026-12-12",
+    "readTime": "4 min read"
+  },
+  {
+    "slug": "real-estate-lead-generation-dubai",
+    "seoTitle": "Real Estate Lead Generation in Dubai: Google & Meta Ads",
+    "title": "Real Estate Lead Generation in Dubai: A Google Ads and Meta Ads Playbook",
+    "description": "How Dubai brokers and developers can use Google Ads, Meta Ads, WhatsApp and CRM follow-up to generate property leads that turn into viewings and deals.",
+    "category": "Lead Generation",
+    "date": "2026-12-12",
+    "readTime": "4 min read"
+  },
+  {
+    "slug": "immigration-consultant-lead-generation-uae",
+    "seoTitle": "Lead Generation for Immigration Consultants in the UAE",
+    "title": "Lead Generation for Immigration Consultants in the UAE: Paid Ads That Bring Eligible Clients",
+    "description": "How UAE immigration and visa consultants can use Google Ads, Meta Ads and qualification to attract eligible applicants instead of unqualified enquiries.",
+    "category": "Lead Generation",
+    "date": "2026-12-12",
+    "readTime": "4 min read"
+  },
+  {
     "slug": "meta-ads-audit-checklist-uae",
     "seoTitle": "Meta Ads Audit Checklist for UAE Service Businesses",
     "title": "Meta Ads Audit Checklist for UAE Service Businesses",

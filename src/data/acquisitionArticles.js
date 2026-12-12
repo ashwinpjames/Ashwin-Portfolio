@@ -2,6 +2,797 @@ import { acquisitionArticleMeta } from './acquisitionArticleMeta.js'
 
 // Numerical examples are illustrative, not client results.
 const content = {
+  "google-ads-cost-dubai": {
+    "service": "/services/google-ads",
+    "cta": "Plan a Google Ads budget for your business",
+    "sections": [
+      {
+        "title": "The short answer",
+        "paragraphs": [
+          "There is no single Google Ads price in Dubai. You set your own daily budget, and Google charges per click through an auction. What you pay per click depends on how many advertisers bid on the same searches, how relevant your ads and landing pages are, and the bidding strategy you use.",
+          "Published estimates for Dubai vary widely. Agency blogs quote search cost per click anywhere from a few dirhams for low competition keywords to well above AED 50 for competitive sectors such as legal, insurance, clinics and real estate. Those ranges are useful as a warning, not as a budget. The only reliable numbers are the ones from Keyword Planner for your exact keywords and location, and then from your own campaign data.",
+          "A better question than \"how much does a click cost?\" is \"how much does a qualified enquiry cost, and how many customers does it produce?\" That is what this guide helps you work out."
+        ]
+      },
+      {
+        "title": "What drives cost per click in Dubai",
+        "paragraphs": [
+          "Several factors push Dubai click prices up or down. Understanding them helps you spend where the economics make sense."
+        ],
+        "items": [
+          "Competition: sectors with high customer value attract more bidders. A keyword like \"lawyer in Dubai\" or \"buy apartment Dubai\" will usually cost far more than a niche service search.",
+          "Search intent: commercial and transactional searches (\"near me\", \"price\", \"book\", \"agency\") cost more than informational searches because advertisers value them more.",
+          "Quality and relevance: Google rewards ads and landing pages that closely match the search. A strong match can lower what you pay compared with a competitor bidding the same amount.",
+          "Location and language: targeting all of the UAE, only Dubai or a radius around your branch changes both volume and price. Arabic and English campaigns can behave differently.",
+          "Seasonality: costs often rise around Ramadan, Dubai Shopping Festival and major events such as GITEX, when more businesses advertise.",
+          "Bidding strategy: automated bidding can raise cost per click while lowering cost per conversion. Judge it on conversions and lead quality, not on CPC alone."
+        ]
+      },
+      {
+        "title": "Why published Dubai CPC ranges disagree",
+        "paragraphs": [
+          "If you search for Dubai Google Ads costs you will find very different numbers. One source gives AED 3 to 12 per click, another gives AED 12 to 95 or more. Both can be true for different keywords, sectors and campaign types. Most of these figures come from agencies summarising their own accounts, with no stated method.",
+          "Treat any single \"average Dubai CPC\" with caution. Search, Performance Max and Display campaigns are priced very differently, and an average across sectors tells you little about your own market. Use published ranges only to sense check whether a sector is cheap or expensive, then research your own keywords."
+        ]
+      },
+      {
+        "title": "How to estimate your own costs before launching",
+        "paragraphs": [
+          "You can build a realistic estimate in under an hour with free tools."
+        ],
+        "items": [
+          "List 15 to 30 searches a ready-to-buy customer would type. Focus on service plus location and problem plus solution phrases.",
+          "Open Keyword Planner in Google Ads, set the location to Dubai or the UAE, and check the top-of-page bid ranges and monthly searches for each keyword.",
+          "Remove keywords that attract job seekers, students or people looking for free information.",
+          "Take the upper end of the bid range for your core keywords as a planning CPC. Early campaigns rarely achieve the lower end.",
+          "Estimate a landing page conversion rate. Use your website history if you have it. If not, plan conservatively and confirm it in the first weeks.",
+          "Estimate how many enquiries become qualified, and how many qualified enquiries become customers, using your sales records."
+        ]
+      },
+      {
+        "title": "From cost per click to cost per customer",
+        "paragraphs": [
+          "Illustrative example, not a client result: a Dubai service business plans a search CPC of AED 15 and a landing page conversion rate of 5%. That gives a cost per enquiry of AED 300. If 40% of enquiries are qualified, the cost per qualified lead is AED 750. If one in four qualified leads becomes a customer, the cost per customer is AED 3,000.",
+          "Whether AED 3,000 is good depends entirely on what a customer is worth. For a service with an AED 25,000 first year value it may be excellent. For an AED 1,500 one-off service it is a loss. This is why click prices on their own are a poor way to judge Google Ads."
+        ],
+        "table": {
+          "headers": [
+            "Step",
+            "Example input",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Cost per click",
+              "AED 15",
+              "AED 15"
+            ],
+            [
+              "Landing page conversion rate",
+              "5%",
+              "AED 300 per enquiry"
+            ],
+            [
+              "Qualified enquiry rate",
+              "40%",
+              "AED 750 per qualified lead"
+            ],
+            [
+              "Close rate on qualified leads",
+              "25%",
+              "AED 3,000 per customer"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "How much budget do you need to start?",
+        "paragraphs": [
+          "Your starting budget needs to buy enough clicks to learn something. As a rule of thumb, plan for enough budget to reach at least 30 to 50 enquiries in the first two months, so you can judge lead quality and conversion rates on more than a handful of results.",
+          "Using the example above, 40 enquiries at AED 300 is AED 12,000 over two months, or about AED 6,000 a month. If that is too much, narrow the campaign to your most profitable service and closest location rather than spreading a small budget thinly across everything.",
+          "Use the campaign budget calculator on this site to run your own numbers before committing spend."
+        ]
+      },
+      {
+        "title": "Ways to lower Google Ads costs without losing quality",
+        "paragraphs": [],
+        "items": [
+          "Review the search terms report weekly and add negative keywords for irrelevant searches.",
+          "Write ads that state the service, location and who it is for. Clear ads put off poor-fit clicks before you pay for them.",
+          "Send each keyword group to a landing page that matches it, rather than to the homepage.",
+          "Fix conversion tracking so Google learns from real enquiries, not from page views or button clicks.",
+          "Import qualified lead or sale outcomes from your CRM so bidding favours searches that produce customers.",
+          "Schedule ads for hours when your team can respond quickly. Slow follow-up wastes paid enquiries."
+        ]
+      },
+      {
+        "title": "What Google Ads costs on top of media spend",
+        "paragraphs": [
+          "Ad spend is paid to Google. Management is a separate cost if you work with an agency or consultant. Management might be a flat monthly fee, a percentage of spend or a combination. Also budget for landing page work, tracking set-up and any CRM integration. These often make a larger difference to cost per customer than bid changes.",
+          "See the guide to performance marketing pricing in Dubai for how these fees are usually structured."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "How much does a Google Ads click cost in Dubai?",
+        "It depends on the keyword, sector and campaign type. Low competition searches can cost a few dirhams, while competitive sectors such as legal, insurance, healthcare and real estate can cost AED 50 or more per click. Check Keyword Planner for your own keywords set to Dubai."
+      ],
+      [
+        "What is the minimum budget for Google Ads in Dubai?",
+        "Google has no fixed minimum, but a useful test needs enough budget to generate roughly 30 to 50 enquiries. For many service businesses that means several thousand dirhams per month for at least two months."
+      ],
+      [
+        "Why are Google Ads so expensive in Dubai?",
+        "Many high value sectors compete for a relatively small, wealthy audience, which pushes auction prices up. Strong ad relevance, good landing pages and accurate conversion tracking help control costs."
+      ],
+      [
+        "Should I judge Google Ads by cost per click?",
+        "No. Judge it by cost per qualified lead and cost per customer compared with customer value. A higher cost per click can be more profitable if the searches convert better."
+      ]
+    ],
+    "related": [
+      "/resources/campaign-budget-calculator",
+      "/blog/google-ads-search-terms-audit",
+      "/blog/google-ads-lead-quality",
+      "/blog/meta-ads-cost-uae"
+    ],
+    "sources": [
+      {
+        "label": "Google Ads Help: About Keyword Planner",
+        "url": "https://support.google.com/google-ads/answer/7337243"
+      },
+      {
+        "label": "Google Ads Help: Best practices for generating high-quality leads",
+        "url": "https://support.google.com/google-ads/answer/13489421"
+      }
+    ]
+  },
+  "meta-ads-cost-uae": {
+    "service": "/services/meta-ads",
+    "cta": "Plan a Meta Ads budget for your business",
+    "sections": [
+      {
+        "title": "The short answer",
+        "paragraphs": [
+          "Meta Ads (Facebook and Instagram) have no fixed price in the UAE. You set a budget, and Meta runs an auction each time it can show an ad. The price you pay depends on the audience, the competition for that audience at that moment, how people respond to your ad and the result you ask Meta to optimise for.",
+          "Benchmark tools report UAE CPM (cost per 1,000 impressions) anywhere from roughly USD 5 to more than USD 15, depending on the dataset, placement and objective. Those figures disagree because they measure different accounts and campaign types. Use them as a rough guide only, and rely on your own account data as soon as you have it.",
+          "For lead generation, the number that matters is not CPM or even cost per lead. It is cost per qualified lead and cost per customer."
+        ]
+      },
+      {
+        "title": "How Meta decides what you pay",
+        "paragraphs": [
+          "Meta's auction does not simply give the impression to the highest bidder. It combines your bid, Meta's estimate that the person will take the action you chose, and a measure of ad quality. An ad that people engage with and do not hide can win impressions at a lower cost than a weaker ad with a higher bid.",
+          "This is why creative is one of the biggest cost levers on Meta. A clear, relevant ad lowers costs and also pre-qualifies the people who respond."
+        ]
+      },
+      {
+        "title": "What changes Meta Ads costs in the UAE",
+        "paragraphs": [],
+        "items": [
+          "Season: CPMs commonly rise in Q4, during Dubai Shopping Festival (mid-December to January) and around Ramadan and Eid, when more brands compete for attention.",
+          "Audience size: very narrow audiences, such as small high net worth segments, usually cost more per impression.",
+          "Placement: Reels and Stories inventory is often priced differently from Feed. Let Meta use several placements unless you have evidence against it.",
+          "Objective: a campaign optimised for leads costs more per impression than one optimised for reach, because Meta targets people more likely to act.",
+          "Creative fatigue: when the same people see an ad too often, response drops and costs rise. Plan regular creative refreshes.",
+          "Lead form design: instant forms with very few questions produce cheap but often low quality leads. A short qualifying question can raise CPL while lowering cost per qualified lead."
+        ]
+      },
+      {
+        "title": "Cheap leads are not the goal",
+        "paragraphs": [
+          "Illustrative example, not a client result: campaign A produces leads at AED 40 and campaign B at AED 90. After a month, 10% of A's leads are qualified and 35% of B's are. The cost per qualified lead is AED 400 for A and about AED 257 for B. Campaign B is the better campaign despite the higher CPL.",
+          "Always connect Meta Ads results to your CRM. Without it, Meta keeps finding more people like the ones who fill in forms most easily, who are not always the people who buy."
+        ],
+        "table": {
+          "headers": [
+            "Metric",
+            "Campaign A",
+            "Campaign B"
+          ],
+          "rows": [
+            [
+              "Cost per lead",
+              "AED 40",
+              "AED 90"
+            ],
+            [
+              "Qualified rate",
+              "10%",
+              "35%"
+            ],
+            [
+              "Cost per qualified lead",
+              "AED 400",
+              "About AED 257"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "How to set a starting Meta Ads budget",
+        "paragraphs": [
+          "Meta's delivery system needs enough results to learn. A common guide is around 50 optimisation events per ad set per week. If your budget cannot support that for leads, use fewer ad sets, a broader audience or a higher volume event while you build data.",
+          "Work backwards from your goal: estimate a cost per lead from early tests, multiply by the number of leads you need to judge quality, and add a buffer for creative testing. For many UAE service businesses a meaningful test runs for four to eight weeks with a budget in the low thousands of dirhams per month or more, depending on the sector."
+        ]
+      },
+      {
+        "title": "Ways to lower Meta Ads costs",
+        "paragraphs": [],
+        "items": [
+          "Test different messages and angles, not just colours and images. The message drives both response and lead quality.",
+          "Use video and Reels formats. They often reach people at a lower cost per impression.",
+          "Set up the Conversions API alongside the Pixel so Meta receives reliable conversion data.",
+          "Send qualified lead and sale events back from your CRM where possible.",
+          "Use Click-to-WhatsApp ads where customers prefer conversation, and make sure someone replies quickly.",
+          "Check frequency and refresh creative before performance falls."
+        ]
+      },
+      {
+        "title": "Meta Ads or Google Ads?",
+        "paragraphs": [
+          "Meta creates demand by reaching people who are not yet searching. Google captures demand from people actively searching. Meta often produces cheaper enquiries, while Google search often produces higher intent ones. Many UAE businesses use both: Google for high intent searches and Meta for reach, retargeting and offers. The guide to Google Ads vs Meta Ads covers this decision in detail."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "How much do Facebook ads cost in the UAE?",
+        "Published benchmarks put UAE CPM roughly between USD 5 and USD 15 or more, depending on placement, objective and season. Cost per lead varies even more by sector. Use your own account data to plan once you have it."
+      ],
+      [
+        "When are Meta Ads most expensive in the UAE?",
+        "Costs usually rise in the fourth quarter, during Dubai Shopping Festival and around Ramadan and Eid, when more advertisers compete for the same audiences."
+      ],
+      [
+        "What is a good cost per lead on Meta in the UAE?",
+        "A good cost per lead is one that produces qualified leads and customers at a profit. Compare campaigns on cost per qualified lead and cost per customer, not on CPL alone."
+      ],
+      [
+        "How long should I test Meta Ads before judging results?",
+        "Allow four to eight weeks with enough budget for the ad set to exit the learning phase and for leads to progress through your sales process."
+      ]
+    ],
+    "related": [
+      "/blog/google-ads-cost-dubai",
+      "/blog/meta-ads-campaign-structure",
+      "/blog/cpm-explained",
+      "/resources/campaign-budget-calculator"
+    ],
+    "sources": [
+      {
+        "label": "Meta Business Help Centre: About ad auctions",
+        "url": "https://www.facebook.com/business/help/430291176997542"
+      }
+    ]
+  },
+  "performance-marketing-cost-dubai": {
+    "service": "/services/performance-marketing-services",
+    "cta": "Discuss scope and pricing for your business",
+    "sections": [
+      {
+        "title": "The short answer",
+        "paragraphs": [
+          "Performance marketing in Dubai has two separate costs: the media budget you pay to platforms such as Google and Meta, and the fee you pay someone to plan, run and improve the campaigns. Mixing the two up is the most common reason quotes look hard to compare.",
+          "Management fees in the UAE are usually quoted as a monthly retainer, a percentage of ad spend, or a combination of both. Published agency pricing for retainers in the UAE commonly ranges from around AED 7,000 to AED 25,000 per month for small and mid-sized businesses, with larger scopes going well above that. Freelancers and independent consultants are often below agency rates. Treat any range as a starting point. The right figure depends on scope, number of channels and how much of the funnel is included."
+        ]
+      },
+      {
+        "title": "The common pricing models",
+        "paragraphs": [
+          "Each model suits a different stage of business. None is automatically better."
+        ],
+        "table": {
+          "headers": [
+            "Model",
+            "How it works",
+            "Good fit",
+            "Watch out for"
+          ],
+          "rows": [
+            [
+              "Flat monthly retainer",
+              "Fixed fee for an agreed scope",
+              "Stable spend, clear scope",
+              "Scope creep, or a fee that does not grow with the work"
+            ],
+            [
+              "Percentage of ad spend",
+              "Often 10% to 20% of monthly media",
+              "Growing or variable budgets",
+              "An incentive to raise spend rather than efficiency"
+            ],
+            [
+              "Retainer plus percentage",
+              "Base fee plus a smaller share of spend",
+              "Larger accounts",
+              "Make sure both parts are justified"
+            ],
+            [
+              "Project or audit fee",
+              "One-off price for a defined deliverable",
+              "Audits, tracking set-up, landing pages",
+              "Clear deliverables and acceptance criteria"
+            ],
+            [
+              "Performance-based fee",
+              "Payment linked to agreed outcomes",
+              "Mature tracking and sales data",
+              "Disputes over what counts as a result"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "What should be included",
+        "paragraphs": [
+          "Two quotes at the same price can cover very different work. Ask for a written scope that lists what is included each month."
+        ],
+        "items": [
+          "Strategy and planning: goals, audiences, offers, budget allocation and testing roadmap.",
+          "Campaign management: building, monitoring and optimising campaigns on each channel.",
+          "Creative: who writes the ad copy and produces images or video, and how many new ads per month.",
+          "Landing pages and conversion optimisation: whether page changes and testing are included.",
+          "Tracking: GA4, Google Tag Manager, Meta Pixel and Conversions API, and offline conversion imports.",
+          "CRM connection: whether leads, qualification and sales outcomes feed back into reporting and bidding.",
+          "Reporting: how often, which metrics, and whether reports show qualified leads and revenue, not only clicks and CPL.",
+          "Account ownership: the ad accounts, pixels and data should belong to your business."
+        ]
+      },
+      {
+        "title": "Agency, freelancer or in-house?",
+        "paragraphs": [
+          "An agency gives you a team and broader coverage, but you may work mostly with an account manager. A freelance consultant or specialist usually costs less and gives you direct access to the person doing the work, with less capacity for very large scopes. An in-house hire gives you full-time focus, but in Dubai a performance marketer's salary plus visa, tools and training usually costs more than an external specialist for small and mid-sized budgets.",
+          "Many businesses start with an external specialist to build the system, tracking and processes, then decide later whether to hire in-house."
+        ]
+      },
+      {
+        "title": "How to compare quotes fairly",
+        "paragraphs": [
+          "Illustrative example, not a client result: Quote A is AED 6,000 per month for Meta Ads only with reporting on CPL. Quote B is AED 11,000 per month for Google and Meta Ads, landing page testing, Conversions API set-up and monthly reporting on qualified leads from the CRM. Quote B costs more, but it covers the work that usually decides cost per customer.",
+          "Compare quotes by the outcome each will be measured on, the work included and the time the people doing the work will actually spend on your account."
+        ],
+        "items": [
+          "Ask which metric the provider will optimise towards: leads, qualified leads or revenue.",
+          "Ask who will work on the account day to day and how much time they will spend on it.",
+          "Ask for the minimum contract period and the notice period.",
+          "Confirm whether fees include VAT if the provider is VAT registered.",
+          "Confirm that you keep ownership of ad accounts, data and creative if you leave."
+        ]
+      },
+      {
+        "title": "Setting a realistic total budget",
+        "paragraphs": [
+          "Your total monthly investment is media spend plus management plus any creative or development work. If the management fee is larger than the ad budget, check that the scope justifies it. Small budgets can still work when the focus is narrow: one channel, one main service and strong follow-up.",
+          "Start from the outcome. Estimate how many customers you need, the likely cost per customer, and work back to a media budget. Then choose a fee structure that pays for the work that improves those numbers."
+        ]
+      },
+      {
+        "title": "Red flags",
+        "paragraphs": [],
+        "items": [
+          "Guaranteed rankings, leads or return on ad spend before any audit.",
+          "Reports that only show impressions, clicks and cost per lead.",
+          "Ad accounts set up under the provider's business manager with no access for you.",
+          "Long lock-in contracts with no clear exit.",
+          "No questions about your sales process, margins or customer value."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "How much does performance marketing cost in Dubai per month?",
+        "Most UAE providers charge a monthly management fee in addition to ad spend. Published agency retainers often fall between about AED 7,000 and AED 25,000 per month for small and mid-sized businesses. Freelancers and independent consultants may charge less. Scope and channels make the biggest difference."
+      ],
+      [
+        "What percentage of ad spend do agencies charge in the UAE?",
+        "Percentage-based fees are commonly between 10% and 20% of monthly media spend, sometimes combined with a base retainer."
+      ],
+      [
+        "Is ad spend included in a performance marketing retainer?",
+        "Usually not. Ad spend is paid to the platforms separately. Always check whether a quote includes media, management, creative and tracking."
+      ],
+      [
+        "Is a freelancer or an agency better for performance marketing?",
+        "It depends on scope and budget. A specialist suits businesses that want direct senior attention on one or two channels. An agency suits larger, multi-channel programmes that need a wider team."
+      ]
+    ],
+    "related": [
+      "/blog/performance-marketing-services-checklist",
+      "/blog/freelance-marketing-consultant-uae",
+      "/blog/google-ads-cost-dubai",
+      "/blog/meta-ads-cost-uae"
+    ],
+    "sources": []
+  },
+  "performance-max-lead-generation": {
+    "service": "/services/google-ads",
+    "cta": "Review your Performance Max lead quality",
+    "sections": [
+      {
+        "title": "Why Performance Max struggles with lead generation",
+        "paragraphs": [
+          "Performance Max uses Google's automation to show ads across Search, YouTube, Display, Discover, Gmail and Maps from one campaign. For ecommerce it can work well because a purchase is a clear signal. For lead generation, the default signal is usually a form submission, and a form submission says nothing about whether the person is a real prospect.",
+          "If the only goal you give Performance Max is \"form submitted\", it will find the cheapest form submissions it can. That often means Display and app placements, accidental clicks and people who will never answer the phone. The campaign looks efficient in Google Ads while sales complains about lead quality."
+        ]
+      },
+      {
+        "title": "Fix the signal before the campaign",
+        "paragraphs": [
+          "Google's own guidance for lead generation focuses on measurement: tell Google which leads became qualified or turned into customers. There are two main ways to do it."
+        ],
+        "items": [
+          "Offline conversion import: upload qualified lead and sale outcomes from your CRM, matched by the Google click ID (GCLID) captured with the lead.",
+          "Enhanced conversions for leads: send hashed first-party data from the form, then upload outcomes matched on that data. This can recover matches that click IDs miss.",
+          "Upload regularly, ideally daily, so bidding reacts to recent outcomes.",
+          "Choose one primary optimisation goal, such as qualified lead, rather than mixing form submits, calls and sales in the same bidding goal."
+        ]
+      },
+      {
+        "title": "Choose the right conversion goal",
+        "paragraphs": [
+          "Optimise for the deepest stage that still gives enough volume. If you close only a few deals a month, optimising for sales may not give the algorithm enough data. A qualified lead or booked consultation is often the best balance between volume and quality.",
+          "If different lead types are worth different amounts, assign conversion values so bidding can prefer the valuable ones. If you cannot assign values, use target CPA on qualified leads rather than on all form submissions."
+        ],
+        "table": {
+          "headers": [
+            "Goal",
+            "Volume",
+            "Quality signal",
+            "When to use"
+          ],
+          "rows": [
+            [
+              "Form submission",
+              "High",
+              "Weak",
+              "Only while measuring outcomes to switch to a better goal"
+            ],
+            [
+              "Qualified lead",
+              "Medium",
+              "Strong",
+              "Most service businesses"
+            ],
+            [
+              "Booked appointment",
+              "Medium to low",
+              "Strong",
+              "Clinics, consultants, demos"
+            ],
+            [
+              "Closed sale",
+              "Low",
+              "Strongest",
+              "High volume sales or long data history"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Make the lead form do some filtering",
+        "paragraphs": [
+          "A form that is too easy invites low intent submissions, especially from automated placements. Add one or two qualifying questions that matter for your business, such as service needed, budget range or location. Validate phone numbers and email addresses. Confirm the lead on a thank-you page so you can separate real submissions from errors.",
+          "Every extra question lowers the completion rate, so add only questions you will use to qualify or route leads. Watch cost per qualified lead, not cost per lead, when you test."
+        ]
+      },
+      {
+        "title": "Controls that protect lead quality",
+        "paragraphs": [],
+        "items": [
+          "Use account-level negative keywords and brand exclusions where appropriate, so Performance Max does not simply capture branded searches you would get anyway.",
+          "Review placement and search term insights regularly, and exclude poor sources where the platform allows it.",
+          "Give asset groups clear, specific copy and imagery that describe who the service is for.",
+          "Run Performance Max alongside a well-structured Search campaign and compare cost per qualified lead, not platform-reported conversions.",
+          "Keep a short test window before scaling, and do not judge results until leads have had time to be qualified."
+        ]
+      },
+      {
+        "title": "A practical rollout plan",
+        "paragraphs": [
+          "Illustrative example, not a client result: a business runs Search campaigns with 60 qualified leads a month and imports CRM outcomes daily. It launches Performance Max with a target CPA on qualified leads and 20% of budget. After six weeks it compares cost per qualified lead and sales from each campaign type before deciding whether to shift more budget.",
+          "If you cannot import offline outcomes yet, fix that first. Launching Performance Max without it is the most common way to fill a CRM with leads nobody can sell to."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Is Performance Max good for lead generation?",
+        "It can be, but only when Google receives reliable signals about which leads are qualified or become customers. Without offline conversion data it often optimises toward low quality form submissions."
+      ],
+      [
+        "How do I stop spam leads from Performance Max?",
+        "Import qualified lead outcomes from your CRM, optimise for qualified leads instead of all form submissions, validate form fields and add a qualifying question."
+      ],
+      [
+        "Should I run Performance Max and Search together?",
+        "Usually yes. Search gives control over high intent keywords, and Performance Max can find extra demand. Compare both on cost per qualified lead."
+      ],
+      [
+        "How many conversions does Performance Max need?",
+        "Google suggests Smart Bidding works best with a steady flow of conversions, for example at least 15 in the past 30 days for target CPA. More data generally improves stability."
+      ]
+    ],
+    "related": [
+      "/blog/google-ads-lead-quality",
+      "/blog/crm-data-for-paid-ads",
+      "/blog/google-ads-conversion-tracking",
+      "/services/hubspot-crm-integration"
+    ],
+    "sources": [
+      {
+        "label": "Google Ads Help: Performance Max best practices for lead generation",
+        "url": "https://support.google.com/google-ads/answer/13775965"
+      },
+      {
+        "label": "Google Ads Help: Best practices for generating high-quality leads",
+        "url": "https://support.google.com/google-ads/answer/13489421"
+      }
+    ]
+  },
+  "real-estate-lead-generation-dubai": {
+    "service": "/services/lead-generation",
+    "cta": "Discuss property lead generation for your agency",
+    "sections": [
+      {
+        "title": "Why property leads in Dubai are hard to get right",
+        "paragraphs": [
+          "Dubai real estate is one of the most competitive paid advertising markets in the region. Developers, brokerages and portals bid on the same buyers and investors, and many of those buyers are browsing from abroad. Cheap leads are easy to buy. Leads that answer the phone, attend a viewing and transact are much harder.",
+          "Good real estate lead generation in Dubai connects four things: the right audience and offer, the right channel for each stage, fast follow-up, and a CRM that shows which campaigns produce viewings and deals."
+        ]
+      },
+      {
+        "title": "Check advertising compliance first",
+        "paragraphs": [
+          "Property advertising in Dubai is regulated. Brokers and developers generally need to follow Dubai Land Department and RERA rules, including advertising permits for listings and projects. Check the current requirements with the Dubai Land Department before launching campaigns, and keep permit details ready for ads and landing pages."
+        ]
+      },
+      {
+        "title": "Google Ads: capture active searches",
+        "paragraphs": [
+          "Search captures people already looking, such as \"off plan apartments Dubai\", \"villas for sale in Dubai Hills\" or \"buy 2 bedroom apartment Dubai Marina\". These searches show clear intent but are expensive, so structure matters."
+        ],
+        "items": [
+          "Group keywords by project, community, property type and buyer intent, and send each group to a matching page.",
+          "Exclude rental, jobs and free information searches if you only sell.",
+          "Use location targeting deliberately: residents in the UAE and buyers in priority overseas markets behave differently and may need separate campaigns.",
+          "Track calls, WhatsApp conversations and forms separately, and import viewing and deal outcomes from the CRM."
+        ]
+      },
+      {
+        "title": "Meta Ads: create demand and reach investors",
+        "paragraphs": [
+          "Most property buyers do not search until they are well into their decision. Meta Ads reach them earlier with launches, payment plans, yields and lifestyle angles. Meta can also reach overseas investors by country and language.",
+          "Click-to-WhatsApp ads are popular in the UAE because buyers prefer to ask questions in a chat. They only work if someone replies quickly and qualifies the conversation. Instant forms produce volume but often low quality. Add qualifying questions such as budget range, timeline and whether the buyer is a resident or overseas investor."
+        ]
+      },
+      {
+        "title": "Qualify before you count",
+        "paragraphs": [
+          "Agree with the sales team what a qualified property lead is before reviewing campaign results. A practical definition includes a reachable contact, a budget that fits the project, a realistic timeline and a clear purpose such as end use or investment.",
+          "Illustrative example, not a client result: two campaigns spend AED 10,000 each. Campaign A produces 200 leads, 30 qualified and 4 viewings. Campaign B produces 70 leads, 28 qualified and 9 viewings. B looks worse on cost per lead but produces more than twice the viewings."
+        ],
+        "table": {
+          "headers": [
+            "Stage",
+            "Campaign A",
+            "Campaign B"
+          ],
+          "rows": [
+            [
+              "Leads",
+              "200 (AED 50 each)",
+              "70 (about AED 143 each)"
+            ],
+            [
+              "Qualified leads",
+              "30",
+              "28"
+            ],
+            [
+              "Viewings",
+              "4",
+              "9"
+            ],
+            [
+              "Cost per viewing",
+              "AED 2,500",
+              "About AED 1,111"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Speed to lead decides the result",
+        "paragraphs": [
+          "Property enquiries go cold fast because buyers enquire with several agents at once. Route new leads instantly to an agent, set a first-contact target measured in minutes, and use a WhatsApp template so the first reply is consistent. Record every attempt in the CRM so you can see whether poor results come from the campaign or the follow-up.",
+          "Lead response speed is one of the cheapest improvements available, and it often has a bigger impact than any change to targeting."
+        ]
+      },
+      {
+        "title": "Landing pages that convert property buyers",
+        "paragraphs": [],
+        "items": [
+          "One project or one clear offer per page, with price from, payment plan and handover date.",
+          "Floor plans, location and real images, not just renders.",
+          "Clear permit and developer details for trust.",
+          "WhatsApp and call options alongside a short form.",
+          "Fast loading on mobile, since most traffic comes from phones."
+        ]
+      },
+      {
+        "title": "Measure viewings and deals, not leads",
+        "paragraphs": [
+          "Connect your ad platforms to the CRM so every lead keeps its campaign source. Report weekly on qualified leads and viewings, and monthly on deals and commission by campaign. Feed qualified outcomes back to Google and Meta so both platforms learn which buyers matter.",
+          "Without this loop, campaigns optimise toward whoever fills in forms most easily, which in property is rarely the buyer you want."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "What is the best way to get real estate leads in Dubai?",
+        "Combine Google Search for buyers actively looking with Meta Ads to reach residents and overseas investors earlier, then qualify leads quickly through WhatsApp or calls and track viewings and deals in a CRM."
+      ],
+      [
+        "Are Meta Ads or Google Ads better for Dubai real estate?",
+        "They do different jobs. Google captures high intent searches, while Meta builds demand and reaches investors. Most brokerages get the best results using both and comparing them on cost per viewing."
+      ],
+      [
+        "How do I improve real estate lead quality in Dubai?",
+        "Add qualifying questions, use clear project and price details in ads, respond within minutes and import qualified outcomes from your CRM into the ad platforms."
+      ],
+      [
+        "Do property ads in Dubai need a permit?",
+        "Property advertising in Dubai is regulated by the Dubai Land Department and RERA. Check the current permit requirements with the Dubai Land Department before advertising."
+      ]
+    ],
+    "related": [
+      "/blog/lead-response-time-study",
+      "/blog/meta-ads-lead-generation-uae",
+      "/blog/google-ads-lead-generation-uae",
+      "/services/whatsapp-marketing"
+    ],
+    "sources": [
+      {
+        "label": "Dubai Land Department",
+        "url": "https://dubailand.gov.ae/"
+      }
+    ]
+  },
+  "immigration-consultant-lead-generation-uae": {
+    "service": "/services/lead-generation",
+    "cta": "Discuss lead generation for your consultancy",
+    "sections": [
+      {
+        "title": "The immigration lead quality problem",
+        "paragraphs": [
+          "Immigration and visa consultants in the UAE usually do not lack enquiries. They lack eligible ones. Ads about migrating to Canada, Australia or the UK attract huge interest, but many people do not meet the age, education, language, work experience or funds requirements of the programme. Counsellors spend their day on calls with people who cannot proceed.",
+          "The goal of paid advertising for an immigration consultancy is therefore not more leads. It is more eligible applicants who can afford the service and are ready to start."
+        ]
+      },
+      {
+        "title": "Advertise responsibly",
+        "paragraphs": [
+          "Immigration is a sensitive category. Never promise visas, approvals or jobs, and avoid claims about guaranteed outcomes. Google and Meta both restrict misleading claims, and some ad categories may require extra verification. Make the service, fees structure and next steps clear. Honest ads also attract better leads, because they set realistic expectations before the click."
+        ]
+      },
+      {
+        "title": "Google Ads: target programme-specific intent",
+        "paragraphs": [
+          "Search works best when keywords name a specific route or programme, such as skilled worker visa, Express Entry or study permit, combined with consultant or service terms. Generic searches like \"jobs abroad\" or \"free visa\" bring volume without eligibility."
+        ],
+        "items": [
+          "Build campaigns by destination and programme, each with a matching landing page.",
+          "Add negative keywords for free, jobs, salary, lottery and similar terms.",
+          "Use ad copy that states who the programme is for, for example professionals with a degree and several years of experience.",
+          "Track eligibility assessments booked, not just form submissions."
+        ]
+      },
+      {
+        "title": "Meta Ads: use the message to filter",
+        "paragraphs": [
+          "On Meta, creative does most of the targeting. Ads that speak to a specific profile, for example engineers with five years of experience considering Canada, attract more relevant people than broad ads about a better life abroad.",
+          "Use lead forms with qualifying questions such as age range, highest education, years of experience, English test status and destination. These answers let you route eligible leads straight to a counsellor and send others useful information instead of a sales call."
+        ]
+      },
+      {
+        "title": "Turn eligibility into a qualification score",
+        "paragraphs": [
+          "Create a simple scoring rule with your counsellors, based on the criteria that matter for each programme. Use it consistently in the CRM so marketing and sales judge campaigns the same way.",
+          "Illustrative example, not a client result: a consultancy scores leads as eligible, possibly eligible or not eligible from the form answers. Campaign A generates 300 leads with 15% eligible. Campaign B generates 120 leads with 45% eligible. B produces more eligible applicants (54 versus 45) for less counsellor time."
+        ],
+        "table": {
+          "headers": [
+            "Criteria",
+            "Eligible",
+            "Possibly eligible",
+            "Not eligible"
+          ],
+          "rows": [
+            [
+              "Education",
+              "Bachelor's or higher",
+              "Diploma",
+              "None stated"
+            ],
+            [
+              "Work experience",
+              "3+ years skilled",
+              "1 to 3 years",
+              "Under 1 year"
+            ],
+            [
+              "Language test",
+              "Taken or booked",
+              "Planning",
+              "Not planned"
+            ],
+            [
+              "Timeline",
+              "Within 6 months",
+              "6 to 12 months",
+              "Just exploring"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Offer an assessment, not a sales call",
+        "paragraphs": [
+          "A free or paid eligibility assessment is a strong offer for immigration consultancies. It gives the prospect something useful, sets expectations about the process and gives counsellors a structured first conversation. A small paid assessment fee can improve lead quality further because it filters out casual enquiries.",
+          "Use WhatsApp for confirmations and reminders, and measure show-up rates for assessments as part of campaign reporting."
+        ]
+      },
+      {
+        "title": "Measure what moves revenue",
+        "paragraphs": [],
+        "items": [
+          "Cost per eligible lead, by campaign and destination.",
+          "Assessment booking and show-up rates.",
+          "Retainer or contract signing rate after the assessment.",
+          "Revenue per signed client, compared with acquisition cost.",
+          "Time from enquiry to first contact."
+        ]
+      },
+      {
+        "title": "Close the loop with the ad platforms",
+        "paragraphs": [
+          "Send eligible lead and signed client events back to Google and Meta from your CRM. When the platforms know which people became clients, bidding shifts toward similar profiles. Without that feedback, campaigns keep finding people who are curious about moving abroad but are not ready or eligible."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "How can immigration consultants get more clients in the UAE?",
+        "Run programme-specific Google Search campaigns, use Meta Ads with clear eligibility messaging, qualify leads with form questions, offer an eligibility assessment and track signed clients by campaign."
+      ],
+      [
+        "Why are my immigration leads low quality?",
+        "Broad ads about moving abroad attract people who do not meet programme requirements. Use specific messaging, qualifying questions, negative keywords and CRM feedback to improve eligibility."
+      ],
+      [
+        "Can immigration consultants advertise on Google and Meta?",
+        "Yes, but ads must not make misleading claims or promise visas or approvals. Check the current advertising policies for both platforms before launching."
+      ],
+      [
+        "What should an immigration consultancy track from paid ads?",
+        "Track cost per eligible lead, assessment bookings and attendance, client sign-ups and revenue per client, not just cost per lead."
+      ]
+    ],
+    "related": [
+      "/blog/lead-generation-vs-lead-qualification",
+      "/blog/lead-form-optimisation",
+      "/resources/lead-quality-framework",
+      "/blog/improve-lead-quality-connection-rates"
+    ],
+    "sources": [
+      {
+        "label": "Google Ads Help: Best practices for generating high-quality leads",
+        "url": "https://support.google.com/google-ads/answer/13489421"
+      }
+    ]
+  },
   "meta-ads-audit-checklist-uae": {
     "service": "/services/meta-ads",
     "cta": "Discuss your Meta Ads and lead quality",
