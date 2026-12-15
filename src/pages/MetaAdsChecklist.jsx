@@ -1,5 +1,8 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import useInlineValidation from '../hooks/useInlineValidation.jsx'
+
+const emailMessages = { email: { missing: 'Please add your work email.' } }
 
 const stages = [
   { title: 'Account & Pixel Setup', items: ['Meta Business Manager account verified and permissions set correctly', 'Meta Pixel installed on all key pages (site-wide, not just landing page)', 'Pixel events firing correctly (PageView, Lead, Purchase, AddToCart, etc.) — tested via Meta Pixel Helper', 'Conversions API (CAPI) set up alongside pixel for better tracking accuracy', 'Domain verified in Business Manager (required for iOS 14+ tracking)', 'Custom conversions/events named clearly and mapped to actual business goals'] },
@@ -18,6 +21,7 @@ export default function MetaAdsChecklist() {
   const [checked, setChecked] = useState({})
   const [email, setEmail] = useState('')
   const [submitted, setSubmitted] = useState(false)
+  const { formProps, fieldProps, errorFor, validateForm } = useInlineValidation(emailMessages)
   const total = stages.reduce((sum, stage) => sum + stage.items.length, 0)
   const completed = Object.values(checked).filter(Boolean).length
   const percent = Math.round((completed / total) * 100)
@@ -42,7 +46,7 @@ export default function MetaAdsChecklist() {
       </div>
       <aside className="meta-checklist-side"><div className="meta-score-card"><p>Your readiness score</p><strong>{score}</strong><span>/ 100</span><div className="meta-score-bar"><i style={{ width: `${score}%` }} /></div><small>{score >= 80 ? 'Strong foundation' : score >= 50 ? 'Some gaps to fix' : 'Start with the basics'}</small></div><div className="meta-findings-card"><p>Stage breakdown</p>{findings.map((stage) => <div key={stage.title}><span>{stage.title}</span><b>{stage.rate}%</b></div>)}</div><button className="meta-reset" type="button" onClick={reset}>Reset checklist</button></aside>
     </div></section>
-    <section className="meta-download"><div className="container"><div><p className="resources-eyebrow">Take it with you</p><h2>Want the printable checklist?</h2><p>Get the full Meta Ads Launch Checklist as a PDF so you can use it before every campaign launch.</p></div><div className="meta-lead-form">{submitted ? <div className="meta-form-success"><strong>You're on the list.</strong><span>The PDF delivery can be connected to your email workflow here.</span></div> : <form onSubmit={(event) => { event.preventDefault(); if (email) setSubmitted(true) }}><label htmlFor="meta-checklist-email">Work email</label><div><input id="meta-checklist-email" type="email" required value={email} onChange={(event) => setEmail(event.target.value)} placeholder="you@company.com" /><button type="submit">Get the PDF →</button></div><small>No spam. Just the checklist.</small></form>}</div></div></section>
+    <section className="meta-download"><div className="container"><div><p className="resources-eyebrow">Take it with you</p><h2>Want the printable checklist?</h2><p>Get the full Meta Ads Launch Checklist as a PDF so you can use it before every campaign launch.</p></div><div className="meta-lead-form">{submitted ? <div className="meta-form-success"><strong>You're on the list.</strong><span>The PDF delivery can be connected to your email workflow here.</span></div> : <form onSubmit={(event) => { event.preventDefault(); if (validateForm(event.currentTarget)) setSubmitted(true) }} {...formProps}><label htmlFor="meta-checklist-email">Work email</label><div><input id="meta-checklist-email" type="email" required value={email} {...fieldProps('email')} onChange={(event) => setEmail(event.target.value)} placeholder="you@company.com" /><button type="submit">Get the PDF →</button></div>{errorFor('email')}<small>No spam. Just the checklist.</small></form>}</div></div></section>
     <section className="meta-service-cta"><div className="container"><p className="resources-eyebrow">Need help with the gaps?</p><h2>Turn the checklist into a campaign that can actually perform.</h2><p>If the audit exposes issues with tracking, creative, targeting or lead quality, we can work through them together.</p><Link to="/services/meta-ads">Explore Meta Ads Management →</Link></div></section>
     <div className="container meta-bottom-nav"><Link to="/resources">← Back to resources</Link></div>
   </main>
