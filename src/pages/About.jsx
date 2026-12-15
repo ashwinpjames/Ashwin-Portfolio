@@ -25,16 +25,16 @@ const industries = [
 ]
 
 const brandLogos = [
-  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1786969724/Vector-1.png', alt: 'Saudi Boost logo' },
-  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1786969724/Vector_2.png', alt: 'Asian Gold logo' },
-  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1786969724/notespaedia_logo_white_1.png', alt: 'Notespaedia logo' },
-  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1786969724/Vector.png', alt: 'Asian Gold logo' },
-  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1786969723/BOISIA.png', alt: 'BOISIA logo' },
-  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1786969723/Humns.png', alt: 'Humns logo' },
-  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1786969359/Dotcom_Logo_white_1.png', alt: 'Dotcom logo' },
-  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1787038702/attestation_LOGO_white_1_1.png', alt: 'World Attestation logo' },
-  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1787038701/prakriti_ayurveda-logo_white_2_1.png', alt: 'Prakriti Ayurveda logo' },
-  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/v1787038702/attestationLOGO_1_1.png', alt: 'Attestation logo' },
+  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/f_auto,q_auto/v1786969724/Vector-1.png', alt: 'Saudi Boost logo' },
+  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/f_auto,q_auto/v1786969724/Vector_2.png', alt: 'Asian Gold logo' },
+  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/f_auto,q_auto/v1786969724/notespaedia_logo_white_1.png', alt: 'Notespaedia logo' },
+  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/f_auto,q_auto/v1786969724/Vector.png', alt: 'Asian Gold logo' },
+  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/f_auto,q_auto/v1786969723/BOISIA.png', alt: 'BOISIA logo' },
+  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/f_auto,q_auto/v1786969723/Humns.png', alt: 'Humns logo' },
+  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/f_auto,q_auto/v1786969359/Dotcom_Logo_white_1.png', alt: 'Dotcom logo' },
+  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/f_auto,q_auto/v1787038702/attestation_LOGO_white_1_1.png', alt: 'World Attestation logo' },
+  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/f_auto,q_auto/v1787038701/prakriti_ayurveda-logo_white_2_1.png', alt: 'Prakriti Ayurveda logo' },
+  { src: 'https://res.cloudinary.com/fo4xyppd/image/upload/f_auto,q_auto/v1787038702/attestationLOGO_1_1.png', alt: 'Attestation logo' },
 ]
 
 function useAboutMotion() {

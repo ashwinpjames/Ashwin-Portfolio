@@ -1,7 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { Navigate, Route, Routes } from 'react-router-dom'
 import MainLayout from './layouts/MainLayout.jsx'
-import Home from './pages/Home.jsx'
 import { recordRenderedPage } from './page-assets.js'
 
 // Page-specific stylesheets. The keys are also used by scripts/prerender-seo.js (via the Vite
@@ -66,6 +65,7 @@ const routePage = (pageName, loadPage, styleNames = []) => {
   }
 }
 
+const Home = routePage('Home', () => import('./pages/Home.jsx'))
 const About = routePage('About', () => import('./pages/About.jsx'), ['about', 'about-editorial', 'portrait-card', 'portrait-mobile-fix', 'resume'])
 const Services = routePage('Services', () => import('./pages/Services.jsx'), ['services'])
 const ServiceDetail = routePage('ServiceDetail', () => import('./pages/ServiceDetail.jsx'), ['services', 'service-detail'])
