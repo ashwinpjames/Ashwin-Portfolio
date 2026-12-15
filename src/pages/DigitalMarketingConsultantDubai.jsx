@@ -97,7 +97,7 @@ export default function DigitalMarketingConsultantDubai() {
 
     <section className="lg-section lg-alt">
       <div className="container">
-        <div className="lg-heading"><p className="lg-eyebrow">The Approach</p><h2>One Connected Customer Journey, Not a Collection of Disconnected Channels</h2><p>As a <Link to="/">Performance Marketing Specialist</Link>, I look at how people discover your business, what persuades them to enquire and how the team follows up afterward.</p></div>
+        <div className="lg-heading"><p className="lg-eyebrow">The Approach</p><h2>One Connected Customer Journey, Not a Collection of Disconnected Channels</h2><p>As a <Link to="/">performance marketing consultant in Dubai</Link>, I look at how people discover your business, what persuades them to enquire and how the team follows up afterward.</p></div>
         <div className="lg-funnel">{['AUDIENCE','CHANNELS','LANDING PAGE','ENQUIRY','QUALIFICATION','SALES FOLLOW UP','OUTCOME'].map((item, i) => <div key={item}><strong>{item}</strong>{i < 6 && <span>→</span>}</div>)}</div>
         <p className="lg-principle">The goal is not simply more activity. It is a clearer path from marketing investment to meaningful business outcomes.</p>
       </div>

@@ -52,7 +52,7 @@ export default function SeoAiSearchBlog() {
         <div className="seo-ai-blog-meta"><span>Search &amp; Discovery</span><span>•</span><span>14 min read</span><span>•</span><span>August 24, 2026</span></div>
         <h1>SEO Is No Longer Just About Keywords: How Search Engines and AI Understand Websites in 2026</h1>
         <p className="seo-ai-blog-lede">What happens when search systems need to understand not only your page, but also who you are, what you do and what evidence supports it? My own search experiment changed how I think about modern SEO.</p>
-        <div className="seo-ai-blog-hero-links"><Link to="/">Ashwin James homepage</Link><Link to="/services/seo">Explore SEO services</Link></div>
+        <div className="seo-ai-blog-hero-links"><Link to="/">Ashwin James, performance marketing consultant</Link><Link to="/services/seo">Explore SEO services</Link></div>
       </header>
 
       <div className="seo-ai-blog-content">
