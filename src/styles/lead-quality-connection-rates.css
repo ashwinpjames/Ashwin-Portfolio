@@ -3,7 +3,7 @@
 .lq-hero{padding:2rem 0 3.2rem;border-bottom:1px solid var(--lq-line)}
 .lq-back{display:inline-flex;color:var(--lq-muted);font-size:.85rem;text-decoration:none;margin-bottom:2.2rem}
 .lq-back:hover,.lq-content a:hover,.lq-author a:hover{color:#fff}
-.lq-kicker{font-size:.7rem;font-weight:800;letter-spacing:.15em;color:var(--lq-accent);text-transform:uppercase}
+.lq-kicker{font-size:.75rem;font-weight:800;letter-spacing:.15em;color:var(--lq-accent);text-transform:uppercase}
 .lq-meta{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;margin:1.25rem 0;color:var(--lq-muted);font-size:.76rem}
 .lq-hero h1{max-width:980px;margin:1rem 0 1.2rem;color:#f8fafc;font-family:Manrope,Inter,sans-serif;font-size:clamp(2.25rem,5.2vw,4.6rem);line-height:1.08;letter-spacing:-.045em}
 .lq-lede{max-width:760px;color:#aab6c9;font-size:clamp(1.05rem,2vw,1.25rem);line-height:1.75}
@@ -13,12 +13,12 @@
 .lq-journey h2{margin:.55rem 0 1.35rem;color:#f4f7fc;font-size:clamp(1.25rem,2.5vw,1.8rem);letter-spacing:-.025em}
 .lq-journey-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.7rem}
 .lq-journey-stage{position:relative;display:flex;flex-direction:column;gap:.45rem;min-height:112px;padding:1rem;border:1px solid var(--lq-line);border-radius:.85rem;background:rgba(255,255,255,.025)}
-.lq-journey-stage span{color:var(--lq-accent);font-size:.7rem;font-weight:800;letter-spacing:.1em}
+.lq-journey-stage span{color:var(--lq-accent);font-size:.75rem;font-weight:800;letter-spacing:.1em}
 .lq-journey-stage strong{color:#f1f5fb;font-size:.98rem}
 .lq-journey-stage small{color:var(--lq-muted);font-size:.75rem;line-height:1.5}
 .lq-article-layout{display:grid;grid-template-columns:220px minmax(0,760px);gap:clamp(2rem,6vw,5.5rem);align-items:start;justify-content:center}
 .lq-toc{position:sticky;top:6rem;display:flex;flex-direction:column;gap:.65rem;padding:1rem 0;border-top:1px solid var(--lq-line)}
-.lq-toc>span{margin-bottom:.35rem;color:var(--lq-accent);font-size:.68rem;font-weight:800;letter-spacing:.13em}
+.lq-toc>span{margin-bottom:.35rem;color:var(--lq-accent);font-size:.75rem;font-weight:800;letter-spacing:.13em}
 .lq-toc a{color:var(--lq-muted);font-size:.78rem;line-height:1.45;text-decoration:none}
 .lq-toc a:hover{color:#fff}
 .lq-content{min-width:0;color:var(--lq-text);font-size:1rem;line-height:1.85;overflow-wrap:anywhere}

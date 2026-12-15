@@ -19,7 +19,7 @@
     opacity: 1;
     transform: none;
   }
-  .about-page.about-editorial .about-hero-copy > .home-eyebrow {
+  .about-page.about-editorial .about-hero-copy > .home-eyebrow{
     order: 1;
     margin: 0 0 .9rem;
     align-self: end;
@@ -58,7 +58,7 @@
     font-size: 1rem;
     line-height: 1.65;
   }
-  .about-page.about-editorial .about-hero-copy > .about-secondary {
+  .about-page.about-editorial .about-hero-copy > .about-secondary{
     order: 5;
     max-width: 62ch;
     margin: 0;
