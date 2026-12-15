@@ -1,5 +1,8 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import useInlineValidation from '../hooks/useInlineValidation.jsx'
+
+const emailMessages = { email: { missing: 'Please add your work email.' } }
 
 const stages = [
   {
@@ -52,10 +55,11 @@ export default function LeadQualityFramework() {
   const [email, setEmail] = useState('')
   const [submitted, setSubmitted] = useState(false)
   const stage = stages[active]
+  const { formProps, fieldProps, errorFor, validateForm } = useInlineValidation(emailMessages)
 
   const submit = (event) => {
     event.preventDefault()
-    if (!email.trim()) return
+    if (!validateForm(event.currentTarget)) return
     setSubmitted(true)
   }
 
@@ -70,7 +74,7 @@ export default function LeadQualityFramework() {
 
     <section className="lq-practice"><div className="container lq-container"><div className="lq-section-label">IN PRACTICE</div><h2>Four stages. One thread.<br /><span>One number that actually matters.</span></h2><p>The goal is not to report more metrics. It is to make the original source survive far enough down the funnel to influence budget decisions.</p><div className="lq-practice-list">{stages.map((item, index) => <button type="button" key={item.number} onClick={() => { setActive(index); window.scrollTo({ top: document.querySelector('.lq-model')?.offsetTop - 80 || 0, behavior: 'smooth' }) }}><i>{item.number}</i><span><strong>{item.title}</strong> — {index === 0 ? 'capture CPL, CPM, CTR and volume with UTM tagging.' : index === 1 ? 'score leads consistently and log disqualification reasons by source.' : index === 2 ? 'track deal value, cycle length and win/loss reason back to source.' : 'report revenue and CAC:LTV by channel and let economics drive budget.'}</span></button>)}</div></div></section>
 
-    <section className="lq-download"><div className="container lq-container"><div><p className="lq-section-label">GET THE FRAMEWORK</p><h2>Want the full framework offline?</h2><p>Get the 9 page Lead Quality Framework as a printable PDF for your team.</p></div><div className="lq-form-wrap">{submitted ? <div className="lq-success"><strong>You're on the list.</strong><span>We'll use this email for the framework download when delivery is connected.</span></div> : <form onSubmit={submit}><label htmlFor="lq-email">Work email</label><div><input id="lq-email" type="email" value={email} onChange={(event) => setEmail(event.target.value)} placeholder="you@company.com" required /><button type="submit">Get the framework</button></div></form>}</div></div></section>
+    <section className="lq-download"><div className="container lq-container"><div><p className="lq-section-label">GET THE FRAMEWORK</p><h2>Want the full framework offline?</h2><p>Get the 9 page Lead Quality Framework as a printable PDF for your team.</p></div><div className="lq-form-wrap">{submitted ? <div className="lq-success"><strong>You're on the list.</strong><span>We'll use this email for the framework download when delivery is connected.</span></div> : <form onSubmit={submit} {...formProps}><label htmlFor="lq-email">Work email</label><div><input id="lq-email" type="email" value={email} {...fieldProps('email')} onChange={(event) => setEmail(event.target.value)} placeholder="you@company.com" required /><button type="submit">Get the framework</button></div>{errorFor('email')}</form>}</div></div></section>
 
     <section className="lq-related"><div className="container lq-container"><p className="lq-section-label">GO DEEPER</p><div className="lq-related-grid"><Link to="/resources/utm-builder"><span>UTM Builder</span><small>Make source data survive the handoff.</small><b>↗</b></Link><Link to="/services/hubspot-crm-integration"><span>HubSpot CRM & Automation</span><small>Fix what happens after lead capture.</small><b>↗</b></Link><Link to="/services/performance-marketing-services"><span>Performance & Growth Marketing</span><small>Connect acquisition to business KPIs.</small><b>↗</b></Link></div><Link className="lq-back" to="/resources">← Back to resources</Link></div></section>
   </main>

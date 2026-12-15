@@ -18,6 +18,12 @@ const click = async (text) => {
   await act(async () => { link.dispatchEvent(new window.MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })) })
 }
 const submit = async (form) => act(async () => { form.dispatchEvent(new window.Event('submit', { bubbles: true, cancelable: true })) })
+const setValue = async (field, value) => act(async () => {
+  const proto = field.tagName === 'SELECT' ? window.HTMLSelectElement.prototype : field.tagName === 'TEXTAREA' ? window.HTMLTextAreaElement.prototype : window.HTMLInputElement.prototype
+  Object.getOwnPropertyDescriptor(proto, 'value').set.call(field, value)
+  field.dispatchEvent(new window.Event(field.tagName === 'SELECT' ? 'change' : 'input', { bubbles: true }))
+})
+const fill = async (form, values) => { for (const [name, value] of Object.entries(values)) await setValue(form.querySelector(`[name="${name}"]`), value) }
 
 // The fixture replaces the email transport at bundle time. No enquiry is transmitted.
 test('extra article routes and trailing-slash navigation retain authoritative metadata', async () => {
@@ -39,6 +45,16 @@ test('only successful enquiry delivery produces one lead event; duplicate submit
   window.history.replaceState(null, '', '/contact')
   delivery.reset(); window.dataLayer = []
   const form = document.querySelector('.contact-form')
+  await submit(form)
+  assert.equal(delivery.calls.length, 0, 'an empty form is not sent')
+  assert.equal(form.querySelector('[name="email"]').getAttribute('aria-invalid'), 'true')
+  assert.match(form.textContent, /Please add your email/)
+  await fill(form, { name: 'Example Tester', email: 'not-an-email', phone: '+971 50 000 0000', service: 'Meta Ads' })
+  await submit(form)
+  assert.equal(delivery.calls.length, 0, 'an invalid email is not sent')
+  assert.match(form.textContent, /Enter an email like/)
+  await fill(form, { email: 'test@example.com' })
+  assert.equal(form.querySelector('[name="email"]').getAttribute('aria-invalid'), null, 'the error clears as the visitor fixes it')
   await submit(form); await submit(form)
   assert.equal(delivery.calls.length, 1)
   assert.equal(window.dataLayer.length, 0)
@@ -50,6 +66,7 @@ test('only successful enquiry delivery produces one lead event; duplicate submit
 test('failed delivery remains retryable and produces no lead event', async () => {
   delivery.reset(); window.dataLayer = []
   const form = document.querySelector('.contact-form')
+  await fill(form, { name: 'Example Tester', email: 'test@example.com', phone: '+971 50 000 0000', service: 'Meta Ads' })
   await submit(form)
   const originalError = console.error
   console.error = () => {}
@@ -67,10 +84,12 @@ test('failed delivery remains retryable and produces no lead event', async () =>
 test('case study form success is distinct and analytics failure cannot break delivery', async () => {
   delivery.reset(); window.dataLayer = []
   const form = document.querySelector('.case-study-lead-form form')
+  await fill(form, { name: 'Example Tester', email: 'test@example.com', phone: '+971 50 000 0000', message: 'Audit my lead quality' })
   await submit(form)
   await act(async () => { delivery.pending.resolve({ status: 200 }) })
   assert.equal(window.dataLayer[0].form_id, 'case_study')
   delivery.reset(); window.dataLayer = { push() { throw new Error('Unavailable measurement') } }
+  await fill(form, { name: 'Example Tester', email: 'test@example.com', phone: '+971 50 000 0000', message: 'Audit my lead quality' })
   await submit(form)
   await act(async () => { delivery.pending.resolve({ status: 200 }) })
   assert.doesNotMatch(form.textContent, /Something went wrong/)
