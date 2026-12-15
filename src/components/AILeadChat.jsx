@@ -210,7 +210,7 @@ export default function AILeadChat() {
   return <div className="ai-lead-chat">
     {open && <section className="ai-chat-panel" aria-label="Website enquiry chat">
       <header className="ai-chat-header">
-        <img className="ai-chat-avatar" src="/ashwin-chatbot-mascot.svg" alt="" aria-hidden="true" />
+        <img className="ai-chat-avatar" src="/ashwin-chatbot-mascot.svg" alt="" aria-hidden="true" width="680" height="520" loading="lazy" decoding="async" />
         <div className="ai-chat-heading"><strong>Marketing assistant</strong><span><i /> Website enquiry</span></div>
         <button type="button" className="ai-chat-close" aria-label="Close chat" onClick={() => setOpen(false)}>×</button>
       </header>
@@ -264,6 +264,6 @@ export default function AILeadChat() {
       </form>}
       <p className="ai-chat-disclaimer">Your details are sent to Ashwin automatically. WhatsApp opens a message for you to send directly.</p>
     </section>}
-    {!open && <button className={`ai-chat-launcher${launcherNudge ? ' is-nudging' : ''}`} type="button" aria-expanded={false} aria-label="Start a website enquiry" onClick={() => setOpen(true)}><img className="ai-chat-launcher-mascot" src="/ashwin-chatbot-mascot.svg" alt="" /><span>Ask me</span></button>}
+    {!open && <button className={`ai-chat-launcher${launcherNudge ? ' is-nudging' : ''}`} type="button" aria-expanded={false} aria-label="Start a website enquiry" onClick={() => setOpen(true)}><img className="ai-chat-launcher-mascot" src="/ashwin-chatbot-mascot.svg" alt="" width="680" height="520" loading="lazy" decoding="async" /><span>Ask me</span></button>}
   </div>
 }

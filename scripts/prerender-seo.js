@@ -25,14 +25,29 @@ const chunkCss = (key, seen = new Set()) => {
 // Route pages are lazy loaded with their stylesheets, so the HTML template only links the global
 // CSS. Link the rendered page's CSS too, in the order the client loads it, so the first paint is
 // styled and nothing jumps when JavaScript arrives. The client skips stylesheets already linked.
+// JavaScript files a manifest chunk needs: its own file and the chunks it statically imports.
+const chunkJs = (key, seen = new Set()) => {
+  const chunk = manifest[key]
+  if (!chunk || seen.has(key)) return []
+  seen.add(key)
+  return [...(chunk.file.endsWith('.js') ? [chunk.file] : []), ...(chunk.imports || []).flatMap((importKey) => chunkJs(importKey, seen))]
+}
+const globalJs = new Set(chunkJs('index.html'))
+
+// Also modulepreload the rendered page's own chunk, so the browser fetches it alongside the entry
+// script instead of discovering it only after the entry has run.
 const pageCssLinks = () => {
-  const files = takeRenderedPages().flatMap(({ pageName, styleNames }) => [
+  const pages = takeRenderedPages()
+  const files = pages.flatMap(({ pageName, styleNames }) => [
     ...styleNames.flatMap((styleName) => chunkCss(`src/styles/${styleName}.css`)),
     ...chunkCss(`src/pages/${pageName}.jsx`),
   ])
   const globalCss = new Set(chunkCss('index.html'))
-  return [...new Set(files)].filter((file) => !globalCss.has(file))
-    .map((file) => `<link rel="stylesheet" crossorigin href="/${file}">`).join('\n    ')
+  const scripts = [...new Set(pages.flatMap(({ pageName }) => chunkJs(`src/pages/${pageName}.jsx`)))].filter((file) => !globalJs.has(file))
+  return [
+    ...[...new Set(files)].filter((file) => !globalCss.has(file)).map((file) => `<link rel="stylesheet" crossorigin href="/${file}">`),
+    ...scripts.map((file) => `<link rel="modulepreload" crossorigin href="/${file}">`),
+  ].join('\n    ')
 }
 
 const escapeHtml = (value) => value
