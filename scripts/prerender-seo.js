@@ -6,7 +6,34 @@ const distDir = path.resolve('dist')
 const serverEntryPath = path.resolve('dist-server/entry-server.js')
 const templatePath = path.join(distDir, 'index.html')
 const template = fs.readFileSync(templatePath, 'utf8')
-const { render } = await import(serverEntryPath)
+const { render, takeRenderedPages } = await import(serverEntryPath)
+const manifest = JSON.parse(fs.readFileSync(path.join(distDir, '.vite/manifest.json'), 'utf8'))
+
+// CSS files a manifest chunk needs: the chunk itself when it is a stylesheet, its own CSS and
+// the CSS of the chunks it statically imports.
+const chunkCss = (key, seen = new Set()) => {
+  const chunk = manifest[key]
+  if (!chunk || seen.has(key)) return []
+  seen.add(key)
+  return [
+    ...(chunk.imports || []).flatMap((importKey) => chunkCss(importKey, seen)),
+    ...(chunk.css || []),
+    ...(chunk.file.endsWith('.css') ? [chunk.file] : []),
+  ]
+}
+
+// Route pages are lazy loaded with their stylesheets, so the HTML template only links the global
+// CSS. Link the rendered page's CSS too, in the order the client loads it, so the first paint is
+// styled and nothing jumps when JavaScript arrives. The client skips stylesheets already linked.
+const pageCssLinks = () => {
+  const files = takeRenderedPages().flatMap(({ pageName, styleNames }) => [
+    ...styleNames.flatMap((styleName) => chunkCss(`src/styles/${styleName}.css`)),
+    ...chunkCss(`src/pages/${pageName}.jsx`),
+  ])
+  const globalCss = new Set(chunkCss('index.html'))
+  return [...new Set(files)].filter((file) => !globalCss.has(file))
+    .map((file) => `<link rel="stylesheet" crossorigin href="/${file}">`).join('\n    ')
+}
 
 const escapeHtml = (value) => value
   .replace(/&/g, '&amp;')
@@ -18,7 +45,11 @@ const escapeHtml = (value) => value
 const buildPage = async (pathname, [title, description]) => {
   let html = template
   const renderedApp = await render(pathname)
-  html = html.replace('<div id="root"></div>', `<div id="root">${renderedApp}</div>`)
+  // A replacer function, not a string: '$$' in page content (e.g. a schema priceRange) would
+  // otherwise collapse to '$', making the HTML differ from the client render (React error 418).
+  html = html.replace('<div id="root"></div>', () => `<div id="root">${renderedApp}</div>`)
+  const cssLinks = pageCssLinks()
+  if (cssLinks) html = html.replace(/(<link rel="stylesheet" crossorigin href="\/assets\/index-[^"]+\.css">)/, `$1\n    ${cssLinks}`)
   html = html.replace(/<title>[^<]*<\/title>/i, `<title>${escapeHtml(title)}</title>`)
   html = html.replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/>/i, `<meta name="description" content="${escapeHtml(description)}" />`)
   html = html.replace(/<meta\s+property="og:(title|description)"\s+content="[^"]*"\s*\/>/gi, (_, field) => `<meta property="og:${field}" content="${escapeHtml(field === 'title' ? title : description)}" />`)
@@ -64,3 +95,6 @@ if (fs.existsSync(sitemapFile)) {
   fs.writeFileSync(sitemapFile, sitemap, 'utf8')
   console.log(`Added lastmod to ${Object.keys(lastModified).length} sitemap URLs.`)
 }
+
+// The manifest is only a build input; don't deploy it.
+fs.rmSync(path.join(distDir, '.vite'), { recursive: true, force: true })
