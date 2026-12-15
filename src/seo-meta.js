@@ -1,6 +1,6 @@
 export const routeMeta = {
   '/privacy': ['Privacy & Contact | Ashwin James', 'How this portfolio handles enquiry details, external contact services and website measurement, and how to contact Ashwin James with a privacy question.'],
-  '/': ['Performance Marketing Specialist in Dubai | Ashwin James', 'Performance marketing services for UAE businesses: Meta Ads, Google Ads, landing pages and CRM. Work directly with Ashwin James to improve lead quality.'],
+  '/': ['Performance Marketing Consultant & Specialist in Dubai, UAE', 'Work directly with a Dubai performance marketing consultant, not an agency account manager. Meta Ads, Google Ads, landing pages and CRM. Free consultation.'],
   '/about': ['About Ashwin James | Performance Marketer in Dubai', 'Meet Ashwin James, a Dubai-based performance marketing specialist working across Meta Ads, Google Ads, lead generation, HubSpot CRM, analytics and conversion.'],
   '/services': ['Marketing Services: Paid Ads, CRO & CRM | Ashwin James', 'Meta Ads, Google Ads, lead generation, CRO, HubSpot CRM, SEO and website services for UAE businesses, all built around qualified leads and revenue.'],
   '/services/google-ads': ['Google Ads Specialist in UAE | Ashwin James', 'Google Ads specialist in UAE helping businesses win qualified leads with search campaigns, conversion tracking, landing pages and optimisation.'],
@@ -9,7 +9,7 @@ export const routeMeta = {
   '/services/website-development': ['Website Development in Dubai | Ashwin James', 'Website development in Dubai focused on fast, conversion focused websites that support SEO, lead generation, analytics and measurable marketing performance.'],
   '/services/lead-generation': ['Lead Generation Specialist in Dubai | Ashwin James', 'Lead generation specialist in Dubai helping businesses attract, qualify and convert better leads with paid ads, landing pages and CRM workflows.'],
   '/services/cro': ['CRO Specialist in Dubai, UAE | Ashwin James', 'CRO specialist in Dubai turning more website visitors into qualified leads through landing page optimisation, testing, analytics and funnel fixes.'],
-  '/services/performance-marketing-services': ['Performance Marketing Services in Dubai | Ashwin James', 'Performance marketing services in Dubai connecting paid acquisition, conversion optimisation, analytics, CRM and lead quality to measurable business outcomes.'],
+  '/services/performance-marketing-services': ['Performance Marketing Services in Dubai & UAE | Ashwin James', 'Performance marketing services in Dubai and the UAE: Meta Ads, Google Ads, landing pages, tracking and CRM, run as one lead system. Free consultation.'],
   '/services/digital-marketing-consultant-dubai': ['Digital Marketing Consultant in Dubai | Ashwin James', 'Digital marketing consultant in Dubai helping businesses plan paid ads, SEO, lead generation, CRO, analytics and CRM around measurable goals.'],
   '/services/whatsapp-marketing': ['WhatsApp Marketing Specialist in UAE | Ashwin James', 'WhatsApp marketing specialist in UAE helping businesses turn leads into conversations through structured messaging, follow ups and conversion focused workflows.'],
   '/services/hubspot-crm-integration': ['HubSpot CRM Integration Specialist in UAE | Ashwin James', 'HubSpot CRM integration specialist in UAE connecting lead capture, CRM data, automation, qualification and sales workflows for measurable growth.'],
@@ -67,5 +67,5 @@ export const routeMeta = {
   '/blog/google-ads-conversion-tracking': ['Google Ads Conversion Tracking: What to Measure', 'Learn what Google Ads conversion tracking should measure, how GA4 and Google Tag Manager fit together, and how to diagnose tracking problems.'],
   '/blog/conversion-tracking-performance-marketing': ['Why Conversion Tracking Matters in Performance Marketing', 'Why conversion tracking matters in performance marketing, how it changes optimisation decisions and how analytics connects ad spend with revenue.'],
   '/blog/improve-lead-quality-connection-rates': ['15 Ways to Improve Lead Quality and Connection Rates', 'Learn 15 practical ways to improve lead quality, increase lead connection rates, measure speed to lead and connect Meta Ads with CRM and sales outcomes.'],
-  '/contact': ['Contact Ashwin James | Performance Marketing Specialist', 'Contact Ashwin James to discuss performance marketing, paid ads, lead generation, CRM, conversion optimisation and growth opportunities for your business.'],
+  '/contact': ['Contact Ashwin James | Performance Marketing Consultant', 'Contact Ashwin James to discuss performance marketing, paid ads, lead generation, CRM, conversion optimisation and growth opportunities for your business.'],
 }

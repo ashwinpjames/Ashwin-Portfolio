@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { whatsappUrl } from '../../utils/contact.js'
 
 const faqs = [
+  ['What does a performance marketing consultant do?', 'A performance marketing consultant plans and improves paid acquisition against measurable outcomes. I audit your Meta Ads and Google Ads, tracking, landing pages and CRM follow up, then run and optimise campaigns around qualified leads and cost per customer, not clicks.'],
+  ['Should I hire a performance marketing consultant or an agency?', 'A consultant suits businesses that want senior, hands-on ownership and direct communication. You work with me on strategy and delivery rather than through an account manager, and you keep full ownership of your ad accounts and data.'],
   ['What budget do I need?', 'The right budget depends on your business, industry and objectives. I recommend a realistic level of spend during the consultation, never a one size fits all figure.'],
   ['Do you only work with UAE businesses?', 'I primarily work with UAE businesses, as well as companies targeting the UAE market or expanding into the region.'],
   ['Do you work on monthly retainers?', 'Yes. Most engagements are monthly retainers so campaigns, reporting and strategy can improve continuously.'],

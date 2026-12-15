@@ -44,7 +44,7 @@ export default function HormoziMetaAdsStrategy() {
         <div className="hormozi-meta"><span>Meta Ads Strategy</span><span>•</span><span>10 min read</span><span>•</span><span>August 2026</span></div>
         <h1>Steal Like an Artist: What Alex Hormozi’s Meta Ads Strategy Reveals About Creative Targeting</h1>
         <p className="hormozi-lede">Instead of trying to guess which audience to select in the ad set, Hormozi’s creative system repeatedly tells Meta who the ad is for. Here is what that pattern can teach performance marketers about creative volume, specificity and post Andromeda advertising.</p>
-        <div className="hormozi-hero-links"><Link to="/">Ashwin James homepage</Link><Link to="/services/meta-ads">Explore Meta Ads services</Link></div>
+        <div className="hormozi-hero-links"><Link to="/">Performance marketing consultant in Dubai</Link><Link to="/services/meta-ads">Explore Meta Ads services</Link></div>
       </header>
 
       <div className="hormozi-content">
