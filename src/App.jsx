@@ -2,86 +2,144 @@ import { lazy, Suspense } from 'react'
 import { Navigate, Route, Routes } from 'react-router-dom'
 import MainLayout from './layouts/MainLayout.jsx'
 import Home from './pages/Home.jsx'
+import { recordRenderedPage } from './page-assets.js'
 
-const lazyWithStyles = (loadPage, loadStyles = []) => lazy(async () => {
-  await Promise.all(loadStyles.map((loadStyle) => loadStyle()))
-  return loadPage()
-})
+// Page-specific stylesheets. The keys are also used by scripts/prerender-seo.js (via the Vite
+// manifest, as src/styles/<key>.css) to link each route's CSS in its pre-rendered HTML, so the
+// first paint is already styled instead of jumping into place once JavaScript loads.
+const pageStyles = {
+  'about': () => import('./styles/about.css'),
+  'about-editorial': () => import('./styles/about-editorial.css'),
+  'algorithm-blog': () => import('./styles/algorithm-blog.css'),
+  'blog': () => import('./styles/blog.css'),
+  'blog-heading-fix': () => import('./styles/blog-heading-fix.css'),
+  'blog-prompt-architect': () => import('./styles/blog-prompt-architect.css'),
+  'calendly': () => import('./styles/calendly.css'),
+  'case-studies': () => import('./styles/case-studies.css'),
+  'contact': () => import('./styles/contact.css'),
+  'contact-method-colors': () => import('./styles/contact-method-colors.css'),
+  'content-angles-blog': () => import('./styles/content-angles-blog.css'),
+  'cpm-blog': () => import('./styles/cpm-blog.css'),
+  'creative-targeting-blog': () => import('./styles/creative-targeting-blog.css'),
+  'crm-case': () => import('./styles/crm-case.css'),
+  'cro-service': () => import('./styles/cro-service.css'),
+  'ctr-blog': () => import('./styles/ctr-blog.css'),
+  'freelance-marketing-consultant-blog': () => import('./styles/freelance-marketing-consultant-blog.css'),
+  'hormozi-blog': () => import('./styles/hormozi-blog.css'),
+  'increase-aov-blog': () => import('./styles/increase-aov-blog.css'),
+  'lead-generation-right-leads-blog': () => import('./styles/lead-generation-right-leads-blog.css'),
+  'lead-generation-service': () => import('./styles/lead-generation-service.css'),
+  'lead-quality': () => import('./styles/lead-quality.css'),
+  'lead-quality-blog': () => import('./styles/lead-quality-blog.css'),
+  'lead-quality-connection-rates': () => import('./styles/lead-quality-connection-rates.css'),
+  'lead-response-time': () => import('./styles/lead-response-time.css'),
+  'marketing-concepts-blog': () => import('./styles/marketing-concepts-blog.css'),
+  'meta-ads-leads-no-sales-blog': () => import('./styles/meta-ads-leads-no-sales-blog.css'),
+  'meta-checklist': () => import('./styles/meta-checklist.css'),
+  'meta-creative-library': () => import('./styles/meta-creative-library.css'),
+  'paid-ads-specialist-blog': () => import('./styles/paid-ads-specialist-blog.css'),
+  'performance-marketing-salary-blog': () => import('./styles/performance-marketing-salary-blog.css'),
+  'performance-marketing-specialist-blog': () => import('./styles/performance-marketing-specialist-blog.css'),
+  'portrait-card': () => import('./styles/portrait-card.css'),
+  'portrait-mobile-fix': () => import('./styles/portrait-mobile-fix.css'),
+  'resources': () => import('./styles/resources.css'),
+  'resume': () => import('./styles/resume.css'),
+  'seo-ai-blog': () => import('./styles/seo-ai-blog.css'),
+  'service-detail': () => import('./styles/service-detail.css'),
+  'service-landing': () => import('./styles/service-landing.css'),
+  'services': () => import('./styles/services.css'),
+  'utm-builder': () => import('./styles/utm-builder.css'),
+  'whatsapp-marketing-service': () => import('./styles/whatsapp-marketing-service.css'),
+  'wordpress-service': () => import('./styles/wordpress-service.css'),
+}
 
-const About = lazyWithStyles(() => import('./pages/About.jsx'), [() => import('./styles/about.css'), () => import('./styles/about-editorial.css'), () => import('./styles/portrait-card.css'), () => import('./styles/portrait-mobile-fix.css'), () => import('./styles/resume.css')])
-const Services = lazyWithStyles(() => import('./pages/Services.jsx'), [() => import('./styles/services.css')])
-const ServiceDetail = lazyWithStyles(() => import('./pages/ServiceDetail.jsx'), [() => import('./styles/services.css'), () => import('./styles/service-detail.css')])
-const ServiceLanding = lazyWithStyles(() => import('./pages/ServiceLanding.jsx'), [() => import('./styles/service-landing.css')])
-const MetaAdsService = lazyWithStyles(() => import('./pages/MetaAdsService.jsx'), [() => import('./styles/services.css'), () => import('./styles/service-detail.css')])
-const PerformanceMarketingService = lazyWithStyles(() => import('./pages/PerformanceMarketingService.jsx'), [() => import('./styles/services.css'), () => import('./styles/service-detail.css')])
-const DigitalMarketingConsultantDubai = lazy(() => import('./pages/DigitalMarketingConsultantDubai.jsx'))
-const LeadGenerationService = lazyWithStyles(() => import('./pages/LeadGenerationService.jsx'), [() => import('./styles/lead-generation-service.css')])
-const CROService = lazyWithStyles(() => import('./pages/CROService.jsx'), [() => import('./styles/cro-service.css')])
-const WhatsAppMarketingService = lazyWithStyles(() => import('./pages/WhatsAppMarketingService.jsx'), [() => import('./styles/whatsapp-marketing-service.css')])
-const HubSpotCRMService = lazyWithStyles(() => import('./pages/HubSpotCRMService.jsx'), [() => import('./styles/services.css'), () => import('./styles/service-detail.css')])
-const WordPressService = lazyWithStyles(() => import('./pages/WordPressService.jsx'), [() => import('./styles/wordpress-service.css')])
-const CaseStudies = lazyWithStyles(() => import('./pages/CaseStudies.jsx'), [() => import('./styles/case-studies.css')])
-const CrmCaseStudy = lazyWithStyles(() => import('./pages/CrmCaseStudy.jsx'), [() => import('./styles/case-studies.css'), () => import('./styles/crm-case.css')])
-const MetaTrackingCaseStudy = lazyWithStyles(() => import('./pages/MetaTrackingCaseStudy.jsx'), [() => import('./styles/case-studies.css'), () => import('./styles/crm-case.css')])
-const MetaAdsAlgorithmBlog = lazyWithStyles(() => import('./pages/MetaAdsAlgorithmBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/algorithm-blog.css')])
-const MetaAndromedaUpdate2026Blog = lazyWithStyles(() => import('./pages/MetaAndromedaUpdate2026Blog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/algorithm-blog.css')])
-const HormoziMetaAdsStrategy = lazyWithStyles(() => import('./pages/HormoziMetaAdsStrategy.jsx'), [() => import('./styles/blog.css'), () => import('./styles/hormozi-blog.css')])
-const LeadQualityBenchmarksBlog = lazyWithStyles(() => import('./pages/LeadQualityBenchmarksBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/lead-quality-blog.css')])
-const SeoAiSearchBlog = lazyWithStyles(() => import('./pages/SeoAiSearchBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/seo-ai-blog.css')])
-const MarketingConceptsBlog = lazyWithStyles(() => import('./pages/MarketingConceptsBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/marketing-concepts-blog.css')])
-const IncreaseAverageOrderValueBlog = lazyWithStyles(() => import('./pages/IncreaseAverageOrderValueBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/increase-aov-blog.css')])
-const ContentAnglesStrategyBlog = lazyWithStyles(() => import('./pages/ContentAnglesStrategyBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/content-angles-blog.css')])
-const CTRExplainedBlog = lazyWithStyles(() => import('./pages/CTRExplainedBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/ctr-blog.css')])
-const CPMExplainedBlog = lazyWithStyles(() => import('./pages/CPMExplainedBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/cpm-blog.css')])
-const LeadGenerationRightLeadsBlog = lazyWithStyles(() => import('./pages/LeadGenerationRightLeadsBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/lead-generation-right-leads-blog.css')])
-const CreativeIsTheNewTargetingBlog = lazyWithStyles(() => import('./pages/CreativeIsTheNewTargetingBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/creative-targeting-blog.css')])
-const MetaAdsLeadsNoSalesBlog = lazyWithStyles(() => import('./pages/MetaAdsLeadsNoSalesBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/meta-ads-leads-no-sales-blog.css')])
-const FreelanceMarketingConsultantUaeBlog = lazyWithStyles(() => import('./pages/FreelanceMarketingConsultantUaeBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/freelance-marketing-consultant-blog.css')])
-const PaidAdsSpecialistUaeBlog = lazyWithStyles(() => import('./pages/PaidAdsSpecialistUaeBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/paid-ads-specialist-blog.css')])
-const PerformanceMarketingSpecialistBlog = lazyWithStyles(() => import('./pages/PerformanceMarketingSpecialistBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const BestPerformanceMarketingSpecialistBlog = lazyWithStyles(() => import('./pages/BestPerformanceMarketingSpecialistBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const PerformanceMarketingDubaiGuideBlog = lazyWithStyles(() => import('./pages/PerformanceMarketingDubaiGuideBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const FreelanceInvoiceGeneratorBlog = lazyWithStyles(() => import('./pages/FreelanceInvoiceGeneratorBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/freelance-marketing-consultant-blog.css')])
-const PerformanceMarketingVsDigitalMarketingBlog = lazyWithStyles(() => import('./pages/PerformanceMarketingVsDigitalMarketingBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const PerformanceMarketingStrategyUaeBlog = lazyWithStyles(() => import('./pages/PerformanceMarketingStrategyUaeBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const PerformanceMarketingMetricsBlog = lazyWithStyles(() => import('./pages/PerformanceMarketingMetricsBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const PerformanceMarketingSalaryBlog = lazyWithStyles(() => import('./pages/PerformanceMarketingSalaryBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-salary-blog.css')])
-const MetaAdsLeadGenerationUaeBlog = lazyWithStyles(() => import('./pages/MetaAdsLeadGenerationUaeBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const MetaAdsCampaignStructureBlog = lazyWithStyles(() => import('./pages/MetaAdsCampaignStructureBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const GoogleAdsLeadGenerationUaeBlog = lazyWithStyles(() => import('./pages/GoogleAdsLeadGenerationUaeBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const GoogleAdsVsMetaAdsBlog = lazyWithStyles(() => import('./pages/GoogleAdsVsMetaAdsBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const GoogleSearchAdsLeadGenerationCampaignBlog = lazyWithStyles(() => import('./pages/GoogleSearchAdsLeadGenerationCampaignBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const GoogleAdsClicksNotTurningIntoLeadsBlog = lazyWithStyles(() => import('./pages/GoogleAdsClicksNotTurningIntoLeadsBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const GoogleAdsKeywordIntentBlog = lazyWithStyles(() => import('./pages/GoogleAdsKeywordIntentBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const GoogleAdsLeadQualityBlog = lazyWithStyles(() => import('./pages/GoogleAdsLeadQualityBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const GoogleAdsConversionTrackingBlog = lazyWithStyles(() => import('./pages/GoogleAdsConversionTrackingBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const ConversionTrackingPerformanceMarketingBlog = lazyWithStyles(() => import('./pages/ConversionTrackingPerformanceMarketingBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const LeadGenerationVsLeadQualificationBlog = lazyWithStyles(() => import('./pages/LeadGenerationVsLeadQualificationBlog.jsx'), [() => import('./styles/blog.css')])
-const LeadQualityConnectionRatesBlog = lazyWithStyles(() => import('./pages/LeadQualityConnectionRatesBlog.jsx'), [() => import('./styles/lead-quality-connection-rates.css')])
-const LeadFormOptimisationBlog = lazyWithStyles(() => import('./pages/LeadFormOptimisationBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const CostPerLeadVsCostPerCustomerBlog = lazyWithStyles(() => import('./pages/CostPerLeadVsCostPerCustomerBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const MarketingSalesFunnelSalesPipelineBlog = lazyWithStyles(() => import('./pages/MarketingSalesFunnelSalesPipelineBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const CrmLeadTrackingPaidAdsBlog = lazyWithStyles(() => import('./pages/CrmLeadTrackingPaidAdsBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const Ga4PerformanceMarketingBlog = lazyWithStyles(() => import('./pages/Ga4PerformanceMarketingBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const PaidAdvertisingRoiBlog = lazyWithStyles(() => import('./pages/PaidAdvertisingRoiBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const CustomerAcquisitionCostVsCplBlog = lazyWithStyles(() => import('./pages/CustomerAcquisitionCostVsCplBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const RoasVsRoiBlog = lazyWithStyles(() => import('./pages/RoasVsRoiBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const CrmDataForPaidAdsBlog = lazyWithStyles(() => import('./pages/CrmDataForPaidAdsBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const MarketingAttributionBlog = lazyWithStyles(() => import('./pages/MarketingAttributionBlog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
-const Resources = lazyWithStyles(() => import('./pages/Resources.jsx'), [() => import('./styles/resources.css')])
-const MetaCreativeLibrary = lazyWithStyles(() => import('./pages/MetaCreativeLibrary.jsx'), [() => import('./styles/meta-creative-library.css')])
-const CampaignBudgetCalculator = lazyWithStyles(() => import('./pages/CampaignBudgetCalculator.jsx'), [() => import('./styles/resources.css')])
-const UTMBuilder = lazyWithStyles(() => import('./pages/UTMBuilder.jsx'), [() => import('./styles/resources.css'), () => import('./styles/utm-builder.css')])
-const MetaAdsChecklist = lazyWithStyles(() => import('./pages/MetaAdsChecklist.jsx'), [() => import('./styles/resources.css'), () => import('./styles/meta-checklist.css')])
-const LeadQualityFramework = lazyWithStyles(() => import('./pages/LeadQualityFramework.jsx'), [() => import('./styles/resources.css'), () => import('./styles/lead-quality.css')])
-const BlogPromptArchitect = lazyWithStyles(() => import('./pages/BlogPromptArchitect.jsx'), [() => import('./styles/resources.css'), () => import('./styles/blog-prompt-architect.css')])
-const LeadResponseTimeBlog = lazyWithStyles(() => import('./pages/LeadResponseTimeBlog.jsx'), [() => import('./styles/lead-response-time.css')])
-const Blog = lazyWithStyles(() => import('./pages/Blog.jsx'), [() => import('./styles/blog.css'), () => import('./styles/blog-heading-fix.css')])
-const Contact = lazyWithStyles(() => import('./pages/Contact.jsx'), [() => import('./styles/contact.css'), () => import('./styles/contact-method-colors.css'), () => import('./styles/calendly.css')])
-const Privacy = lazy(() => import('./pages/Privacy.jsx'))
-const PlaceholderPage = lazy(() => import('./pages/PlaceholderPage.jsx'))
+// A lazily loaded route page. Its stylesheets load before it renders on client-side navigation,
+// and during server rendering the page records itself so the prerender step can add its CSS links.
+const routePage = (pageName, loadPage, styleNames = []) => {
+  const LazyPage = lazy(async () => {
+    await Promise.all(styleNames.map((styleName) => pageStyles[styleName]()))
+    return loadPage()
+  })
+  return function RoutePage(props) {
+    recordRenderedPage(pageName, styleNames)
+    return <LazyPage {...props} />
+  }
+}
 
-const AcquisitionArticle = lazyWithStyles(() => import('./pages/AcquisitionArticle.jsx'), [() => import('./styles/blog.css'), () => import('./styles/performance-marketing-specialist-blog.css')])
+const About = routePage('About', () => import('./pages/About.jsx'), ['about', 'about-editorial', 'portrait-card', 'portrait-mobile-fix', 'resume'])
+const Services = routePage('Services', () => import('./pages/Services.jsx'), ['services'])
+const ServiceDetail = routePage('ServiceDetail', () => import('./pages/ServiceDetail.jsx'), ['services', 'service-detail'])
+const ServiceLanding = routePage('ServiceLanding', () => import('./pages/ServiceLanding.jsx'), ['service-landing'])
+const MetaAdsService = routePage('MetaAdsService', () => import('./pages/MetaAdsService.jsx'), ['services', 'service-detail'])
+const PerformanceMarketingService = routePage('PerformanceMarketingService', () => import('./pages/PerformanceMarketingService.jsx'), ['services', 'service-detail'])
+const DigitalMarketingConsultantDubai = routePage('DigitalMarketingConsultantDubai', () => import('./pages/DigitalMarketingConsultantDubai.jsx'))
+const LeadGenerationService = routePage('LeadGenerationService', () => import('./pages/LeadGenerationService.jsx'), ['lead-generation-service'])
+const CROService = routePage('CROService', () => import('./pages/CROService.jsx'), ['cro-service'])
+const WhatsAppMarketingService = routePage('WhatsAppMarketingService', () => import('./pages/WhatsAppMarketingService.jsx'), ['whatsapp-marketing-service'])
+const HubSpotCRMService = routePage('HubSpotCRMService', () => import('./pages/HubSpotCRMService.jsx'), ['services', 'service-detail'])
+const WordPressService = routePage('WordPressService', () => import('./pages/WordPressService.jsx'), ['wordpress-service'])
+const CaseStudies = routePage('CaseStudies', () => import('./pages/CaseStudies.jsx'), ['case-studies'])
+const CrmCaseStudy = routePage('CrmCaseStudy', () => import('./pages/CrmCaseStudy.jsx'), ['case-studies', 'crm-case'])
+const MetaTrackingCaseStudy = routePage('MetaTrackingCaseStudy', () => import('./pages/MetaTrackingCaseStudy.jsx'), ['case-studies', 'crm-case'])
+const MetaAdsAlgorithmBlog = routePage('MetaAdsAlgorithmBlog', () => import('./pages/MetaAdsAlgorithmBlog.jsx'), ['blog', 'algorithm-blog'])
+const MetaAndromedaUpdate2026Blog = routePage('MetaAndromedaUpdate2026Blog', () => import('./pages/MetaAndromedaUpdate2026Blog.jsx'), ['blog', 'algorithm-blog'])
+const HormoziMetaAdsStrategy = routePage('HormoziMetaAdsStrategy', () => import('./pages/HormoziMetaAdsStrategy.jsx'), ['blog', 'hormozi-blog'])
+const LeadQualityBenchmarksBlog = routePage('LeadQualityBenchmarksBlog', () => import('./pages/LeadQualityBenchmarksBlog.jsx'), ['blog', 'lead-quality-blog'])
+const SeoAiSearchBlog = routePage('SeoAiSearchBlog', () => import('./pages/SeoAiSearchBlog.jsx'), ['blog', 'seo-ai-blog'])
+const MarketingConceptsBlog = routePage('MarketingConceptsBlog', () => import('./pages/MarketingConceptsBlog.jsx'), ['blog', 'marketing-concepts-blog'])
+const IncreaseAverageOrderValueBlog = routePage('IncreaseAverageOrderValueBlog', () => import('./pages/IncreaseAverageOrderValueBlog.jsx'), ['blog', 'increase-aov-blog'])
+const ContentAnglesStrategyBlog = routePage('ContentAnglesStrategyBlog', () => import('./pages/ContentAnglesStrategyBlog.jsx'), ['blog', 'content-angles-blog'])
+const CTRExplainedBlog = routePage('CTRExplainedBlog', () => import('./pages/CTRExplainedBlog.jsx'), ['blog', 'ctr-blog'])
+const CPMExplainedBlog = routePage('CPMExplainedBlog', () => import('./pages/CPMExplainedBlog.jsx'), ['blog', 'cpm-blog'])
+const LeadGenerationRightLeadsBlog = routePage('LeadGenerationRightLeadsBlog', () => import('./pages/LeadGenerationRightLeadsBlog.jsx'), ['blog', 'lead-generation-right-leads-blog'])
+const CreativeIsTheNewTargetingBlog = routePage('CreativeIsTheNewTargetingBlog', () => import('./pages/CreativeIsTheNewTargetingBlog.jsx'), ['blog', 'creative-targeting-blog'])
+const MetaAdsLeadsNoSalesBlog = routePage('MetaAdsLeadsNoSalesBlog', () => import('./pages/MetaAdsLeadsNoSalesBlog.jsx'), ['blog', 'meta-ads-leads-no-sales-blog'])
+const FreelanceMarketingConsultantUaeBlog = routePage('FreelanceMarketingConsultantUaeBlog', () => import('./pages/FreelanceMarketingConsultantUaeBlog.jsx'), ['blog', 'freelance-marketing-consultant-blog'])
+const PaidAdsSpecialistUaeBlog = routePage('PaidAdsSpecialistUaeBlog', () => import('./pages/PaidAdsSpecialistUaeBlog.jsx'), ['blog', 'paid-ads-specialist-blog'])
+const PerformanceMarketingSpecialistBlog = routePage('PerformanceMarketingSpecialistBlog', () => import('./pages/PerformanceMarketingSpecialistBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const BestPerformanceMarketingSpecialistBlog = routePage('BestPerformanceMarketingSpecialistBlog', () => import('./pages/BestPerformanceMarketingSpecialistBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const PerformanceMarketingDubaiGuideBlog = routePage('PerformanceMarketingDubaiGuideBlog', () => import('./pages/PerformanceMarketingDubaiGuideBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const FreelanceInvoiceGeneratorBlog = routePage('FreelanceInvoiceGeneratorBlog', () => import('./pages/FreelanceInvoiceGeneratorBlog.jsx'), ['blog', 'freelance-marketing-consultant-blog'])
+const PerformanceMarketingVsDigitalMarketingBlog = routePage('PerformanceMarketingVsDigitalMarketingBlog', () => import('./pages/PerformanceMarketingVsDigitalMarketingBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const PerformanceMarketingStrategyUaeBlog = routePage('PerformanceMarketingStrategyUaeBlog', () => import('./pages/PerformanceMarketingStrategyUaeBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const PerformanceMarketingMetricsBlog = routePage('PerformanceMarketingMetricsBlog', () => import('./pages/PerformanceMarketingMetricsBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const PerformanceMarketingSalaryBlog = routePage('PerformanceMarketingSalaryBlog', () => import('./pages/PerformanceMarketingSalaryBlog.jsx'), ['blog', 'performance-marketing-salary-blog'])
+const MetaAdsLeadGenerationUaeBlog = routePage('MetaAdsLeadGenerationUaeBlog', () => import('./pages/MetaAdsLeadGenerationUaeBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const MetaAdsCampaignStructureBlog = routePage('MetaAdsCampaignStructureBlog', () => import('./pages/MetaAdsCampaignStructureBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const GoogleAdsLeadGenerationUaeBlog = routePage('GoogleAdsLeadGenerationUaeBlog', () => import('./pages/GoogleAdsLeadGenerationUaeBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const GoogleAdsVsMetaAdsBlog = routePage('GoogleAdsVsMetaAdsBlog', () => import('./pages/GoogleAdsVsMetaAdsBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const GoogleSearchAdsLeadGenerationCampaignBlog = routePage('GoogleSearchAdsLeadGenerationCampaignBlog', () => import('./pages/GoogleSearchAdsLeadGenerationCampaignBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const GoogleAdsClicksNotTurningIntoLeadsBlog = routePage('GoogleAdsClicksNotTurningIntoLeadsBlog', () => import('./pages/GoogleAdsClicksNotTurningIntoLeadsBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const GoogleAdsKeywordIntentBlog = routePage('GoogleAdsKeywordIntentBlog', () => import('./pages/GoogleAdsKeywordIntentBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const GoogleAdsLeadQualityBlog = routePage('GoogleAdsLeadQualityBlog', () => import('./pages/GoogleAdsLeadQualityBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const GoogleAdsConversionTrackingBlog = routePage('GoogleAdsConversionTrackingBlog', () => import('./pages/GoogleAdsConversionTrackingBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const ConversionTrackingPerformanceMarketingBlog = routePage('ConversionTrackingPerformanceMarketingBlog', () => import('./pages/ConversionTrackingPerformanceMarketingBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const LeadGenerationVsLeadQualificationBlog = routePage('LeadGenerationVsLeadQualificationBlog', () => import('./pages/LeadGenerationVsLeadQualificationBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const LeadQualityConnectionRatesBlog = routePage('LeadQualityConnectionRatesBlog', () => import('./pages/LeadQualityConnectionRatesBlog.jsx'), ['lead-quality-connection-rates'])
+const LeadFormOptimisationBlog = routePage('LeadFormOptimisationBlog', () => import('./pages/LeadFormOptimisationBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const CostPerLeadVsCostPerCustomerBlog = routePage('CostPerLeadVsCostPerCustomerBlog', () => import('./pages/CostPerLeadVsCostPerCustomerBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const MarketingSalesFunnelSalesPipelineBlog = routePage('MarketingSalesFunnelSalesPipelineBlog', () => import('./pages/MarketingSalesFunnelSalesPipelineBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const CrmLeadTrackingPaidAdsBlog = routePage('CrmLeadTrackingPaidAdsBlog', () => import('./pages/CrmLeadTrackingPaidAdsBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const Ga4PerformanceMarketingBlog = routePage('Ga4PerformanceMarketingBlog', () => import('./pages/Ga4PerformanceMarketingBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const PaidAdvertisingRoiBlog = routePage('PaidAdvertisingRoiBlog', () => import('./pages/PaidAdvertisingRoiBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const CustomerAcquisitionCostVsCplBlog = routePage('CustomerAcquisitionCostVsCplBlog', () => import('./pages/CustomerAcquisitionCostVsCplBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const RoasVsRoiBlog = routePage('RoasVsRoiBlog', () => import('./pages/RoasVsRoiBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const CrmDataForPaidAdsBlog = routePage('CrmDataForPaidAdsBlog', () => import('./pages/CrmDataForPaidAdsBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const MarketingAttributionBlog = routePage('MarketingAttributionBlog', () => import('./pages/MarketingAttributionBlog.jsx'), ['blog', 'performance-marketing-specialist-blog'])
+const Resources = routePage('Resources', () => import('./pages/Resources.jsx'), ['resources'])
+const MetaCreativeLibrary = routePage('MetaCreativeLibrary', () => import('./pages/MetaCreativeLibrary.jsx'), ['meta-creative-library'])
+const CampaignBudgetCalculator = routePage('CampaignBudgetCalculator', () => import('./pages/CampaignBudgetCalculator.jsx'), ['resources'])
+const UTMBuilder = routePage('UTMBuilder', () => import('./pages/UTMBuilder.jsx'), ['resources', 'utm-builder'])
+const MetaAdsChecklist = routePage('MetaAdsChecklist', () => import('./pages/MetaAdsChecklist.jsx'), ['resources', 'meta-checklist'])
+const LeadQualityFramework = routePage('LeadQualityFramework', () => import('./pages/LeadQualityFramework.jsx'), ['resources', 'lead-quality'])
+const BlogPromptArchitect = routePage('BlogPromptArchitect', () => import('./pages/BlogPromptArchitect.jsx'), ['resources', 'blog-prompt-architect'])
+const LeadResponseTimeBlog = routePage('LeadResponseTimeBlog', () => import('./pages/LeadResponseTimeBlog.jsx'), ['lead-response-time'])
+const Blog = routePage('Blog', () => import('./pages/Blog.jsx'), ['blog', 'blog-heading-fix'])
+const Contact = routePage('Contact', () => import('./pages/Contact.jsx'), ['contact', 'contact-method-colors', 'calendly'])
+const Privacy = routePage('Privacy', () => import('./pages/Privacy.jsx'))
+const PlaceholderPage = routePage('PlaceholderPage', () => import('./pages/PlaceholderPage.jsx'))
+
+const AcquisitionArticle = routePage('AcquisitionArticle', () => import('./pages/AcquisitionArticle.jsx'), ['blog', 'performance-marketing-specialist-blog'])
 
 export default function App() {
   return <Suspense fallback={null}>

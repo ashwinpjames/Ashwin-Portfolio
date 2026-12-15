@@ -3,6 +3,8 @@ import { MemoryRouter } from 'react-router-dom'
 import { PassThrough } from 'node:stream'
 import App from './App.jsx'
 
+export { takeRenderedPages } from './page-assets.js'
+
 export function render(url) {
   return new Promise((resolve, reject) => {
     let didError = false
