@@ -41,21 +41,21 @@ const faqSchema = {
 }
 
 export default function SeoAiSearchBlog() {
-  return <main className="seo-ai-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
 
-    <article className="seo-ai-blog-shell">
-      <header className="seo-ai-blog-hero">
-        <Link to="/blog" className="seo-ai-blog-back">← Back to all blogs</Link>
-        <p className="seo-ai-blog-eyebrow">SEO · AI SEARCH · PERSONAL BRAND</p>
-        <div className="seo-ai-blog-meta"><span>Search &amp; Discovery</span><span>•</span><span>14 min read</span><span>•</span><span>August 24, 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">← Back to all blogs</Link>
+        <p className="pms-eyebrow">SEO · AI SEARCH · PERSONAL BRAND</p>
+        <div className="pms-meta"><span>Search &amp; Discovery</span><span>•</span><span>14 min read</span><span>•</span><span>August 24, 2026</span></div>
         <h1>SEO Is No Longer Just About Keywords: How Search Engines and AI Understand Websites in 2026</h1>
-        <p className="seo-ai-blog-lede">What happens when search systems need to understand not only your page, but also who you are, what you do and what evidence supports it? My own search experiment changed how I think about modern SEO.</p>
-        <div className="seo-ai-blog-hero-links"><Link to="/">Ashwin James, performance marketing consultant</Link><Link to="/services/seo">Explore SEO services</Link></div>
+        <p className="pms-lede">What happens when search systems need to understand not only your page, but also who you are, what you do and what evidence supports it? My own search experiment changed how I think about modern SEO.</p>
+        <div className="pms-links"><Link to="/">Ashwin James, performance marketing consultant</Link><Link to="/services/seo">Explore SEO services</Link></div>
       </header>
 
-      <div className="seo-ai-blog-content">
+      <div className="pms-content">
         <p className="seo-ai-lede-question">I searched ChatGPT for “best performance marketing specialist in Dubai”. My own website did not appear in that particular search.</p>
         <p>I was not looking for a performance marketer to hire. I was trying to understand something more interesting: <strong>how does an AI powered search system discover and select professionals when someone asks for a recommendation?</strong></p>
         <p>The search process included web searches around phrases such as “best performance marketing specialist Dubai UAE 2026”, alongside broader discovery around performance marketing specialists, digital marketing consultants and agencies.</p>
@@ -195,10 +195,10 @@ export default function SeoAiSearchBlog() {
         <p>SEO is moving in a similar direction.</p>
         <p>The page still matters. But the page exists inside a much larger information system.</p>
 
-        <section className="seo-ai-cta"><p className="seo-ai-blog-eyebrow">Build discoverability around real expertise</p><h2>Want your portfolio, service pages and case studies to form a clearer search ecosystem?</h2><p>I can help you audit the structure, content, technical foundation and evidence across your site.</p><div><Link to="/contact">Start a conversation</Link><Link to="/case-studies">See the case studies</Link></div></section>
+        <section className="pms-cta"><p className="pms-eyebrow">Build discoverability around real expertise</p><h2>Want your portfolio, service pages and case studies to form a clearer search ecosystem?</h2><p>I can help you audit the structure, content, technical foundation and evidence across your site.</p><div><Link to="/contact">Start a conversation</Link><Link to="/case-studies">See the case studies</Link></div></section>
 
         <h2>Frequently asked questions</h2>
-        <div className="seo-ai-faq">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
+        <div className="pms-faq">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
 
         <footer className="seo-ai-sources">
           <p>Further reading</p>
