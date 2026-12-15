@@ -5,7 +5,7 @@ const linkedinUrl = 'https://www.linkedin.com/in/ashwin-james'
 export default function AshwinPortraitCard({ className = '' }) {
   return <div className={`ashwin-portrait-card ${className}`.trim()}>
     <div className="ashwin-portrait-image-wrap">
-      <img className="ashwin-portrait-image" src={contactPhoto} alt="Ashwin James, Performance Marketing Specialist" />
+      <img className="ashwin-portrait-image" src={contactPhoto} alt="Ashwin James, Performance Marketing Specialist" width="400" height="400" />
       <div className="ashwin-portrait-overlay" />
       <span className="ashwin-portrait-availability"><i />Available to work</span>
     </div>
