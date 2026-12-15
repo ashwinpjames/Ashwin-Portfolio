@@ -4,6 +4,9 @@
   --hh-text:#f8fafc;
   --hh-muted:#94a3b8;
   --hh-accent:#60a5fa;
+  --hh-glow:rgba(96,165,250,.14);
+  --hh-glow-soft:rgba(96,165,250,.06);
+  --hh-ring:rgba(96,165,250,.18);
   --hh-cta-bg:#ffffff;
   --hh-cta-fg:#050816;
   --hh-line:rgba(255,255,255,.1);
@@ -21,8 +24,8 @@
 .hh-backdrop{
   position:absolute;inset:0;z-index:-1;pointer-events:none;
   background:
-    radial-gradient(48rem 32rem at 78% 30%,rgba(96,165,250,.14),transparent 65%),
-    radial-gradient(40rem 28rem at 8% 90%,rgba(96,165,250,.06),transparent 70%);
+    radial-gradient(48rem 32rem at 78% 30%,var(--hh-glow),transparent 65%),
+    radial-gradient(40rem 28rem at 8% 90%,var(--hh-glow-soft),transparent 70%);
 }
 .hh-backdrop::after{
   content:"";position:absolute;inset:0;
@@ -48,7 +51,7 @@
   color:var(--hh-muted);
   font-size:.8125rem;font-weight:600;letter-spacing:.02em;
 }
-.hh-kicker-dot{width:.45rem;height:.45rem;border-radius:50%;background:var(--hh-accent);box-shadow:0 0 0 4px rgba(96,165,250,.18)}
+.hh-kicker-dot{width:.45rem;height:.45rem;border-radius:50%;background:var(--hh-accent);box-shadow:0 0 0 4px var(--hh-ring)}
 .hh-title{
   margin:0;
   font-family:var(--font-heading,"Manrope",system-ui,sans-serif);
