@@ -90,7 +90,7 @@
     display: block !important;
     max-width: 13rem !important;
     margin: 0 !important;
-    font-size: .72rem !important;
+    font-size: .75rem !important;
     line-height: 1.4 !important;
   }
 
@@ -110,7 +110,7 @@
     left: 1rem !important;
     top: 1rem !important;
     z-index: 20 !important;
-    font-size: .58rem !important;
+    font-size: .75rem !important;
     padding: .45rem .7rem !important;
   }
 }
@@ -122,11 +122,11 @@
   }
 
   .about-editorial .about-portrait-quote {
-    font-size: .73rem !important;
+    font-size: .75rem !important;
   }
 
   .about-editorial .about-portrait-caption span {
     max-width: 10.5rem !important;
-    font-size: .68rem !important;
+    font-size: .75rem !important;
   }
 }

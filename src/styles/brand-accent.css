@@ -68,7 +68,7 @@
 .footer-primary-cta:hover{background:linear-gradient(135deg,rgba(79,143,247,.22),rgba(155,123,255,.2));border-color:rgba(155,123,255,.7)}
 
 /* Replace the old cyan hero eyebrow treatment with the approved gradient. */
-.home-eyebrow{color:#4F8FF7}
+.home-eyebrow{color:#93c5fd}
 
 /* Homepage services and expertise pill tags */
 .expertise-tags-section{padding:clamp(4rem,8vw,7rem) 0;text-align:center;position:relative}
