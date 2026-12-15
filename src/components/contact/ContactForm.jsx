@@ -2,18 +2,22 @@ import { trackEnquiryEvent } from '../../utils/analytics.js'
 import { useRef, useState } from 'react'
 import emailjs from '@emailjs/browser'
 import { emailjsConfig } from '../../config/emailjs.js'
+import useInlineValidation from '../../hooks/useInlineValidation.jsx'
 
 const initial = { name: '', email: '', phone: '', company: '', service: '', message: '' }
+const messages = { name: { missing: 'Please add your name.' }, email: { missing: 'Please add your email.' }, phone: { missing: 'Please add a phone or WhatsApp number.' }, service: { missing: 'Please choose a service.' } }
 
 export default function ContactForm() {
   const [form, setForm] = useState(initial)
   const [status, setStatus] = useState('idle')
   const pending = useRef(false)
   const update = (key, value) => setForm((current) => ({ ...current, [key]: value }))
+  const { formProps, fieldProps, errorFor, validateForm, reset } = useInlineValidation(messages)
 
   const submit = async (event) => {
     event.preventDefault()
     if (pending.current) return
+    if (!validateForm(event.currentTarget)) return
     pending.current = true
     setStatus('sending')
 
@@ -24,6 +28,7 @@ export default function ContactForm() {
       trackEnquiryEvent('generate_lead', 'contact')
       setStatus('success')
       setForm(initial)
+      reset()
     } catch (error) {
       console.error('EmailJS enquiry failed:', error)
       setStatus('error')
@@ -33,7 +38,7 @@ export default function ContactForm() {
   }
 
   return (
-    <form className="contact-form" onSubmit={submit}>
+    <form className="contact-form" onSubmit={submit} {...formProps}>
       <div className="contact-form-heading">
         <p>Quick enquiry</p>
         <h2>Tell me what you need.</h2>
@@ -43,18 +48,21 @@ export default function ContactForm() {
       <div className="contact-form-grid">
         <label>
           <span>Name</span>
-          <input required value={form.name} onChange={(event) => update('name', event.target.value)} placeholder="Your name" autoComplete="name" />
+          <input required value={form.name} {...fieldProps('name')} onChange={(event) => update('name', event.target.value)} placeholder="Your name" autoComplete="name" />
+          {errorFor('name')}
         </label>
         <label>
           <span>Email</span>
-          <input required type="email" value={form.email} onChange={(event) => update('email', event.target.value)} placeholder="you@company.com" autoComplete="email" />
+          <input required type="email" value={form.email} {...fieldProps('email')} onChange={(event) => update('email', event.target.value)} placeholder="you@company.com" autoComplete="email" />
+          {errorFor('email')}
         </label>
       </div>
 
       <div className="contact-form-grid">
         <label>
           <span>Phone / WhatsApp</span>
-          <input required type="tel" value={form.phone} onChange={(event) => update('phone', event.target.value)} placeholder="+971 50 000 0000" autoComplete="tel" />
+          <input required type="tel" value={form.phone} {...fieldProps('phone')} onChange={(event) => update('phone', event.target.value)} placeholder="+971 50 000 0000" autoComplete="tel" />
+          {errorFor('phone')}
         </label>
         <label>
           <span>Company</span>
@@ -64,7 +72,7 @@ export default function ContactForm() {
 
       <label>
         <span>What do you need?</span>
-        <select required value={form.service} onChange={(event) => update('service', event.target.value)}>
+        <select required value={form.service} {...fieldProps('service')} onChange={(event) => update('service', event.target.value)}>
           <option value="">Select a service</option>
           <option>Meta Ads</option>
           <option>Google Ads</option>
@@ -74,6 +82,7 @@ export default function ContactForm() {
           <option>Website development</option>
           <option>Not sure yet</option>
         </select>
+          {errorFor('service')}
       </label>
 
       <label>

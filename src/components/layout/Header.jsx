@@ -44,7 +44,7 @@ export default function Header() {
         <a className="mobile-menu-email" href="mailto:ashwinjames2720@gmail.com">ASHWINJAMES2720@GMAIL.COM</a>
         <a className="mobile-menu-cta" href={whatsappUrl} target="_blank" rel="noreferrer">↗ MESSAGE ON WHATSAPP</a>
         <div className="mobile-menu-socials">
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">↗ LINKEDIN</a>
+          <a href="https://www.linkedin.com/in/ashwin-james" target="_blank" rel="noreferrer">↗ LINKEDIN</a>
           <a href="mailto:ashwinjames2720@gmail.com">↗ EMAIL</a>
         </div>
       </div>

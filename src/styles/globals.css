@@ -14,3 +14,8 @@ a,button,.home-button,.service-card,.case-card,.audience-card,.approach-card,.pr
 
 /* The WhatsApp/Email bar is mobile-only; without this it showed as bare links above the footer on desktop. */
 @media(min-width:768px){.mobile-action-bar{display:none}}
+/* Inline form validation: message under the field, shown as the visitor leaves it */
+.field-error{display:block;margin-top:.4rem;color:#fca5a5;font-size:.75rem;font-weight:600;line-height:1.4}
+.contact-form .field-error{color:#b91c1c}
+input[aria-invalid="true"],select[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#f87171!important;box-shadow:0 0 0 3px rgba(248,113,113,.16)!important}
+.contact-form input[aria-invalid="true"],.contact-form select[aria-invalid="true"],.contact-form textarea[aria-invalid="true"]{border-color:#dc2626!important;box-shadow:0 0 0 3px rgba(220,38,38,.1)!important}
