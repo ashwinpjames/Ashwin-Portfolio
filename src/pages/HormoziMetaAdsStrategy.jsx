@@ -34,20 +34,20 @@ const faqSchema = {
 }
 
 export default function HormoziMetaAdsStrategy() {
-  return <main className="hormozi-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-    <article className="hormozi-blog-shell">
-      <header className="hormozi-hero">
-        <Link to="/blog" className="hormozi-back">← Back to all insights</Link>
-        <p className="hormozi-eyebrow">STEAL LIKE AN ARTIST · META ADS</p>
-        <div className="hormozi-meta"><span>Meta Ads Strategy</span><span>•</span><span>10 min read</span><span>•</span><span>August 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">← Back to all insights</Link>
+        <p className="pms-eyebrow">STEAL LIKE AN ARTIST · META ADS</p>
+        <div className="pms-meta"><span>Meta Ads Strategy</span><span>•</span><span>10 min read</span><span>•</span><span>August 2026</span></div>
         <h1>Steal Like an Artist: What Alex Hormozi’s Meta Ads Strategy Reveals About Creative Targeting</h1>
-        <p className="hormozi-lede">Instead of trying to guess which audience to select in the ad set, Hormozi’s creative system repeatedly tells Meta who the ad is for. Here is what that pattern can teach performance marketers about creative volume, specificity and post Andromeda advertising.</p>
-        <div className="hormozi-hero-links"><Link to="/">Performance marketing consultant in Dubai</Link><Link to="/services/meta-ads">Explore Meta Ads services</Link></div>
+        <p className="pms-lede">Instead of trying to guess which audience to select in the ad set, Hormozi’s creative system repeatedly tells Meta who the ad is for. Here is what that pattern can teach performance marketers about creative volume, specificity and post Andromeda advertising.</p>
+        <div className="pms-links"><Link to="/">Performance marketing consultant in Dubai</Link><Link to="/services/meta-ads">Explore Meta Ads services</Link></div>
       </header>
 
-      <div className="hormozi-content">
+      <div className="pms-content">
         <p>There is a useful way to study great advertising without pretending you invented it: steal the principle, not the execution.</p>
         <p>That is the idea behind this analysis. I looked at the supplied examples of Alex Hormozi’s Meta ads and focused on the repeated creative patterns rather than trying to reproduce any individual ad.</p>
 
@@ -111,9 +111,9 @@ export default function HormoziMetaAdsStrategy() {
         <p>That is a much more interesting question than simply asking which interest targeting option to select.</p>
 
         <h2>Frequently asked questions</h2>
-        <div className="hormozi-faq">{faq.map(([q,a]) => <details key={q}><summary>{q}<span>+</span></summary><p>{a}</p></details>)}</div>
+        <div className="pms-faq">{faq.map(([q,a]) => <details key={q}><summary>{q}<span>+</span></summary><p>{a}</p></details>)}</div>
 
-        <section className="hormozi-cta"><p className="hormozi-eyebrow">Want to apply this to your account?</p><h2>Get a Meta Ads creative and tracking audit.</h2><p>I can review your creative structure, audience signals and measurement setup and identify the highest priority opportunities.</p><div><Link to="/contact" rel="nofollow">Request an audit</Link><Link to="/resources/meta-ads-launch-checklist" rel="nofollow">Get the Meta Ads checklist</Link></div></section>
+        <section className="pms-cta"><p className="pms-eyebrow">Want to apply this to your account?</p><h2>Get a Meta Ads creative and tracking audit.</h2><p>I can review your creative structure, audience signals and measurement setup and identify the highest priority opportunities.</p><div><Link to="/contact" rel="nofollow">Request an audit</Link><Link to="/resources/meta-ads-launch-checklist" rel="nofollow">Get the Meta Ads checklist</Link></div></section>
 
         <footer className="hormozi-sources"><p>Further reading</p><a href="https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/" target="_blank" rel="noopener noreferrer">Meta Engineering: Andromeda and personalized ads retrieval</a><a href="https://en.wikipedia.org/wiki/Alex_Hormozi" target="_blank" rel="noopener noreferrer">Wikipedia: Alex Hormozi</a></footer>
       </div>

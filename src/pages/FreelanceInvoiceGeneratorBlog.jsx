@@ -146,22 +146,22 @@ export default function FreelanceInvoiceGeneratorBlog() {
 
   const html = renderMarkdown(normalizeArticleMarkdown(articleMarkdown.replace(/^# .+\n\n/, '')))
 
-  return <main className="freelance-consultant-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(howToSchema)}</script>
-    <article className="freelance-consultant-blog-shell">
-      <header className="freelance-consultant-hero">
-        <Link to="/blog" className="freelance-consultant-back">Back to all blogs</Link>
-        <p className="freelance-consultant-eyebrow">FREELANCING · BUSINESS · INVOICING</p>
-        <div className="freelance-consultant-meta"><span>Freelancing</span><span>•</span><span>9 min read</span><span>•</span><span>September 14, 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">Back to all blogs</Link>
+        <p className="pms-eyebrow">FREELANCING · BUSINESS · INVOICING</p>
+        <div className="pms-meta"><span>Freelancing</span><span>•</span><span>9 min read</span><span>•</span><span>September 14, 2026</span></div>
         <h1>Free Invoice Generator for Freelancers: Create Professional Invoices</h1>
-        <p className="freelance-consultant-lede">A practical guide to professional invoicing, client trust, payment tracking and building a simple invoicing process as a freelancer.</p>
-        <div className="freelance-consultant-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/lead-generation">Lead Generation</Link><Link to="/contact">Work with Ashwin</Link></div>
+        <p className="pms-lede">A practical guide to professional invoicing, client trust, payment tracking and building a simple invoicing process as a freelancer.</p>
+        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/lead-generation">Lead Generation</Link><Link to="/contact">Work with Ashwin</Link></div>
       </header>
       <InvoiceSystemGraphic />
-      <div className="freelance-consultant-content"><InvoiceVisual /><div dangerouslySetInnerHTML={{ __html: html }} /><InvoiceMetricsGraphic /><InvoiceFaq /></div>
-      <footer className="freelance-consultant-cta"><span>FREE INVOICE GENERATOR FOR FREELANCERS</span><h2>Ready to create your next invoice?</h2><p>Use InvoiceFlow to create a professional invoice for your freelance work without rebuilding the document from scratch.</p><div><a href="https://invoiceflow.myportfoliowebsite.com/" target="_blank" rel="noreferrer">Try InvoiceFlow</a><Link to="/contact">Work with Ashwin</Link></div></footer>
+      <div className="pms-content"><InvoiceVisual /><div dangerouslySetInnerHTML={{ __html: html }} /><InvoiceMetricsGraphic /><InvoiceFaq /></div>
+      <footer className="pms-cta"><span>FREE INVOICE GENERATOR FOR FREELANCERS</span><h2>Ready to create your next invoice?</h2><p>Use InvoiceFlow to create a professional invoice for your freelance work without rebuilding the document from scratch.</p><div><a href="https://invoiceflow.myportfoliowebsite.com/" target="_blank" rel="noreferrer">Try InvoiceFlow</a><Link to="/contact">Work with Ashwin</Link></div></footer>
     </article>
   </main>
 }

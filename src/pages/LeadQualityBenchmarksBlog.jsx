@@ -57,21 +57,21 @@ export default function LeadQualityBenchmarksBlog() {
     mainEntityOfPage: 'https://www.ashwinjames.com/blog/more-leads-revenue-didnt-move',
   }
 
-  return <main className="lead-quality-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-    <article className="lead-quality-blog-shell">
-      <header className="lead-quality-blog-hero">
-        <div className="lead-quality-blog-eyebrow-row">
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <div className="pms-eyebrow">
           <Link to="/blog">← Blog</Link>
           <span>Growth Strategy · Demand Gen</span>
         </div>
-        <p className="lead-quality-blog-meta">Funnel Benchmarks & CAC Data · 2026</p>
+        <p className="pms-meta">Funnel Benchmarks & CAC Data · 2026</p>
         <h1>More leads walked in.<br />Revenue didn't <span>move</span>.</h1>
-        <p className="lead-quality-blog-lede">Most B2B funnels leak more than 90% of leads before they ever reach a real sales conversation. When pipeline stalls, the instinct is to widen the top of the funnel. The 2026 data says the actual lever is almost never volume.</p>
-        <div className="lead-quality-blog-tags">{['Lead Quality', 'MQL / SQL', 'Pipeline Velocity', 'CAC'].map(tag => <span key={tag}>{tag}</span>)}</div>
+        <p className="pms-lede">Most B2B funnels leak more than 90% of leads before they ever reach a real sales conversation. When pipeline stalls, the instinct is to widen the top of the funnel. The 2026 data says the actual lever is almost never volume.</p>
+        <div className="pms-links">{['Lead Quality', 'MQL / SQL', 'Pipeline Velocity', 'CAC'].map(tag => <span key={tag}>{tag}</span>)}</div>
       </header>
 
-      <div className="lead-quality-blog-content">
+      <div className="pms-content">
         <div className="lead-quality-callout lead-quality-stat-callout">
           <strong>9.8%</strong>
           <div><span>MQL to SQL conversion rate in 2026, down from 13% just two years ago, a 24% decline industry wide.</span><p>Marketing is still generating leads at roughly the same pace. Sales is rejecting more of them than ever.</p></div>
@@ -133,7 +133,7 @@ export default function LeadQualityBenchmarksBlog() {
           <p className="lead-quality-source-note">Figures are aggregated industry benchmarks compiled from multiple third party research reports, not results from a specific client engagement. Presented here to make the general argument, not as a claim about any one company's numbers.</p>
         </section>
 
-        <section className="lead-quality-cta"><p className="lead-quality-section-tag">Want better lead economics?</p><h2>Let's look beyond CPL and find where the funnel is actually leaking.</h2><p>Use the contact page to start a conversation about acquisition, lead quality and downstream conversion.</p><Link to="/contact">Start a conversation ↗</Link></section>
+        <section className="pms-cta"><p className="lead-quality-section-tag">Want better lead economics?</p><h2>Let's look beyond CPL and find where the funnel is actually leaking.</h2><p>Use the contact page to start a conversation about acquisition, lead quality and downstream conversion.</p><Link to="/contact">Start a conversation ↗</Link></section>
       </div>
     </article>
   </main>

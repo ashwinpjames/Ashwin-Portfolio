@@ -108,21 +108,21 @@ export default function MetaAdsLeadsNoSalesBlog() {
   const [sectionFive, afterFive = ''] = afterFour.split('<h2>6. How a Performance')
   const [sectionSix, sectionSeven = ''] = afterFive.split('<h2>7. How to Fix')
 
-  return <main className="meta-sales-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-    <article className="meta-sales-blog-shell">
-      <header className="meta-sales-blog-hero">
-        <Link to="/blog" className="meta-sales-back">Back to all blogs</Link>
-        <p className="meta-sales-eyebrow">META ADS · LEAD GENERATION · PERFORMANCE MARKETING</p>
-        <div className="meta-sales-meta"><span>Meta Ads</span><span>•</span><span>7 min read</span><span>•</span><span>September 9, 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">Back to all blogs</Link>
+        <p className="pms-eyebrow">META ADS · LEAD GENERATION · PERFORMANCE MARKETING</p>
+        <div className="pms-meta"><span>Meta Ads</span><span>•</span><span>7 min read</span><span>•</span><span>September 9, 2026</span></div>
         <h1>Why Your Meta Ads Are Generating Leads but Not Sales</h1>
-        <p className="meta-sales-lede">Meta Ads bringing in leads but not customers? A performance marketing specialist in UAE explains why cheap leads don't convert and how to fix it.</p>
-        <div className="meta-sales-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link></div>
+        <p className="pms-lede">Meta Ads bringing in leads but not customers? A performance marketing specialist in UAE explains why cheap leads don't convert and how to fix it.</p>
+        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link></div>
       </header>
 
       <FunnelGraphic />
 
-      <div className="meta-sales-blog-content">
+      <div className="pms-content">
         <div dangerouslySetInnerHTML={{ __html: introAndOne }} />
         <CampaignComparison />
         <div dangerouslySetInnerHTML={{ __html: `<h2>2. Why Cheap Leads${sectionTwo}` }} />
@@ -132,14 +132,14 @@ export default function MetaAdsLeadsNoSalesBlog() {
 
       <div className="meta-sales-inline-visual"><ResponseGraphic /></div>
 
-      <div className="meta-sales-blog-content">
+      <div className="pms-content">
         <div dangerouslySetInnerHTML={{ __html: `<h2>5. Why Businesses Need${sectionFive}` }} />
         <MetricsGraphic />
         <div dangerouslySetInnerHTML={{ __html: `<h2>6. How a Performance${sectionSix}` }} />
         <div dangerouslySetInnerHTML={{ __html: `<h2>7. How to Fix${sectionSeven}` }} />
       </div>
 
-      <footer className="meta-sales-blog-cta">
+      <footer className="pms-cta">
         <span>PERFORMANCE MARKETING</span>
         <h2>Stop optimizing for cheap leads. Start optimizing for customers.</h2>
         <p>See how performance marketing connects advertising, lead quality, CRM data and sales outcomes into one measurable acquisition system.</p>

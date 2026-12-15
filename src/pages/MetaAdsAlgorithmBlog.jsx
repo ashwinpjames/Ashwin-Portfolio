@@ -48,19 +48,19 @@ export default function MetaAdsAlgorithmBlog() {
     })),
   }
 
-  return <main className="algorithm-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="algorithm-blog-shell">
-      <header className="algorithm-blog-hero">
-        <Link to="/blog" className="algorithm-blog-back">← Back to all blogs</Link>
-        <p className="algorithm-blog-eyebrow">META ADS · HOW IT WORKS</p>
-        <div className="algorithm-blog-meta"><span>Performance Marketing</span><span>•</span><span>9 min read</span><span>•</span><span>Updated 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">← Back to all blogs</Link>
+        <p className="pms-eyebrow">META ADS · HOW IT WORKS</p>
+        <div className="pms-meta"><span>Performance Marketing</span><span>•</span><span>9 min read</span><span>•</span><span>Updated 2026</span></div>
         <h1>How Meta's Ad Algorithm Actually Works in 2026</h1>
-        <p className="algorithm-blog-lede">Every time someone opens Instagram or Facebook, millions of ads compete for one impression. Here is the four step process behind how Meta narrows that field, ranks candidates and selects a winner.</p>
+        <p className="pms-lede">Every time someone opens Instagram or Facebook, millions of ads compete for one impression. Here is the four step process behind how Meta narrows that field, ranks candidates and selects a winner.</p>
       </header>
 
-      <div className="algorithm-blog-content">
+      <div className="pms-content">
         <p>If you run Meta ads, you have probably felt it: two campaigns with near identical budgets and audiences can produce wildly different costs. One scales smoothly. The other burns budget and barely delivers.</p>
         <p>This article breaks down the mechanics of retrieval, ranking and the auction, then translates each stage into practical decisions for advertisers.</p>
 
@@ -89,9 +89,9 @@ export default function MetaAdsAlgorithmBlog() {
         <div className="algorithm-takeaways"><h3>Practical takeaways</h3><ul>{takeaways.map(([title, description]) => <li key={title}><strong>{title}</strong> {description}</li>)}</ul></div>
 
         <h2>Frequently asked questions</h2>
-        <div className="algorithm-faq">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
+        <div className="pms-faq">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
 
-        <section className="algorithm-cta"><p className="algorithm-blog-eyebrow">Want a stronger Meta Ads system?</p><h2>Get a practical Meta Ads audit focused on creative, signals and conversion quality.</h2><p>I can review your current setup and identify the highest priority areas to improve.</p><Link to="/contact">Request a Meta Ads audit ↗</Link></section>
+        <section className="pms-cta"><p className="pms-eyebrow">Want a stronger Meta Ads system?</p><h2>Get a practical Meta Ads audit focused on creative, signals and conversion quality.</h2><p>I can review your current setup and identify the highest priority areas to improve.</p><Link to="/contact">Request a Meta Ads audit ↗</Link></section>
       </div>
     </article>
   </main>
