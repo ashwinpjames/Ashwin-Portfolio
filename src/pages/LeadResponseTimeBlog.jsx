@@ -54,10 +54,10 @@ function LeadResponseChart() {
   </figure>
 }
 export default function LeadResponseTimeBlog(){
- return <main className="s2l-page"><script type="application/ld+json">{JSON.stringify(schema)}</script><article className="s2l-article">
-  <header className="s2l-hero"><Link to="/blog" className="s2l-back">← All articles</Link><p className="s2l-eyebrow">LEAD GENERATION / SALES OPERATIONS / CRM</p><p className="s2l-date"><time dateTime="2026-11-15">15 November 2026</time> · 8 min read</p><h1>Lead Response Time: How Fast Do Sales Leads Go Cold?</h1><p className="s2l-lede">Generating an enquiry is only the beginning. A landmark Harvard Business Review analysis found a striking association between follow-up speed and the chance of reaching a decision maker. Explore the evidence, then learn how to measure your own lead response process.</p></header>
+ return <main className="pms-blog-page"><script type="application/ld+json">{JSON.stringify(schema)}</script><article className="pms-blog-shell">
+  <header className="pms-hero"><Link to="/blog" className="pms-back">← All articles</Link><p className="pms-eyebrow">LEAD GENERATION / SALES OPERATIONS / CRM</p><p className="pms-meta"><time dateTime="2026-11-15">15 November 2026</time> · 8 min read</p><h1>Lead Response Time: How Fast Do Sales Leads Go Cold?</h1><p className="pms-lede">Generating an enquiry is only the beginning. A landmark Harvard Business Review analysis found a striking association between follow-up speed and the chance of reaching a decision maker. Explore the evidence, then learn how to measure your own lead response process.</p></header>
   <LeadResponseChart/>
-  <div className="s2l-prose">
+  <div className="pms-content">
     <h2>What the Harvard Business Review study actually found</h2>
     <p>In <a href={SOURCE} target="_blank" rel="noopener noreferrer">The Short Life of Online Sales Leads</a> (March 2011), James B. Oldroyd, Kristina McElheran and David Elkington described research involving <strong>1.25 million online sales leads across 42 US companies</strong>: 29 business-to-consumer and 13 business-to-business organisations.</p>
     <p>Companies attempting contact within one hour were <strong>nearly seven times as likely to qualify a lead</strong> as those attempting contact even one hour later, and <strong>more than 60 times as likely</strong> as those waiting 24 hours or longer. The researchers defined qualification as a meaningful conversation with a key decision maker. These are relative comparisons, not lead-to-customer conversion rates.</p>
@@ -80,7 +80,7 @@ export default function LeadResponseTimeBlog(){
     {faq.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}
     <h2>Final takeaway</h2>
     <p>Better lead generation does not end when someone clicks Submit. It connects relevant advertising, accurate tracking, timely human follow-up and measurable sales outcomes. If your business is investing in paid acquisition, response time deserves a place alongside CPL, lead quality and customer acquisition cost.</p>
-    <div className="s2l-cta"><h2>Connect advertising performance with sales outcomes</h2><p>Explore a more complete approach to lead generation, CRM measurement and funnel optimisation.</p><Link to="/services/lead-generation">Explore lead generation services →</Link></div>
+    <div className="pms-cta"><h2>Connect advertising performance with sales outcomes</h2><p>Explore a more complete approach to lead generation, CRM measurement and funnel optimisation.</p><Link to="/services/lead-generation">Explore lead generation services →</Link></div>
     <p className="s2l-source"><strong>Original research:</strong> James B. Oldroyd, Kristina McElheran and David Elkington, <a href={SOURCE} target="_blank" rel="noopener noreferrer">The Short Life of Online Sales Leads</a>, Harvard Business Review, March 2011. Chart independently recreated as an educational interpretation of the cited comparisons.</p>
   </div>
  </article></main>

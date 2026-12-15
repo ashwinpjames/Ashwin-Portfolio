@@ -100,21 +100,21 @@ export default function FreelanceMarketingConsultantUaeBlog() {
 
   const html = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="freelance-consultant-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="freelance-consultant-blog-shell">
-      <header className="freelance-consultant-hero">
-        <Link to="/blog" className="freelance-consultant-back">Back to all blogs</Link>
-        <p className="freelance-consultant-eyebrow">FREELANCE CONSULTING · UAE · PERFORMANCE MARKETING</p>
-        <div className="freelance-consultant-meta"><span>Marketing Strategy</span><span>•</span><span>8 min read</span><span>•</span><span>September 9, 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">Back to all blogs</Link>
+        <p className="pms-eyebrow">FREELANCE CONSULTING · UAE · PERFORMANCE MARKETING</p>
+        <div className="pms-meta"><span>Marketing Strategy</span><span>•</span><span>8 min read</span><span>•</span><span>September 9, 2026</span></div>
         <h1>Freelance Marketing Consultant in UAE: What They Do, When You Need One and How to Choose</h1>
-        <p className="freelance-consultant-lede">A practical guide for UAE businesses that want marketing decisions connected to acquisition, lead quality, CRM, sales and revenue.</p>
-        <div className="freelance-consultant-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/meta-ads">Meta Ads</Link><Link to="/contact">Work with Ashwin</Link></div>
+        <p className="pms-lede">A practical guide for UAE businesses that want marketing decisions connected to acquisition, lead quality, CRM, sales and revenue.</p>
+        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/meta-ads">Meta Ads</Link><Link to="/contact">Work with Ashwin</Link></div>
       </header>
       <GrowthSystemGraphic />
-      <div className="freelance-consultant-content"><ConsultantGraphic /><div dangerouslySetInnerHTML={{ __html: html }} /><MeasurementGraphic /></div>
-      <footer className="freelance-consultant-cta"><span>FREELANCE MARKETING CONSULTING · UAE</span><h2>Need marketing that connects advertising to revenue?</h2><p>Let us look at your acquisition funnel, identify the biggest constraint and build a clearer path from paid traffic to qualified opportunities and customers.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
+      <div className="pms-content"><ConsultantGraphic /><div dangerouslySetInnerHTML={{ __html: html }} /><MeasurementGraphic /></div>
+      <footer className="pms-cta"><span>FREELANCE MARKETING CONSULTING · UAE</span><h2>Need marketing that connects advertising to revenue?</h2><p>Let us look at your acquisition funnel, identify the biggest constraint and build a clearer path from paid traffic to qualified opportunities and customers.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
     </article>
   </main>
 }

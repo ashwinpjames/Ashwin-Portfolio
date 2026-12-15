@@ -143,23 +143,23 @@ export default function IncreaseAverageOrderValueBlog() {
   const body = aovMarkdown.replace(/^# .+\n\n/, '')
   const renderedArticle = renderMarkdown(body)
 
-  return <main className="aov-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="aov-blog-shell">
-      <header className="aov-blog-hero">
-        <Link to="/blog" className="aov-blog-back">Back to all blogs</Link>
-        <p className="aov-blog-eyebrow">Ecommerce · CRO · Performance Marketing</p>
-        <div className="aov-blog-meta"><span>Conversion &amp; Ecommerce</span><span>•</span><span>16 min read</span><span>•</span><span>August 24, 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">Back to all blogs</Link>
+        <p className="pms-eyebrow">Ecommerce · CRO · Performance Marketing</p>
+        <div className="pms-meta"><span>Conversion &amp; Ecommerce</span><span>•</span><span>16 min read</span><span>•</span><span>August 24, 2026</span></div>
         <h1>10 Practical Ways to Increase Average Order Value Without Simply Raising Prices</h1>
-        <p className="aov-blog-lede">A practical framework for increasing ecommerce order value through better offers, stronger merchandising and smarter funnel design without treating AOV as a vanity metric.</p>
-        <div className="aov-blog-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/resources">Explore resources</Link></div>
+        <p className="pms-lede">A practical framework for increasing ecommerce order value through better offers, stronger merchandising and smarter funnel design without treating AOV as a vanity metric.</p>
+        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/resources">Explore resources</Link></div>
       </header>
       <section className="aov-visual-grid" aria-label="AOV visual summary">
         {visuals.map(item => <VisualCard key={item.label} item={item} />)}
       </section>
-      <div className="aov-blog-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      <footer className="aov-blog-cta">
+      <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
+      <footer className="pms-cta">
         <span>PERFORMANCE MARKETING</span>
         <h2>Better order economics start with better funnel decisions.</h2>
         <p>If you are evaluating paid traffic, conversion and ecommerce growth together, the goal is not simply more revenue per order. It is stronger economics from the traffic you already acquire.</p>

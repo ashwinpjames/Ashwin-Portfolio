@@ -103,13 +103,13 @@ function VisualCard({ item }) {
 
 function FAQSection() {
   return (
-    <section className="ctr-faq" aria-labelledby="ctr-faq-heading">
+    <section className="pms-faq" aria-labelledby="ctr-faq-heading">
       <div className="ctr-faq-heading">
         <span>FAQ</span>
         <h2 id="ctr-faq-heading">Frequently asked questions</h2>
         <p>Quick answers to the questions marketers ask most often about CTR.</p>
       </div>
-      <div className="ctr-faq-list">
+      <div className="pms-faq-list">
         {faq.map(([question, answer]) => (
           <details className="ctr-faq-item" key={question}>
             <summary>{question}<span aria-hidden="true">+</span></summary>
@@ -124,24 +124,24 @@ function FAQSection() {
 export default function CTRExplainedBlog() {
   const body = articleMarkdown.replace(/^# .+\n\n/, '').replace(/\n## FAQ[\s\S]*$/, '')
   const renderedArticle = renderMarkdown(body)
-  return <main className="ctr-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="ctr-blog-shell">
-      <header className="ctr-blog-hero">
-        <Link to="/blog" className="ctr-blog-back">Back to all blogs</Link>
-        <p className="ctr-blog-eyebrow">PERFORMANCE MARKETING · PAID ADS · ANALYTICS</p>
-        <div className="ctr-blog-meta"><span>Performance Marketing</span><span>•</span><span>10 min read</span><span>•</span><span>August 31, 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">Back to all blogs</Link>
+        <p className="pms-eyebrow">PERFORMANCE MARKETING · PAID ADS · ANALYTICS</p>
+        <div className="pms-meta"><span>Performance Marketing</span><span>•</span><span>10 min read</span><span>•</span><span>August 31, 2026</span></div>
         <h1>CTR Explained: Why This One Metric Can Make or Break Your Ad Campaign</h1>
-        <p className="ctr-blog-lede">CTR looks simple but gets misread constantly. Learn what click-through rate actually measures, why it matters, what high and low CTR really indicate, and how to improve it without losing sight of conversions.</p>
-        <div className="ctr-blog-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/resources">Explore resources</Link></div>
+        <p className="pms-lede">CTR looks simple but gets misread constantly. Learn what click-through rate actually measures, why it matters, what high and low CTR really indicate, and how to improve it without losing sight of conversions.</p>
+        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/resources">Explore resources</Link></div>
       </header>
       <section className="ctr-visual-grid" aria-label="CTR visual summary">
         {visuals.map(item => <VisualCard key={item.label} item={item} />)}
       </section>
-      <div className="ctr-blog-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
+      <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
       <FAQSection />
-      <footer className="ctr-blog-cta">
+      <footer className="pms-cta">
         <span>PERFORMANCE MARKETING</span>
         <h2>Do not chase clicks. Diagnose what the clicks mean.</h2>
         <p>Strong CTR is useful when it reflects relevant attention that moves toward the business outcome you actually care about.</p>

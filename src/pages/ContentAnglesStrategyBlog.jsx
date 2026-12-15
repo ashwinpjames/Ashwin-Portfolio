@@ -115,17 +115,17 @@ const body = articleMarkdown.replace(/^# .+\n\n/, '').replace(/^## SEO title opt
 export default function ContentAnglesStrategyBlog() {
   const renderedArticle = renderMarkdown(body)
 
-  return <main className="content-angles-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="content-angles-blog-shell">
-      <header className="content-angles-blog-hero">
-        <Link to="/blog" className="content-angles-back">Back to all blogs</Link>
-        <p className="content-angles-eyebrow">CONTENT STRATEGY · POSITIONING · PERFORMANCE</p>
-        <div className="content-angles-meta"><span>Content Strategy</span><span>•</span><span>18 min read</span><span>•</span><span>August 24, 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">Back to all blogs</Link>
+        <p className="pms-eyebrow">CONTENT STRATEGY · POSITIONING · PERFORMANCE</p>
+        <div className="pms-meta"><span>Content Strategy</span><span>•</span><span>18 min read</span><span>•</span><span>August 24, 2026</span></div>
         <h1>There Are No Boring Topics, Only Boring Angles</h1>
-        <p className="content-angles-lede">A practical framework for turning one topic into multiple useful pieces of content by starting with audience questions, tensions, objections, desires and intent.</p>
-        <div className="content-angles-links"><Link to="/blog/seo-ai-search-entity-authority-2026">Read the SEO and AI Search article</Link><Link to="/blog/hormozi-meta-ads-strategy">Explore creative strategy</Link></div>
+        <p className="pms-lede">A practical framework for turning one topic into multiple useful pieces of content by starting with audience questions, tensions, objections, desires and intent.</p>
+        <div className="pms-links"><Link to="/blog/seo-ai-search-entity-authority-2026">Read the SEO and AI Search article</Link><Link to="/blog/hormozi-meta-ads-strategy">Explore creative strategy</Link></div>
       </header>
 
       <section className="content-angles-visuals" aria-label="Content angle framework">
@@ -135,9 +135,9 @@ export default function ContentAnglesStrategyBlog() {
         <div className="content-angle-card content-angle-card-wide"><span>04 · ANGLE</span><strong>Topic → Audience → Tension → Angle → Evidence → Content</strong><div>One subject can become many useful conversations.</div></div>
       </section>
 
-      <div className="content-angles-article" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
+      <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
 
-      <footer className="content-angles-cta">
+      <footer className="pms-cta">
         <span>CONTENT STRATEGY</span>
         <h2>Do not search for more topics. Search for better questions.</h2>
         <p>Strong content planning starts by finding the reader tension inside a subject and choosing the perspective that gives the audience a clear reason to care.</p>

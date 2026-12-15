@@ -35,18 +35,18 @@ export default function MetaAndromedaUpdate2026Blog() {
     mainEntityOfPage: 'https://www.ashwinjames.com/blog/meta-andromeda-update-2026',
   }
 
-  return <main className="algorithm-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-    <article className="algorithm-blog-shell">
-      <header className="algorithm-blog-hero">
-        <Link to="/blog" className="algorithm-blog-back">← Back to all blogs</Link>
-        <p className="algorithm-blog-eyebrow">META ADS · PLATFORM UPDATE</p>
-        <div className="algorithm-blog-meta"><span>Meta Ads</span><span>•</span><span>10 min read</span><span>•</span><span>Updated November 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">← Back to all blogs</Link>
+        <p className="pms-eyebrow">META ADS · PLATFORM UPDATE</p>
+        <div className="pms-meta"><span>Meta Ads</span><span>•</span><span>10 min read</span><span>•</span><span>Updated November 2026</span></div>
         <h1>Meta Andromeda Update 2026: What Changed and What Advertisers Should Do</h1>
-        <p className="algorithm-blog-lede">Meta has introduced a next-generation version of Andromeda, its personalised ads retrieval engine. Here is what Meta actually announced, what it means for advertisers, and what should change in your creative and measurement approach.</p>
+        <p className="pms-lede">Meta has introduced a next-generation version of Andromeda, its personalised ads retrieval engine. Here is what Meta actually announced, what it means for advertisers, and what should change in your creative and measurement approach.</p>
       </header>
 
-      <div className="algorithm-blog-content">
+      <div className="pms-content">
         <p>Meta advertising has become increasingly dependent on machine learning to decide which ads are considered relevant to each person. On 28 October 2026, Meta published a technical update explaining the next generation of <strong>Andromeda</strong>, the retrieval system that helps select candidate ads before the later ranking stages.</p>
         <p>This is worth understanding, but it is also worth separating the engineering announcement from the advice circulating around it. Meta has described changes to its retrieval architecture and infrastructure. It has not announced a new campaign objective, a mandatory Ads Manager setting, or a universal number of creatives every advertiser must upload.</p>
 
@@ -129,7 +129,7 @@ export default function MetaAndromedaUpdate2026Blog() {
         <p>For a deeper explanation of retrieval, ranking and auction mechanics, read <Link to="/blog/how-meta-ads-algorithm-works">how the Meta Ads algorithm works</Link>. If you are reviewing your own account, explore my <Link to="/services/meta-ads">Meta Ads management and optimisation approach</Link> or learn more about how a <Link to="/">performance marketing specialist</Link> connects advertising with lead quality and business outcomes.</p>
 
         <h2>Frequently asked questions</h2>
-        <div className="algorithm-faq">{faqs.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
+        <div className="pms-faq">{faqs.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
 
         <h2>Sources and further reading</h2>
         <ul>
@@ -137,7 +137,7 @@ export default function MetaAndromedaUpdate2026Blog() {
           <li><a href="https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/" target="_blank" rel="noreferrer">Meta Engineering: Original Andromeda announcement (2 December 2024)</a></li>
         </ul>
 
-        <section className="algorithm-cta"><p className="algorithm-blog-eyebrow">Build a better acquisition system</p><h2>Meta Ads performance is bigger than the algorithm.</h2><p>Creative, conversion tracking, lead quality and sales feedback all influence the results your business gets from paid acquisition.</p><Link to="/contact">Discuss your Meta Ads strategy ↗</Link></section>
+        <section className="pms-cta"><p className="pms-eyebrow">Build a better acquisition system</p><h2>Meta Ads performance is bigger than the algorithm.</h2><p>Creative, conversion tracking, lead quality and sales feedback all influence the results your business gets from paid acquisition.</p><Link to="/contact">Discuss your Meta Ads strategy ↗</Link></section>
       </div>
       <section className="andromeda-author" aria-labelledby="andromeda-author-title">
         <img
@@ -148,7 +148,7 @@ export default function MetaAndromedaUpdate2026Blog() {
           decoding="async"
         />
         <div className="andromeda-author-copy">
-          <p className="andromeda-author-eyebrow">ABOUT THE AUTHOR</p>
+          <p className="pms-eyebrow">ABOUT THE AUTHOR</p>
           <h2 id="andromeda-author-title">Ashwin James</h2>
           <p>UAE-based performance marketing professional working across paid acquisition, lead generation, CRM workflows, analytics and conversion optimization.</p>
           <Link to="/">Explore my performance marketing work <span aria-hidden="true">→</span></Link>

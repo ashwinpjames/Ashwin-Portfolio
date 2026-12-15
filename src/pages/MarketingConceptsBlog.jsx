@@ -65,20 +65,20 @@ function ConceptVisual({ concept }) {
 
 export default function MarketingConceptsBlog() {
   return (
-    <main className="marketing-concepts-blog-page">
+    <main className="pms-blog-page">
       <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
       <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-      <article className="marketing-concepts-shell">
-        <header className="marketing-concepts-hero">
-          <Link to="/blog" className="marketing-concepts-back">Back to all blogs</Link>
-          <p className="marketing-concepts-eyebrow">MARKETING · BEHAVIOURAL SCIENCE · PERFORMANCE</p>
-          <div className="marketing-concepts-meta"><span>Marketing Psychology</span><span>•</span><span>22 min read</span><span>•</span><span>August 24, 2026</span></div>
+      <article className="pms-blog-shell">
+        <header className="pms-hero">
+          <Link to="/blog" className="pms-back">Back to all blogs</Link>
+          <p className="pms-eyebrow">MARKETING · BEHAVIOURAL SCIENCE · PERFORMANCE</p>
+          <div className="pms-meta"><span>Marketing Psychology</span><span>•</span><span>22 min read</span><span>•</span><span>August 24, 2026</span></div>
           <h1>17 Marketing Psychology Concepts Every Modern Marketer Should Know</h1>
-          <p className="marketing-concepts-lede">Marketing gets more interesting when you stop asking only what should I run and start asking why a person might notice, remember, choose or act. Here are 17 concepts worth understanding, with practical examples and visual models.</p>
-          <div className="marketing-concepts-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/case-studies">View case studies</Link></div>
+          <p className="pms-lede">Marketing gets more interesting when you stop asking only what should I run and start asking why a person might notice, remember, choose or act. Here are 17 concepts worth understanding, with practical examples and visual models.</p>
+          <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/case-studies">View case studies</Link></div>
         </header>
 
-        <div className="marketing-concepts-content">
+        <div className="pms-content">
           <p className="marketing-concepts-opening">A marketer can know Meta Ads, Google Ads, analytics and CRO and still misunderstand the person on the other side of the screen.</p>
           <p>Platforms tell us what happened. Behavioural science can help us form better hypotheses about why people noticed something, remembered it, evaluated an option or decided to act.</p>
           <p>This is not a collection of psychological tricks. A behavioural principle is useful when it helps us understand a customer, create a clearer experience and test a meaningful business hypothesis.</p>
@@ -136,7 +136,7 @@ export default function MarketingConceptsBlog() {
           <p>They use behavioural ideas to ask better questions: Why did people stop here? Why did they choose this option? Why did they remember this message? Why did they abandon the form?</p>
           <p>That mindset is especially useful in performance marketing because the feedback loop is measurable. A behavioural hypothesis can become a creative test, landing page experiment or funnel change, and the result can be connected to the commercial outcome.</p>
 
-          <div className="marketing-concepts-cta"><h2>Use psychology to improve decisions, not to replace them.</h2><p>The goal is not to find a magic trigger. It is to understand people well enough to create clearer offers, better experiences and stronger experiments.</p><div><Link to="/services/performance-marketing-services">Explore performance marketing</Link><Link to="/blog">Read more insights</Link></div></div>
+          <div className="pms-cta"><h2>Use psychology to improve decisions, not to replace them.</h2><p>The goal is not to find a magic trigger. It is to understand people well enough to create clearer offers, better experiences and stronger experiments.</p><div><Link to="/services/performance-marketing-services">Explore performance marketing</Link><Link to="/blog">Read more insights</Link></div></div>
 
           <h2>Sources and research notes</h2>
           <div className="marketing-concepts-sources">
@@ -152,7 +152,7 @@ export default function MarketingConceptsBlog() {
           <p className="marketing-concepts-note"><strong>Research note:</strong> Some labels in this article are established psychological effects, while others are marketing heuristics or modern industry language. Vibe Branding is treated as a branding practice rather than a validated psychological law. The Rule of Seven is treated as a popular heuristic, not a universal empirical threshold.</p>
 
           <h2>FAQ</h2>
-          <div className="marketing-concepts-faq">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
+          <div className="pms-faq">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
         </div>
       </article>
     </main>

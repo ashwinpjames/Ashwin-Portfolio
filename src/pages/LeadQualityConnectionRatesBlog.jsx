@@ -149,10 +149,10 @@ function LeadJourneyVisual() {
 }
 
 function FAQSection() {
-  return <section className="lq-faq" aria-labelledby="lq-faq-title">
-    <div className="lq-kicker">COMMON QUESTIONS</div>
+  return <section className="pms-faq" aria-labelledby="lq-faq-title">
+    <div className="pms-eyebrow">COMMON QUESTIONS</div>
     <h2 id="lq-faq-title">Frequently asked questions</h2>
-    <div className="lq-faq-list">
+    <div className="pms-faq-list">
       {faq.map(([question, answer]) => <details key={question}>
         <summary>{question}</summary><p>{answer}</p>
       </details>)}
@@ -165,33 +165,33 @@ export default function LeadQualityConnectionRatesBlog() {
 
   const renderedArticle = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="lq-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="lq-blog-shell">
-      <header className="lq-hero">
-        <Link to="/blog" className="lq-back">← All articles</Link>
-        <div className="lq-kicker">LEAD GENERATION · META ADS · CRM · CONVERSION</div>
-        <div className="lq-meta"><span>Lead generation</span><span>•</span><span>15 min read</span><span>•</span><time dateTime="2026-11-03">November 3, 2026</time></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">← All articles</Link>
+        <div className="pms-eyebrow">LEAD GENERATION · META ADS · CRM · CONVERSION</div>
+        <div className="pms-meta"><span>Lead generation</span><span>•</span><span>15 min read</span><span>•</span><time dateTime="2026-11-03">November 3, 2026</time></div>
         <h1>Beyond Cost Per Lead: 15 Ways to Improve Lead Quality, Connection Rates and Conversion Performance</h1>
-        <p className="lq-lede">A practical framework for diagnosing the gaps between an ad click, a valid enquiry, a connected conversation and a paying customer.</p>
-        <div className="lq-tags"><span>Lead quality</span><span>Connection rate</span><span>Meta Ads</span><span>HubSpot CRM</span></div>
+        <p className="pms-lede">A practical framework for diagnosing the gaps between an ad click, a valid enquiry, a connected conversation and a paying customer.</p>
+        <div className="pms-links"><span>Lead quality</span><span>Connection rate</span><span>Meta Ads</span><span>HubSpot CRM</span></div>
       </header>
       <LeadJourneyVisual />
-      <div className="lq-article-layout">
-        <aside className="lq-toc" aria-label="Article contents">
+      <div className="pms-article-grid">
+        <aside className="pms-toc" aria-label="Article contents">
           <span>IN THIS ARTICLE</span>
           {toc.map(([label, id]) => <a key={id} href={`#${id}`}>{label}</a>)}
         </aside>
-        <div className="lq-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
+        <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
       </div>
       <section className="lq-author">
         <div className="lq-author-mark">AJ</div>
-        <div><div className="lq-kicker">ABOUT THE AUTHOR</div><h2>Ashwin James</h2><p>UAE-based performance marketing professional working across paid acquisition, lead generation, CRM workflows, analytics and conversion optimization.</p><Link to="/">Explore my performance marketing work →</Link></div>
+        <div><div className="pms-eyebrow">ABOUT THE AUTHOR</div><h2>Ashwin James</h2><p>UAE-based performance marketing professional working across paid acquisition, lead generation, CRM workflows, analytics and conversion optimization.</p><Link to="/">Explore my performance marketing work →</Link></div>
       </section>
       <FAQSection />
-      <footer className="lq-cta">
-        <div className="lq-kicker">PAID MEDIA · CRM · MEASUREMENT</div>
+      <footer className="pms-cta">
+        <div className="pms-eyebrow">PAID MEDIA · CRM · MEASUREMENT</div>
         <h2>Better acquisition starts with better measurement.</h2>
         <p>Explore how I connect advertising, lead quality, CRM data and conversion outcomes as a <Link to="/">Performance Marketing Specialist</Link>.</p>
         <Link className="lq-cta-link" to="/contact">Start a conversation <span aria-hidden="true">↗</span></Link>

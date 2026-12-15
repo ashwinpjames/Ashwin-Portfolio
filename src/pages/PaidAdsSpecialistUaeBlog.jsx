@@ -99,21 +99,21 @@ export default function PaidAdsSpecialistUaeBlog() {
 
   const html = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="paid-ads-blog-page">
+  return <main className="pms-blog-page">
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="paid-ads-blog-shell">
-      <header className="paid-ads-hero">
-        <Link to="/blog" className="paid-ads-back">Back to all blogs</Link>
-        <p className="paid-ads-eyebrow">PAID ADVERTISING · UAE · PERFORMANCE MARKETING</p>
-        <div className="paid-ads-meta"><span>Paid Advertising</span><span>•</span><span>10 min read</span><span>•</span><span>September 9, 2026</span></div>
+    <article className="pms-blog-shell">
+      <header className="pms-hero">
+        <Link to="/blog" className="pms-back">Back to all blogs</Link>
+        <p className="pms-eyebrow">PAID ADVERTISING · UAE · PERFORMANCE MARKETING</p>
+        <div className="pms-meta"><span>Paid Advertising</span><span>•</span><span>10 min read</span><span>•</span><span>September 9, 2026</span></div>
         <h1>Paid Ads Specialist in UAE: What They Do, What They Manage and How to Choose One</h1>
-        <p className="paid-ads-lede">A practical guide to paid advertising for UAE businesses, from Meta Ads and Google Ads to lead quality, CRM, sales and revenue.</p>
-        <div className="paid-ads-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/meta-ads">Meta Ads</Link><Link to="/contact">Work with Ashwin</Link></div>
+        <p className="pms-lede">A practical guide to paid advertising for UAE businesses, from Meta Ads and Google Ads to lead quality, CRM, sales and revenue.</p>
+        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/meta-ads">Meta Ads</Link><Link to="/contact">Work with Ashwin</Link></div>
       </header>
       <FunnelGraphic />
-      <div className="paid-ads-content"><SpecialistGraphic /><div dangerouslySetInnerHTML={{ __html: html }} /><MetricsGraphic /></div>
-      <footer className="paid-ads-cta"><span>PAID ADS SPECIALIST · UAE</span><h2>Want paid advertising connected to real business outcomes?</h2><p>Let us look at your acquisition funnel, identify the biggest constraint and build a clearer path from paid traffic to qualified opportunities, customers and revenue.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
+      <div className="pms-content"><SpecialistGraphic /><div dangerouslySetInnerHTML={{ __html: html }} /><MetricsGraphic /></div>
+      <footer className="pms-cta"><span>PAID ADS SPECIALIST · UAE</span><h2>Want paid advertising connected to real business outcomes?</h2><p>Let us look at your acquisition funnel, identify the biggest constraint and build a clearer path from paid traffic to qualified opportunities, customers and revenue.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
     </article>
   </main>
 }
