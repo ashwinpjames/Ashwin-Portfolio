@@ -17,6 +17,17 @@
       "permanent": true
     },
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "ashwin-portfolio-gilt.vercel.app"
+        }
+      ],
+      "destination": "https://www.ashwinjames.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/performance-marketing-specialist-in-dubai",
       "destination": "/",
       "permanent": true
