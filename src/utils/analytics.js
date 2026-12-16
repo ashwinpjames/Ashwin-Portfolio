@@ -6,7 +6,7 @@ export function trackEnquiryEvent(event, formId) {
   if (typeof window === 'undefined') return
   const allowed = {
     generate_lead: ['contact', 'case_study', 'chatbot'],
-    resource_request: ['homepage_checklist'],
+    resource_request: ['homepage_checklist', 'meta_checklist_pdf', 'lead_quality_pdf'],
     contact_click: ['whatsapp', 'email', 'booking'],
   }
   if (!allowed[event]?.includes(formId)) return
