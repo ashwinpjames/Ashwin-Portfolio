@@ -6,6 +6,8 @@ import AILeadChat from '../src/components/AILeadChat.jsx'
 import ContactForm from '../src/components/contact/ContactForm.jsx'
 import CaseStudyLeadForm from '../src/components/case-studies/CaseStudyLeadForm.jsx'
 import ResourceLead from '../src/components/home/ResourceLead.jsx'
+import MetaAdsChecklist from '../src/pages/MetaAdsChecklist.jsx'
+import LeadQualityFramework from '../src/pages/LeadQualityFramework.jsx'
 export { delivery } from './emailjs-mock.js'
 
 export function mount(container) {
@@ -16,7 +18,7 @@ export function mount(container) {
     <Link to="/about/">About with slash</Link>
     <Link to="/not-a-page">Unknown page</Link>
     <a href="https://wa.me/123?text=private">Test WhatsApp</a>
-    <ContactForm /><CaseStudyLeadForm /><ResourceLead /><AILeadChat />
+    <ContactForm /><CaseStudyLeadForm /><ResourceLead /><MetaAdsChecklist /><LeadQualityFramework /><AILeadChat />
   </BrowserRouter>)
   return root
 }

@@ -109,6 +109,7 @@ test('checklist request is not a client lead and retains an online access path',
   await act(async () => { delivery.pending.resolve({ status: 200 }) })
   assert.deepEqual(window.dataLayer, [{ event: 'resource_request', form_id: 'homepage_checklist', page_path: '/contact' }])
   assert.ok(document.querySelector('a[href="/resources/meta-ads-launch-checklist"]'))
+  assert.ok(document.querySelector('.resource-download[href="/downloads/meta-ads-launch-checklist.pdf"]'), 'homepage request also hands over the PDF')
   assert.ok(!JSON.stringify(window.dataLayer).includes('test@example.com'))
 })
 
@@ -154,6 +155,47 @@ test('chat enquiry is counted only after delivery, with no personal answers in a
   assert.deepEqual(window.dataLayer, [{ event: 'generate_lead', form_id: 'chatbot', page_path: '/contact' }])
   assert.equal(restart.disabled, false)
   assert.ok(!JSON.stringify(window.dataLayer).includes('test@example.com'))
+})
+
+for (const [inputId, resource, formId, pdf] of [
+  ['#meta-checklist-email', 'Meta Ads Launch Checklist', 'meta_checklist_pdf', '/downloads/meta-ads-launch-checklist.pdf'],
+  ['#lq-email', 'Lead Quality Framework', 'lead_quality_pdf', '/downloads/lead-quality-framework.pdf'],
+]) {
+  test(`${resource} form sends the lead to the inbox and then hands over the PDF`, async () => {
+    window.history.replaceState(null, '', '/resources')
+    delivery.reset(); window.dataLayer = []
+    const input = document.querySelector(inputId)
+    const form = input.closest('form')
+    const wrap = form.parentElement
+    await submit(form)
+    assert.equal(delivery.calls.length, 0, 'an empty email is not sent')
+    await setValue(input, 'lead@example.com')
+    await submit(form); await submit(form)
+    assert.equal(delivery.calls.length, 1, 'one send per submit, duplicates locked')
+    assert.equal(delivery.calls[0][2].email, 'lead@example.com')
+    assert.equal(delivery.calls[0][2].service, resource)
+    assert.ok(!wrap.querySelector(`a[href="${pdf}"]`), 'no PDF before the lead is sent')
+    await act(async () => { delivery.pending.resolve({ status: 200 }) })
+    assert.ok(wrap.querySelector(`a[href="${pdf}"][download]`), 'PDF link appears')
+    assert.doesNotMatch(wrap.textContent, /on the list|when delivery is connected/)
+    assert.deepEqual(window.dataLayer, [{ event: 'resource_request', form_id: formId, page_path: '/resources' }])
+    assert.ok(!JSON.stringify(window.dataLayer).includes('lead@example.com'))
+  })
+}
+
+test('PDF is still delivered when the email send fails', async () => {
+  delivery.reset(); window.dataLayer = []
+  const realError = console.error; console.error = () => {}
+  await act(async () => root.unmount())
+  await act(async () => { root = mount(document.getElementById('app')) })
+  const input = document.querySelector('#lq-email')
+  await setValue(input, 'lead@example.com')
+  const wrap = input.closest('form').parentElement
+  await submit(input.closest('form'))
+  await act(async () => { delivery.pending.reject(new Error('down')) })
+  console.error = realError
+  assert.ok(wrap.querySelector('a[href="/downloads/lead-quality-framework.pdf"]'))
+  assert.equal(window.dataLayer.length, 0, 'a failed send is not counted as a lead')
 })
 
 test.after(async () => { await act(async () => root.unmount()); dom.window.close() })
