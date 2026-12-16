@@ -1,5 +1,32 @@
 export const acquisitionArticleMeta = [
   {
+    "slug": "performance-marketing-consultant-cost-uae",
+    "seoTitle": "Performance Marketing Consultant Cost in UAE: Fees Explained",
+    "title": "How Much Does a Performance Marketing Consultant Cost in Dubai and the UAE?",
+    "description": "How performance marketing consultants in the UAE price audits, set-up projects and monthly management, what each fee should include and how to judge the cost.",
+    "category": "Performance Marketing",
+    "date": "2026-12-16",
+    "readTime": "6 min read"
+  },
+  {
+    "slug": "performance-marketing-consultant-vs-agency",
+    "seoTitle": "Performance Marketing Consultant vs Agency: Which to Hire?",
+    "title": "Performance Marketing Consultant vs Agency: Which One Fits Your Business?",
+    "description": "A practical comparison of hiring a performance marketing consultant or an agency in the UAE: who does the work, cost, speed, scope and which suits your stage.",
+    "category": "Performance Marketing",
+    "date": "2026-12-16",
+    "readTime": "6 min read"
+  },
+  {
+    "slug": "when-to-hire-performance-marketing-consultant",
+    "seoTitle": "When to Hire a Performance Marketing Consultant: 9 Signs",
+    "title": "When to Hire a Performance Marketing Consultant: 9 Signs Your Ads Need One",
+    "description": "Nine signs your Google Ads or Meta Ads have outgrown do-it-yourself management, what to fix yourself first and how to prepare before hiring a consultant.",
+    "category": "Performance Marketing",
+    "date": "2026-12-16",
+    "readTime": "6 min read"
+  },
+  {
     "slug": "google-ads-cost-dubai",
     "seoTitle": "How Much Do Google Ads Cost in Dubai? (2026 Guide)",
     "title": "How Much Do Google Ads Cost in Dubai? A Practical 2026 Budget Guide",

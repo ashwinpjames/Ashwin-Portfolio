@@ -175,6 +175,9 @@ export default function App() {
         <Route path="/resources/blog-prompt-architect" element={<BlogPromptArchitect />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/lead-response-time-study" element={<LeadResponseTimeBlog />} />
+        <Route path="/blog/performance-marketing-consultant-cost-uae" element={<AcquisitionArticle />} />
+        <Route path="/blog/performance-marketing-consultant-vs-agency" element={<AcquisitionArticle />} />
+        <Route path="/blog/when-to-hire-performance-marketing-consultant" element={<AcquisitionArticle />} />
         <Route path="/blog/google-ads-cost-dubai" element={<AcquisitionArticle />} />
         <Route path="/blog/meta-ads-cost-uae" element={<AcquisitionArticle />} />
         <Route path="/blog/performance-marketing-cost-dubai" element={<AcquisitionArticle />} />

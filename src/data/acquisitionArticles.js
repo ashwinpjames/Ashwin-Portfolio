@@ -2,6 +2,444 @@ import { acquisitionArticleMeta } from './acquisitionArticleMeta.js'
 
 // Numerical examples are illustrative, not client results.
 const content = {
+  "performance-marketing-consultant-cost-uae": {
+    "service": "/services/performance-marketing-services",
+    "cta": "Ask for a scoped quote",
+    "sections": [
+      {
+        "title": "The short answer",
+        "paragraphs": [
+          "A performance marketing consultant in the UAE is usually paid in one of three ways: a one-off fee for an audit, a project fee for a defined set-up, or a monthly fee for ongoing management or advice. Ad spend is paid to Google, Meta or other platforms on top of that, and should never be bundled into the consultant's fee without being itemised.",
+          "There is no published standard rate. Fees depend on how many channels are involved, how much of the funnel the consultant owns (ads only, or ads plus tracking, landing pages and CRM), how much spend they manage and how much of their time you get. Independent consultants are often priced below full-service agencies because there is no account management layer, but the cheapest quote is rarely the cheapest way to get customers.",
+          "This guide explains what each type of fee should cover, so you can compare quotes on the work and the outcome rather than on the number alone. For agency retainers and percentage-of-spend models, see the [guide to performance marketing pricing in Dubai](/blog/performance-marketing-cost-dubai)."
+        ]
+      },
+      {
+        "title": "The four ways consultants charge",
+        "paragraphs": [
+          "Most consultant engagements in Dubai and the wider UAE fall into one of these models. Many businesses use two of them in sequence: an audit first, then monthly management if the audit shows the account is worth investing in."
+        ],
+        "table": {
+          "headers": [
+            "Engagement",
+            "What you get",
+            "Typical length",
+            "Good fit"
+          ],
+          "rows": [
+            [
+              "Audit",
+              "A written review of the ad accounts, tracking, landing pages and lead handling, with a prioritised fix list",
+              "One-off, usually one to three weeks",
+              "You already spend on ads and are not sure what is working"
+            ],
+            [
+              "Set-up project",
+              "Tracking, conversion actions, campaign structure, landing pages or CRM connection built to an agreed spec",
+              "One-off, a few weeks",
+              "New accounts, a relaunch or broken measurement"
+            ],
+            [
+              "Monthly management",
+              "The consultant runs and optimises the campaigns and reports on qualified leads and customers",
+              "Ongoing, often with a short minimum term",
+              "You want results owned by one accountable person"
+            ],
+            [
+              "Advisory or fractional",
+              "Strategy, reviews and direction for an in-house marketer or another supplier",
+              "Ongoing, a set number of hours or calls per month",
+              "You have someone to execute but need senior judgement"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "What drives the fee up or down",
+        "paragraphs": [
+          "Two quotes that look far apart are often for different jobs. These are the factors that change the scope most."
+        ],
+        "items": [
+          "Number of channels: Google Ads only is a smaller job than Google Ads, Meta Ads and LinkedIn together.",
+          "Funnel ownership: managing campaigns is one scope. Owning conversion tracking, landing pages, lead qualification and CRM reporting is a much larger one, and usually where the biggest gains are.",
+          "Account condition: a clean account with working tracking needs less work than one with duplicated conversions, no offline data and years of messy campaigns.",
+          "Spend and complexity: more budget, more locations, more services and Arabic plus English campaigns all add work.",
+          "Creative: whether the consultant writes ad copy and briefs creative, or you supply finished ads.",
+          "Reporting depth: dashboard screenshots are cheap. Monthly reporting that ties ad spend to qualified leads and closed deals from your CRM takes more effort, and is worth more.",
+          "Contract terms: minimum periods, notice periods and VAT (if the consultant is VAT registered) all affect the real cost."
+        ]
+      },
+      {
+        "title": "What a fair monthly fee should include",
+        "paragraphs": [
+          "Whatever the price, ask for the scope in writing. A monthly engagement with a consultant should normally cover the following. If an item is excluded, you should know who is doing it instead."
+        ],
+        "items": [
+          "A plan: goals, budget split, audiences, offers and the tests planned for the month.",
+          "Campaign management: building, monitoring and optimising campaigns, including search terms and placements.",
+          "Measurement: conversion tracking that counts real enquiries, and a way to feed qualified leads or sales back from your CRM.",
+          "Lead quality review: looking at what happens to leads after the form, not only at cost per lead.",
+          "Reporting: a regular report on spend, leads, qualified leads and customers, with what changed and why.",
+          "Direct access: who you speak to, how often, and how quickly they respond.",
+          "Ownership: ad accounts, pixels, data and creative stay in your business's name."
+        ]
+      },
+      {
+        "title": "Judge the fee against cost per customer",
+        "paragraphs": [
+          "The useful question is not what the consultant costs, but what each new customer costs with them compared with without them. A consultant's fee is a fixed cost. If better tracking, tighter targeting and faster follow-up lower the cost of each customer, the fee can pay for itself. If nothing changes after the first few months, it is an expense.",
+          "Illustrative example, not a client result: a business spends AED 10,000 a month on ads and wins five customers, so each customer costs AED 2,000 in media. If an engagement removes wasted spend and lifts the qualified lead rate so the same budget wins eight customers, media cost per customer falls to AED 1,250. Whether the fee is worth it depends on that saving and on what each customer is worth to you.",
+          "You can run your own numbers with the [campaign budget calculator](/resources/campaign-budget-calculator) before you speak to anyone."
+        ],
+        "table": {
+          "headers": [
+            "Measure",
+            "Before (example)",
+            "After (example)"
+          ],
+          "rows": [
+            [
+              "Monthly media spend",
+              "AED 10,000",
+              "AED 10,000"
+            ],
+            [
+              "Customers won",
+              "5",
+              "8"
+            ],
+            [
+              "Media cost per customer",
+              "AED 2,000",
+              "AED 1,250"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Questions to ask before you agree a price",
+        "paragraphs": [],
+        "items": [
+          "Is ad spend included or separate, and who pays the platforms?",
+          "Who will actually work on my account each week?",
+          "Which metric will you report on and optimise towards: leads, qualified leads or revenue?",
+          "What is the minimum term and the notice period?",
+          "What happens to the accounts, data and creative if we stop working together?",
+          "Can we start with an audit or a short paid trial before committing to monthly management?"
+        ]
+      },
+      {
+        "title": "Red flags in a consultant quote",
+        "paragraphs": [],
+        "items": [
+          "Guaranteed leads, rankings or return on ad spend before anyone has seen your accounts.",
+          "A fee with no written scope.",
+          "Ad accounts created in the consultant's own business manager.",
+          "Reports that stop at clicks, impressions and cost per lead.",
+          "No questions about your margins, sales process or how fast leads are called back."
+        ]
+      },
+      {
+        "title": "Getting a quote",
+        "paragraphs": [
+          "If you are comparing options, I work as a [performance marketing consultant](/) in Dubai on Google Ads, Meta Ads, tracking and CRM lead quality. Every engagement starts with a free consultation, and the quote follows the scope rather than a price list. See the [performance marketing consultant services](/services) available, or read [when it makes sense to hire one](/blog/when-to-hire-performance-marketing-consultant)."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "How much does a performance marketing consultant cost in the UAE?",
+        "There is no standard rate. Consultants usually charge a one-off fee for an audit or set-up project, or a monthly fee for management or advice, with ad spend paid to the platforms separately. Scope, channels and how much of the funnel is included make the biggest difference."
+      ],
+      [
+        "Is a consultant cheaper than an agency?",
+        "Often, because there is no account management layer, but not always. Compare what each quote includes and who does the work, not only the monthly figure."
+      ],
+      [
+        "Is ad spend included in a consultant's fee?",
+        "Normally not. Ad spend is paid directly to Google, Meta or other platforms. Ask for media and management to be shown separately."
+      ],
+      [
+        "Should I start with an audit?",
+        "If you already run ads, an audit is a low-risk way to see what is working, what is wasted and whether ongoing management is worth paying for."
+      ]
+    ],
+    "related": [
+      "/blog/performance-marketing-cost-dubai",
+      "/blog/performance-marketing-consultant-vs-agency",
+      "/blog/performance-marketing-services-checklist",
+      "/resources/campaign-budget-calculator"
+    ],
+    "sources": []
+  },
+  "performance-marketing-consultant-vs-agency": {
+    "service": "/services/performance-marketing-services",
+    "cta": "Talk through which option fits",
+    "sections": [
+      {
+        "title": "The short answer",
+        "paragraphs": [
+          "A performance marketing consultant is one senior specialist who plans and usually runs your paid acquisition directly. An agency is a team, with account managers, media buyers, designers and sometimes developers. Neither is better in general. The right choice depends on how wide your scope is, how much you spend and how much direct senior attention your account needs.",
+          "As a rough guide, a consultant tends to suit businesses that need focused expertise on one to three channels and want to speak to the person doing the work. An agency tends to suit businesses that need many channels, large volumes of creative or a team that can cover holidays and peaks without a gap."
+        ]
+      },
+      {
+        "title": "Side by side",
+        "paragraphs": [],
+        "table": {
+          "headers": [
+            "Factor",
+            "Consultant",
+            "Agency"
+          ],
+          "rows": [
+            [
+              "Who does the work",
+              "The person you hired",
+              "A team, often coordinated by an account manager"
+            ],
+            [
+              "Seniority on your account",
+              "Senior by default",
+              "Varies; senior people may only review"
+            ],
+            [
+              "Communication",
+              "Direct, fewer handovers",
+              "Through an account manager, more process"
+            ],
+            [
+              "Breadth",
+              "Usually a few core channels",
+              "Many channels plus creative and production"
+            ],
+            [
+              "Capacity",
+              "Limited by one person's time",
+              "Can scale up for launches and peaks"
+            ],
+            [
+              "Cost structure",
+              "Lower overheads, often a lower fee",
+              "Higher fees that cover a wider team"
+            ],
+            [
+              "Speed of change",
+              "Fast decisions, little sign-off",
+              "Can be slower when several people are involved"
+            ],
+            [
+              "Continuity risk",
+              "Depends on one person",
+              "Spread across a team"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "When a consultant is the better fit",
+        "paragraphs": [],
+        "items": [
+          "Your spend is concentrated on Google Ads, Meta Ads or both, rather than ten channels.",
+          "You have had an agency before and felt the senior person who sold the work was not the one doing it.",
+          "The main problem is lead quality, tracking or the hand-off to sales, which needs joined-up thinking more than more hands.",
+          "You want to build the system first (tracking, campaign structure, CRM feedback) and decide later whether to hire in-house.",
+          "You make decisions quickly and want a partner who can change things the same day."
+        ]
+      },
+      {
+        "title": "When an agency is the better fit",
+        "paragraphs": [],
+        "items": [
+          "You need many channels at once, such as search, social, programmatic, TikTok, influencers and email.",
+          "You need a steady volume of new video and design work every week and have no in-house creative team.",
+          "Your marketing calendar has large launches that need several people working in parallel.",
+          "Procurement requires a registered company with a team, cover arrangements and formal service levels."
+        ]
+      },
+      {
+        "title": "Cost: compare the work, not the headline fee",
+        "paragraphs": [
+          "Consultants are often less expensive than agencies because there is no account management or sales layer to pay for. But a lower fee is only better value if it covers the work that moves your cost per customer: tracking, landing pages, lead qualification and reporting on outcomes. Read [what a performance marketing consultant costs](/blog/performance-marketing-consultant-cost-uae) for how fees are structured, and the [Dubai performance marketing pricing guide](/blog/performance-marketing-cost-dubai) for agency models."
+        ]
+      },
+      {
+        "title": "A common middle path",
+        "paragraphs": [
+          "Many businesses do not need to choose one forever. A typical sequence is to bring in a consultant to audit the accounts, fix measurement and set the strategy, then decide who should run execution. Sometimes that is the consultant. Sometimes it is an in-house hire or an agency, with the consultant staying on in an advisory role to keep reporting honest and tied to revenue.",
+          "Whichever you choose, keep ownership of your ad accounts, pixels and data in your own business so you can change suppliers without starting again."
+        ]
+      },
+      {
+        "title": "Questions that settle the decision",
+        "paragraphs": [],
+        "items": [
+          "How many channels do we really need in the next six months?",
+          "Is our main problem reach, or the quality of leads and what happens after the form?",
+          "Who will do the work each week, and how senior are they?",
+          "How fast do we need changes made, and who has to approve them?",
+          "What happens to our accounts and data if we part ways?"
+        ]
+      },
+      {
+        "title": "Working with me",
+        "paragraphs": [
+          "I work as an independent [performance marketing consultant](/) in Dubai, focused on Google Ads, Meta Ads, conversion tracking and CRM lead quality. If you are weighing a consultant against an agency, a free consultation is the quickest way to see whether your scope suits one person or a team. See the [performance marketing consultant services](/services) or read the [signs it is time to hire a consultant](/blog/when-to-hire-performance-marketing-consultant)."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Is a performance marketing consultant better than an agency?",
+        "Neither is better in general. A consultant suits focused scopes and direct senior attention. An agency suits wide, multi-channel programmes that need a team and creative production."
+      ],
+      [
+        "Is a consultant cheaper than an agency?",
+        "Often, because there are fewer overheads. Compare what each quote includes and who will do the work rather than the monthly figure alone."
+      ],
+      [
+        "Can a consultant work alongside an agency?",
+        "Yes. Some businesses keep an agency for execution and creative and use a consultant for strategy, audits and independent reporting."
+      ],
+      [
+        "What if my consultant is unavailable?",
+        "Ask about cover arrangements up front, and keep ad accounts and data in your own name so work can continue with someone else if needed."
+      ]
+    ],
+    "related": [
+      "/blog/freelance-marketing-consultant-uae",
+      "/blog/performance-marketing-consultant-cost-uae",
+      "/blog/best-performance-marketing-specialist",
+      "/blog/performance-marketing-services-checklist"
+    ],
+    "sources": []
+  },
+  "when-to-hire-performance-marketing-consultant": {
+    "service": "/services/performance-marketing-services",
+    "cta": "Book a free consultation",
+    "sections": [
+      {
+        "title": "The short answer",
+        "paragraphs": [
+          "You probably need a performance marketing consultant when ad spend has become large enough that wasted money hurts, but nobody in the business can say with confidence which campaigns produce customers. Running ads is easy to start. Knowing what to change, and proving that it worked, is where most businesses get stuck.",
+          "The signs below are the ones that come up most often with UAE service businesses running Google Ads and Meta Ads. One or two can be normal. Three or more usually means outside help will pay back faster than more trial and error."
+        ]
+      },
+      {
+        "title": "9 signs your ads need a consultant",
+        "paragraphs": [],
+        "items": [
+          "1. You get leads, but sales says they are poor quality, and nobody can show which campaigns the good ones came from.",
+          "2. Cost per lead looks fine in Ads Manager, but cost per customer is unknown or keeps rising.",
+          "3. Google Ads and Meta both claim credit for the same leads, so reported conversions add up to more than your CRM shows.",
+          "4. Conversion tracking counts page views or button clicks instead of real enquiries, or nobody is sure what it counts.",
+          "5. You have increased budget and leads went up, but customers did not.",
+          "6. Campaigns were set up once and mostly left alone, with no regular search terms review, creative testing or structured experiments.",
+          "7. The person running ads is also doing social, email, the website and events, and paid acquisition gets whatever time is left.",
+          "8. You are paying an agency, but reports stop at clicks, impressions and CPL, and you rarely speak to the person who runs the account.",
+          "9. You are about to launch a new service, location or bigger budget, and want the tracking and structure right before spend goes up."
+        ]
+      },
+      {
+        "title": "What to fix yourself first",
+        "paragraphs": [
+          "Some problems do not need a consultant. Before you hire anyone, check these basics. If fixing them solves the problem, you have saved a fee."
+        ],
+        "items": [
+          "Make sure the business, not a former supplier, owns the Google Ads account, Meta Business Manager, pixel and Analytics property.",
+          "Check that leads are called back quickly. Slow follow-up wastes more paid enquiries than most targeting mistakes.",
+          "Agree internally what a qualified lead means, so marketing and sales judge campaigns the same way.",
+          "Review the Google Ads search terms report and exclude obviously irrelevant searches.",
+          "Confirm that each ad sends people to a page that matches it, rather than to the homepage."
+        ]
+      },
+      {
+        "title": "When a consultant is probably too early",
+        "paragraphs": [
+          "A consultant is not always the right next step. If you have not yet confirmed that people will pay for the offer, or your monthly ad budget is so small that a fee would be most of the spend, it is usually better to test the offer with a narrow campaign first. Likewise, if the real bottleneck is sales capacity or delivery, better ads will only create more leads that nobody can handle."
+        ]
+      },
+      {
+        "title": "What a good consultant does in the first 30 days",
+        "paragraphs": [
+          "Expect diagnosis before big changes. A good first month usually looks like this:"
+        ],
+        "table": {
+          "headers": [
+            "Week",
+            "Focus",
+            "Output"
+          ],
+          "rows": [
+            [
+              "1",
+              "Access and audit",
+              "Review of accounts, tracking, landing pages and lead handling"
+            ],
+            [
+              "2",
+              "Measurement",
+              "Conversion actions that count real enquiries; CRM fields for source and quality"
+            ],
+            [
+              "3",
+              "Quick wins",
+              "Wasted spend removed, search terms cleaned, budget moved to what works"
+            ],
+            [
+              "4",
+              "Plan",
+              "A testing roadmap and a report that ties spend to qualified leads"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "How to prepare before you hire",
+        "paragraphs": [
+          "You will get more from the first conversation, and a more accurate quote, if you have these ready."
+        ],
+        "items": [
+          "Your monthly ad spend by channel for the last three to six months.",
+          "Rough numbers for leads, qualified leads and customers over the same period, even from a spreadsheet.",
+          "What a customer is worth to you over a year, or at least the average first sale.",
+          "Admin or read-only access you can grant to the ad accounts and Analytics.",
+          "The one result that would make the engagement worthwhile."
+        ]
+      },
+      {
+        "title": "Next step",
+        "paragraphs": [
+          "If three or more of the signs sound familiar, it is worth a conversation. I work as a [performance marketing consultant](/) for UAE businesses, starting with a free consultation to look at where spend is leaking and what to fix first. See the [performance marketing consultant services](/services), check [what a consultant costs](/blog/performance-marketing-consultant-cost-uae) or compare a [consultant with an agency](/blog/performance-marketing-consultant-vs-agency)."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "When should a business hire a performance marketing consultant?",
+        "When ad spend is large enough that waste matters, but nobody can clearly show which campaigns produce customers. Poor lead quality, unclear tracking and rising cost per customer are the usual triggers."
+      ],
+      [
+        "Do I need a consultant if I already have an agency?",
+        "Not necessarily. But if reports stop at clicks and cost per lead, an independent audit or advisory role can show whether the spend is producing customers."
+      ],
+      [
+        "What should I prepare before hiring a consultant?",
+        "Ad spend by channel, lead and customer numbers for recent months, customer value, and access to your ad accounts and Analytics."
+      ],
+      [
+        "What should happen in the first month?",
+        "An audit, fixed measurement, removal of obvious waste and a testing plan. Large structural changes should follow the diagnosis, not come before it."
+      ]
+    ],
+    "related": [
+      "/blog/meta-ads-audit-checklist-uae",
+      "/blog/google-ads-lead-quality",
+      "/blog/performance-marketing-consultant-vs-agency",
+      "/blog/performance-marketing-consultant-cost-uae"
+    ],
+    "sources": []
+  },
   "google-ads-cost-dubai": {
     "service": "/services/google-ads",
     "cta": "Plan a Google Ads budget for your business",
