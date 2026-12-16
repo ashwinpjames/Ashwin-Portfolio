@@ -6,7 +6,7 @@ export const acquisitionArticleMeta = [
     "description": "How performance marketing consultants in the UAE price audits, set-up projects and monthly management, what each fee should include and how to judge the cost.",
     "category": "Performance Marketing",
     "date": "2026-12-16",
-    "readTime": "6 min read"
+    "readTime": "7 min read"
   },
   {
     "slug": "performance-marketing-consultant-vs-agency",
@@ -15,7 +15,7 @@ export const acquisitionArticleMeta = [
     "description": "A practical comparison of hiring a performance marketing consultant or an agency in the UAE: who does the work, cost, speed, scope and which suits your stage.",
     "category": "Performance Marketing",
     "date": "2026-12-16",
-    "readTime": "6 min read"
+    "readTime": "7 min read"
   },
   {
     "slug": "when-to-hire-performance-marketing-consultant",
@@ -24,7 +24,7 @@ export const acquisitionArticleMeta = [
     "description": "Nine signs your Google Ads or Meta Ads have outgrown do-it-yourself management, what to fix yourself first and how to prepare before hiring a consultant.",
     "category": "Performance Marketing",
     "date": "2026-12-16",
-    "readTime": "6 min read"
+    "readTime": "7 min read"
   },
   {
     "slug": "google-ads-cost-dubai",
