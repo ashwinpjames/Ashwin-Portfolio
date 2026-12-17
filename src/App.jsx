@@ -178,6 +178,8 @@ export default function App() {
         <Route path="/blog/performance-marketing-consultant-cost-uae" element={<AcquisitionArticle />} />
         <Route path="/blog/performance-marketing-consultant-vs-agency" element={<AcquisitionArticle />} />
         <Route path="/blog/when-to-hire-performance-marketing-consultant" element={<AcquisitionArticle />} />
+        <Route path="/blog/meta-vs-google-vs-linkedin-ads-b2b-uae" element={<AcquisitionArticle />} />
+        <Route path="/blog/performance-marketing-tools-compared" element={<AcquisitionArticle />} />
         <Route path="/blog/google-ads-cost-dubai" element={<AcquisitionArticle />} />
         <Route path="/blog/meta-ads-cost-uae" element={<AcquisitionArticle />} />
         <Route path="/blog/performance-marketing-cost-dubai" element={<AcquisitionArticle />} />

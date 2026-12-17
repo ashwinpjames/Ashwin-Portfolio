@@ -1,5 +1,23 @@
 export const acquisitionArticleMeta = [
   {
+    "slug": "meta-vs-google-vs-linkedin-ads-b2b-uae",
+    "seoTitle": "Meta vs Google vs LinkedIn Ads for B2B in the UAE",
+    "title": "Meta Ads vs Google Ads vs LinkedIn Ads for B2B in the UAE: Which Channel Fits?",
+    "description": "A side-by-side comparison of Meta Ads, Google Ads and LinkedIn Ads for B2B lead generation in the UAE: targeting, intent, cost, lead quality and when to use each.",
+    "category": "Performance Marketing",
+    "date": "2026-12-17",
+    "readTime": "7 min read"
+  },
+  {
+    "slug": "performance-marketing-tools-compared",
+    "seoTitle": "Performance Marketing Tools Compared: GA4, GTM, HubSpot",
+    "title": "Performance Marketing Tools Compared: GA4, Tag Manager, HubSpot, Looker Studio and More",
+    "description": "What each performance marketing tool does, whether it is free, which question it answers and which ones a UAE business actually needs at each stage.",
+    "category": "Analytics",
+    "date": "2026-12-17",
+    "readTime": "7 min read"
+  },
+  {
     "slug": "performance-marketing-consultant-cost-uae",
     "seoTitle": "Performance Marketing Consultant Cost in UAE: Fees Explained",
     "title": "How Much Does a Performance Marketing Consultant Cost in Dubai and the UAE?",

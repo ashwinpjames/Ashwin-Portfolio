@@ -2,6 +2,440 @@ import { acquisitionArticleMeta } from './acquisitionArticleMeta.js'
 
 // Numerical examples are illustrative, not client results.
 const content = {
+  "meta-vs-google-vs-linkedin-ads-b2b-uae": {
+    "service": "/services/lead-generation",
+    "cta": "Plan your B2B channel mix",
+    "sections": [
+      {
+        "title": "Which is best for B2B: the short answer",
+        "paragraphs": [
+          "For most UAE B2B businesses, Google Ads is the best first channel when buyers search for the service, because it captures demand from people already looking. LinkedIn Ads is the best channel when you must reach specific job titles, industries or company sizes, and it is usually the most expensive per click. Meta Ads is the best channel for reaching business owners and decision makers cheaply at scale, but leads need more qualification.",
+          "In practice, many B2B accounts use Google to capture demand, LinkedIn to reach a defined buying committee, and Meta for retargeting and lower-cost awareness. The table compares the three on the factors that usually decide it."
+        ],
+        "table": {
+          "headers": [
+            "Factor",
+            "Google Ads",
+            "LinkedIn Ads",
+            "Meta Ads"
+          ],
+          "rows": [
+            [
+              "How people are reached",
+              "By what they search",
+              "By job, company and industry",
+              "By interests, behaviour and broad signals"
+            ],
+            [
+              "Buyer intent",
+              "High: they are looking",
+              "Medium: right person, not always ready",
+              "Low to medium: the ad finds them"
+            ],
+            [
+              "Targeting by job title",
+              "No",
+              "Yes, the main strength",
+              "No (interest-based only)"
+            ],
+            [
+              "Typical cost per click",
+              "Varies widely by keyword",
+              "Usually the highest of the three",
+              "Usually the lowest of the three"
+            ],
+            [
+              "Lead form",
+              "Lead form assets or landing page",
+              "Lead Gen Forms prefilled from profiles",
+              "Instant forms prefilled from profiles"
+            ],
+            [
+              "Lead quality risk",
+              "Job seekers and research searches",
+              "High cost per lead if audience is too narrow",
+              "Curiosity leads and wrong-fit submissions"
+            ],
+            [
+              "Best B2B use",
+              "Capturing active demand",
+              "Reaching a defined buying committee",
+              "Retargeting and low-cost reach to owners"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Which channel fits which B2B goal?",
+        "paragraphs": [
+          "Match the goal to the channel rather than splitting budget evenly. The table shows the usual starting choice for common B2B goals in the UAE; it is a planning hypothesis to test, not a guaranteed outcome."
+        ],
+        "table": {
+          "headers": [
+            "B2B goal",
+            "Usually start with",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Capture people searching for your service",
+              "Google Ads",
+              "They have already told you what they need"
+            ],
+            [
+              "Reach CFOs, HR heads or IT managers in a sector",
+              "LinkedIn Ads",
+              "Job title and industry targeting"
+            ],
+            [
+              "Account-based marketing to a list of companies",
+              "LinkedIn Ads",
+              "Company list targeting"
+            ],
+            [
+              "Reach SME owners and founders",
+              "Meta Ads",
+              "Large reach at lower cost; owners use it daily"
+            ],
+            [
+              "Promote a webinar, guide or event",
+              "LinkedIn or Meta",
+              "Content offers suit feed-based platforms"
+            ],
+            [
+              "Retarget website visitors",
+              "Meta and Google",
+              "Lower cost reminders across many placements"
+            ],
+            [
+              "Defend your brand name in search",
+              "Google Ads",
+              "Competitors may bid on your name"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "How does targeting differ between the three?",
+        "paragraphs": [
+          "Google targets the search, LinkedIn targets the professional profile and Meta targets behaviour. That is the core difference, and it explains most of the differences in cost and lead quality.",
+          "Google Ads reaches people at the moment they type a query such as a service plus a location. You cannot choose job titles, so the keyword list and negative keywords do the filtering. LinkedIn lets you choose job function, seniority, industry, company size and specific companies, which makes it precise for B2B but limits audience size in a smaller market like the UAE. Meta relies more and more on broad delivery guided by your creative and conversion data, so the message has to call out who the offer is for."
+        ]
+      },
+      {
+        "title": "Which gives better B2B lead quality?",
+        "paragraphs": [
+          "Google Search and LinkedIn usually produce more qualified B2B leads than Meta, but the result depends on the offer and the form. A prefilled instant form on any platform makes submitting easy, which raises volume and lowers quality unless you add qualifying questions."
+        ],
+        "items": [
+          "Add one or two qualifying questions to lead forms, such as company size or timeline.",
+          "Use a higher-intent form type, or a landing page, when quality matters more than volume.",
+          "Track every lead in the CRM with its source campaign so you can compare qualified leads, not just leads.",
+          "Send qualified outcomes back to each platform (offline conversions or a conversions API) so bidding learns what a good lead looks like."
+        ]
+      },
+      {
+        "title": "Is LinkedIn worth the higher cost?",
+        "paragraphs": [
+          "It can be, when the deal value is high and the buyer is a specific role that other channels cannot isolate. A higher cost per lead can still mean a lower cost per customer if more of those leads close.",
+          "It is usually not worth it when the audience is small, the deal value is low, or the offer is a hard sales pitch to a cold audience. In the UAE, narrow job-title audiences can be small, so test with a broader audience and a useful content offer before deciding the channel does not work. Judge it on cost per qualified lead and pipeline, not on cost per click."
+        ]
+      },
+      {
+        "title": "How should you split a B2B budget?",
+        "paragraphs": [
+          "Fund the channel that matches existing demand first, then add the others in order. Spreading a small budget across three platforms usually means none of them gathers enough data to learn."
+        ],
+        "table": {
+          "headers": [
+            "Stage",
+            "Focus",
+            "Add next when"
+          ],
+          "rows": [
+            [
+              "1. Capture",
+              "Google Search on your core service keywords",
+              "Search volume is used up and tracking works"
+            ],
+            [
+              "2. Target",
+              "LinkedIn to the job titles and sectors that close",
+              "You know which roles and industries buy"
+            ],
+            [
+              "3. Retarget and scale",
+              "Meta and Google retargeting to engaged visitors",
+              "You have enough site traffic to retarget"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Common mistakes when comparing B2B channels",
+        "paragraphs": [
+          "Most bad channel decisions come from unfair comparisons. These are the ones that come up most often."
+        ],
+        "items": [
+          "Comparing cost per lead instead of cost per qualified lead or pipeline value.",
+          "Judging LinkedIn after a few weeks when the sales cycle is several months long.",
+          "Using the same creative on all three platforms.",
+          "Running Meta with no qualifying questions and blaming the platform for poor leads.",
+          "Letting each platform claim credit for the same lead instead of checking the CRM."
+        ]
+      },
+      {
+        "title": "Getting help with B2B paid acquisition",
+        "paragraphs": [
+          "If you are deciding where to put a B2B budget, I work as a [performance marketing consultant](/) in Dubai across Google Ads, Meta Ads and CRM lead tracking. See the [lead generation service](/services/lead-generation) or compare [Google Ads and Meta Ads for UAE service businesses](/blog/google-ads-vs-meta-ads)."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Is LinkedIn better than Google Ads for B2B?",
+        "Not in general. Google Ads captures people already searching for a solution. LinkedIn reaches specific job titles and companies who may not be searching yet. Many B2B businesses use both for different jobs."
+      ],
+      [
+        "Why are LinkedIn Ads so expensive?",
+        "Its professional targeting is precise and B2B advertisers compete for the same decision makers, which raises auction prices. Judge it on cost per qualified lead and pipeline, not cost per click."
+      ],
+      [
+        "Does Meta work for B2B in the UAE?",
+        "It can, especially for reaching SME owners and for retargeting. Leads usually need more qualification, so add qualifying questions and track outcomes in a CRM."
+      ],
+      [
+        "Which channel should a small B2B budget start with?",
+        "Usually Google Search on core service keywords, because it captures existing demand. Add LinkedIn or Meta once tracking works and you know which audiences close."
+      ]
+    ],
+    "related": [
+      "/blog/google-ads-vs-meta-ads",
+      "/blog/crm-lead-tracking-paid-ads",
+      "/blog/google-ads-lead-quality",
+      "/blog/performance-marketing-consultant-vs-agency"
+    ],
+    "sources": []
+  },
+  "performance-marketing-tools-compared": {
+    "service": "/services/performance-marketing-services",
+    "cta": "Get your tracking stack reviewed",
+    "sections": [
+      {
+        "title": "Which tools do you actually need: the short answer",
+        "paragraphs": [
+          "Most UAE businesses running paid ads need only four things to start: the ad platforms themselves, Google Tag Manager to install tracking, Google Analytics 4 to see what happens on the site, and a CRM to record which leads become customers. All except some CRMs have a free tier. Dashboards, heatmaps and attribution tools are useful later, once the basics are reliable.",
+          "The table summarises the most common tools, what each is for and whether it costs money."
+        ],
+        "table": {
+          "headers": [
+            "Tool",
+            "What it does",
+            "Cost",
+            "Do you need it?"
+          ],
+          "rows": [
+            [
+              "Google Tag Manager",
+              "Installs and manages tracking tags without code changes",
+              "Free",
+              "Yes, almost always"
+            ],
+            [
+              "Google Analytics 4",
+              "Shows traffic, behaviour and conversions on your site",
+              "Free (paid 360 tier for enterprises)",
+              "Yes"
+            ],
+            [
+              "Google Ads conversion tracking",
+              "Tells Google which clicks became enquiries",
+              "Free",
+              "Yes, if you run Google Ads"
+            ],
+            [
+              "Meta Pixel and Conversions API",
+              "Tells Meta which ad viewers became leads",
+              "Free",
+              "Yes, if you run Meta Ads"
+            ],
+            [
+              "HubSpot CRM",
+              "Records leads, their source and whether they became customers",
+              "Free CRM; paid hubs for automation",
+              "Yes, or another CRM"
+            ],
+            [
+              "Looker Studio",
+              "Builds dashboards from GA4, ads and spreadsheets",
+              "Free (paid Pro tier)",
+              "Useful once data is reliable"
+            ],
+            [
+              "Microsoft Clarity",
+              "Session recordings and heatmaps",
+              "Free",
+              "Useful for landing page fixes"
+            ],
+            [
+              "Hotjar",
+              "Heatmaps, recordings and on-site surveys",
+              "Free plan; paid plans",
+              "Optional alternative to Clarity"
+            ],
+            [
+              "Google Search Console",
+              "Shows the searches your site appears for in Google",
+              "Free",
+              "Yes, for SEO"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Which question does each tool answer?",
+        "paragraphs": [
+          "The easiest way to choose tools is to start with the question you need answered. If no tool in your stack answers a question you care about, that is the gap to fill."
+        ],
+        "table": {
+          "headers": [
+            "Question",
+            "Tool that answers it"
+          ],
+          "rows": [
+            [
+              "Which ads are people clicking?",
+              "Google Ads, Meta Ads Manager"
+            ],
+            [
+              "What do visitors do on the landing page?",
+              "GA4, Clarity or Hotjar"
+            ],
+            [
+              "Which campaign did this enquiry come from?",
+              "UTM parameters, GA4 and the CRM"
+            ],
+            [
+              "Which leads became customers?",
+              "CRM (HubSpot or similar)"
+            ],
+            [
+              "What does each customer cost by channel?",
+              "CRM joined with ad spend, often in Looker Studio"
+            ],
+            [
+              "Is my tracking firing correctly?",
+              "Tag Manager preview, GA4 DebugView, Meta Events Manager"
+            ],
+            [
+              "Which searches show my site organically?",
+              "Google Search Console"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "GA4 vs CRM: which one tells the truth?",
+        "paragraphs": [
+          "They answer different questions, so you need both. GA4 tells you what happened on the website, including which campaign brought a visitor and whether they submitted a form. The CRM tells you what happened after the form: whether the lead was qualified, became a customer and how much they were worth.",
+          "Most reporting problems in lead generation come from stopping at GA4 or the ad platform. Connecting the CRM back to campaigns is what turns cost per lead into cost per customer. See [GA4 for performance marketers](/blog/ga4-performance-marketing) and [CRM lead tracking for paid ads](/blog/crm-lead-tracking-paid-ads)."
+        ]
+      },
+      {
+        "title": "What does a good tool stack look like at each stage?",
+        "paragraphs": [
+          "Add tools as the business needs them. A small business with one campaign does not need the stack of a company spending across five channels."
+        ],
+        "table": {
+          "headers": [
+            "Stage",
+            "Core stack",
+            "Add when ready"
+          ],
+          "rows": [
+            [
+              "Just starting ads",
+              "Ad platform, GTM, GA4, simple CRM or spreadsheet",
+              "UTM builder for consistent campaign tags"
+            ],
+            [
+              "Running Google and Meta",
+              "Above plus conversion tracking on both and a proper CRM",
+              "Meta Conversions API, Clarity for landing pages"
+            ],
+            [
+              "Scaling spend",
+              "Above plus offline conversion imports from the CRM",
+              "Looker Studio dashboard joining spend and outcomes"
+            ],
+            [
+              "Multiple channels and a sales team",
+              "Above plus CRM automation and lead scoring",
+              "Server-side tagging and a formal attribution review"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Common tool setup mistakes",
+        "paragraphs": [
+          "Most tracking problems are setup problems, not tool problems. These are the ones to check first."
+        ],
+        "items": [
+          "Counting page views or button clicks as conversions instead of real enquiries.",
+          "Installing the same tag twice, once in the site code and once in Tag Manager, so conversions double.",
+          "Running campaigns without consistent UTM tags, so GA4 and the CRM cannot match leads to campaigns.",
+          "Ad accounts, GA4 or Tag Manager owned by a former supplier instead of the business.",
+          "Never sending qualified lead or sale outcomes back to Google and Meta, so bidding optimises for any form fill.",
+          "Building dashboards before checking that the data feeding them is correct."
+        ]
+      },
+      {
+        "title": "How to audit your current stack in an hour",
+        "paragraphs": [
+          "You can check the basics yourself before paying anyone. Work through these in order and note what fails."
+        ],
+        "items": [
+          "Confirm the business owns every account: Google Ads, Meta Business Manager, GA4, Tag Manager and the CRM.",
+          "Submit a test enquiry and check it appears once in GA4, once in each ad platform and once in the CRM.",
+          "Open the conversion actions in Google Ads and Meta and check each one is a real enquiry.",
+          "Check a recent lead in the CRM shows the campaign it came from.",
+          "Generate consistent campaign links with the [UTM builder](/resources/utm-builder)."
+        ]
+      },
+      {
+        "title": "Getting your tracking right",
+        "paragraphs": [
+          "If the audit shows gaps, fixing measurement is usually the highest-value first step before changing campaigns. I work as a [performance marketing consultant](/) in Dubai and set up GA4, Tag Manager, conversion tracking and CRM feedback as part of [performance marketing services](/services/performance-marketing-services)."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "What tools do I need for performance marketing?",
+        "At minimum: the ad platforms, Google Tag Manager, Google Analytics 4, conversion tracking on each ad platform and a CRM. Add dashboards and heatmaps once that data is reliable."
+      ],
+      [
+        "Are GA4 and Google Tag Manager free?",
+        "Yes. Both have free versions that are enough for most small and mid-sized businesses. Google offers a paid Analytics 360 tier for large enterprises."
+      ],
+      [
+        "Do I need HubSpot?",
+        "You need a CRM that records each lead's source and outcome. HubSpot has a free CRM; other CRMs work if they capture campaign data and lead status."
+      ],
+      [
+        "Is Looker Studio worth setting up?",
+        "Yes, once tracking is correct. It is free and can join ad spend with GA4 and CRM data in one dashboard, but a dashboard built on bad data only spreads the error."
+      ]
+    ],
+    "related": [
+      "/blog/ga4-performance-marketing",
+      "/blog/google-ads-conversion-tracking",
+      "/blog/conversion-tracking-performance-marketing",
+      "/resources/utm-builder"
+    ],
+    "sources": []
+  },
   "performance-marketing-consultant-cost-uae": {
     "service": "/services/performance-marketing-services",
     "cta": "Ask for a scoped quote",
