@@ -1,5 +1,50 @@
 export const acquisitionArticleMeta = [
   {
+    "slug": "meta-vs-google-vs-linkedin-ads-b2b-uae",
+    "seoTitle": "Meta vs Google vs LinkedIn Ads for B2B in the UAE",
+    "title": "Meta Ads vs Google Ads vs LinkedIn Ads for B2B in the UAE: Which Channel Fits?",
+    "description": "Meta Ads vs Google Ads vs LinkedIn Ads for B2B lead generation in the UAE: targeting, intent, cost, lead quality and when to use each channel.",
+    "category": "Performance Marketing",
+    "date": "2026-12-17",
+    "readTime": "7 min read"
+  },
+  {
+    "slug": "performance-marketing-tools-compared",
+    "seoTitle": "Performance Marketing Tools Compared: GA4, GTM, HubSpot",
+    "title": "Performance Marketing Tools Compared: GA4, Tag Manager, HubSpot, Looker Studio and More",
+    "description": "What each performance marketing tool does, whether it is free, which question it answers and which ones a UAE business actually needs at each stage.",
+    "category": "Analytics",
+    "date": "2026-12-17",
+    "readTime": "7 min read"
+  },
+  {
+    "slug": "performance-marketing-consultant-cost-uae",
+    "seoTitle": "Performance Marketing Consultant Cost in UAE: Fees Explained",
+    "title": "How Much Does a Performance Marketing Consultant Cost in Dubai and the UAE?",
+    "description": "How performance marketing consultants in the UAE price audits, set-up projects and monthly management, what each fee should include and how to judge the cost.",
+    "category": "Performance Marketing",
+    "date": "2026-12-16",
+    "readTime": "7 min read"
+  },
+  {
+    "slug": "performance-marketing-consultant-vs-agency",
+    "seoTitle": "Performance Marketing Consultant vs Agency: Which to Hire?",
+    "title": "Performance Marketing Consultant vs Agency: Which One Fits Your Business?",
+    "description": "A practical comparison of hiring a performance marketing consultant or an agency in the UAE: who does the work, cost, speed, scope and which suits your stage.",
+    "category": "Performance Marketing",
+    "date": "2026-12-16",
+    "readTime": "7 min read"
+  },
+  {
+    "slug": "when-to-hire-performance-marketing-consultant",
+    "seoTitle": "When to Hire a Performance Marketing Consultant: 9 Signs",
+    "title": "When to Hire a Performance Marketing Consultant: 9 Signs Your Ads Need One",
+    "description": "Nine signs your Google Ads or Meta Ads have outgrown do-it-yourself management, what to fix yourself first and how to prepare before hiring a consultant.",
+    "category": "Performance Marketing",
+    "date": "2026-12-16",
+    "readTime": "7 min read"
+  },
+  {
     "slug": "google-ads-cost-dubai",
     "seoTitle": "How Much Do Google Ads Cost in Dubai? (2026 Guide)",
     "title": "How Much Do Google Ads Cost in Dubai? A Practical 2026 Budget Guide",

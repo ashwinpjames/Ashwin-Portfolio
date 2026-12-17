@@ -2,6 +2,1082 @@ import { acquisitionArticleMeta } from './acquisitionArticleMeta.js'
 
 // Numerical examples are illustrative, not client results.
 const content = {
+  "meta-vs-google-vs-linkedin-ads-b2b-uae": {
+    "service": "/services/lead-generation",
+    "cta": "Plan your B2B channel mix",
+    "sections": [
+      {
+        "title": "Which is best for B2B: the short answer",
+        "paragraphs": [
+          "For most UAE B2B businesses, Google Ads is the best first channel when buyers search for the service, because it captures demand from people already looking. LinkedIn Ads is the best channel when you must reach specific job titles, industries or company sizes, and it is usually the most expensive per click. Meta Ads is the best channel for reaching business owners and decision makers cheaply at scale, but leads need more qualification.",
+          "In practice, many B2B accounts use Google to capture demand, LinkedIn to reach a defined buying committee, and Meta for retargeting and lower-cost awareness. The table compares the three on the factors that usually decide it."
+        ],
+        "table": {
+          "headers": [
+            "Factor",
+            "Google Ads",
+            "LinkedIn Ads",
+            "Meta Ads"
+          ],
+          "rows": [
+            [
+              "How people are reached",
+              "By what they search",
+              "By job, company and industry",
+              "By interests, behaviour and broad signals"
+            ],
+            [
+              "Buyer intent",
+              "High: they are looking",
+              "Medium: right person, not always ready",
+              "Low to medium: the ad finds them"
+            ],
+            [
+              "Targeting by job title",
+              "No",
+              "Yes, the main strength",
+              "No (interest-based only)"
+            ],
+            [
+              "Typical cost per click",
+              "Varies widely by keyword",
+              "Usually the highest of the three",
+              "Usually the lowest of the three"
+            ],
+            [
+              "Lead form",
+              "Lead form assets or landing page",
+              "Lead Gen Forms prefilled from profiles",
+              "Instant forms prefilled from profiles"
+            ],
+            [
+              "Lead quality risk",
+              "Job seekers and research searches",
+              "High cost per lead if audience is too narrow",
+              "Curiosity leads and wrong-fit submissions"
+            ],
+            [
+              "Best B2B use",
+              "Capturing active demand",
+              "Reaching a defined buying committee",
+              "Retargeting and low-cost reach to owners"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Which channel fits which B2B goal?",
+        "paragraphs": [
+          "Match the goal to the channel rather than splitting budget evenly. The table shows the usual starting choice for common B2B goals in the UAE; it is a planning hypothesis to test, not a guaranteed outcome."
+        ],
+        "table": {
+          "headers": [
+            "B2B goal",
+            "Usually start with",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Capture people searching for your service",
+              "Google Ads",
+              "They have already told you what they need"
+            ],
+            [
+              "Reach CFOs, HR heads or IT managers in a sector",
+              "LinkedIn Ads",
+              "Job title and industry targeting"
+            ],
+            [
+              "Account-based marketing to a list of companies",
+              "LinkedIn Ads",
+              "Company list targeting"
+            ],
+            [
+              "Reach SME owners and founders",
+              "Meta Ads",
+              "Large reach at lower cost; owners use it daily"
+            ],
+            [
+              "Promote a webinar, guide or event",
+              "LinkedIn or Meta",
+              "Content offers suit feed-based platforms"
+            ],
+            [
+              "Retarget website visitors",
+              "Meta and Google",
+              "Lower cost reminders across many placements"
+            ],
+            [
+              "Defend your brand name in search",
+              "Google Ads",
+              "Competitors may bid on your name"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "How does targeting differ between the three?",
+        "paragraphs": [
+          "Google targets the search, LinkedIn targets the professional profile and Meta targets behaviour. That is the core difference, and it explains most of the differences in cost and lead quality.",
+          "Google Ads reaches people at the moment they type a query such as a service plus a location. You cannot choose job titles, so the keyword list and negative keywords do the filtering. LinkedIn lets you choose job function, seniority, industry, company size and specific companies, which makes it precise for B2B but limits audience size in a smaller market like the UAE. Meta relies more and more on broad delivery guided by your creative and conversion data, so the message has to call out who the offer is for."
+        ]
+      },
+      {
+        "title": "Which gives better B2B lead quality?",
+        "paragraphs": [
+          "Google Search and LinkedIn usually produce more qualified B2B leads than Meta, but the result depends on the offer and the form. A prefilled instant form on any platform makes submitting easy, which raises volume and lowers quality unless you add qualifying questions."
+        ],
+        "items": [
+          "Add one or two qualifying questions to lead forms, such as company size or timeline.",
+          "Use a higher-intent form type, or a landing page, when quality matters more than volume.",
+          "Track every lead in the CRM with its source campaign so you can compare qualified leads, not just leads.",
+          "Send qualified outcomes back to each platform (offline conversions or a conversions API) so bidding learns what a good lead looks like."
+        ]
+      },
+      {
+        "title": "Is LinkedIn worth the higher cost?",
+        "paragraphs": [
+          "It can be, when the deal value is high and the buyer is a specific role that other channels cannot isolate. A higher cost per lead can still mean a lower cost per customer if more of those leads close.",
+          "It is usually not worth it when the audience is small, the deal value is low, or the offer is a hard sales pitch to a cold audience. In the UAE, narrow job-title audiences can be small, so test with a broader audience and a useful content offer before deciding the channel does not work. Judge it on cost per qualified lead and pipeline, not on cost per click."
+        ]
+      },
+      {
+        "title": "How should you split a B2B budget?",
+        "paragraphs": [
+          "Fund the channel that matches existing demand first, then add the others in order. Spreading a small budget across three platforms usually means none of them gathers enough data to learn."
+        ],
+        "table": {
+          "headers": [
+            "Stage",
+            "Focus",
+            "Add next when"
+          ],
+          "rows": [
+            [
+              "1. Capture",
+              "Google Search on your core service keywords",
+              "Search volume is used up and tracking works"
+            ],
+            [
+              "2. Target",
+              "LinkedIn to the job titles and sectors that close",
+              "You know which roles and industries buy"
+            ],
+            [
+              "3. Retarget and scale",
+              "Meta and Google retargeting to engaged visitors",
+              "You have enough site traffic to retarget"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Common mistakes when comparing B2B channels",
+        "paragraphs": [
+          "Most bad channel decisions come from unfair comparisons. These are the ones that come up most often."
+        ],
+        "items": [
+          "Comparing cost per lead instead of cost per qualified lead or pipeline value.",
+          "Judging LinkedIn after a few weeks when the sales cycle is several months long.",
+          "Using the same creative on all three platforms.",
+          "Running Meta with no qualifying questions and blaming the platform for poor leads.",
+          "Letting each platform claim credit for the same lead instead of checking the CRM."
+        ]
+      },
+      {
+        "title": "Getting help with B2B paid acquisition",
+        "paragraphs": [
+          "If you are deciding where to put a B2B budget, I work as a [performance marketing consultant](/) in Dubai across Google Ads, Meta Ads and CRM lead tracking. See the [lead generation service](/services/lead-generation) or compare [Google Ads and Meta Ads for UAE service businesses](/blog/google-ads-vs-meta-ads)."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Is LinkedIn better than Google Ads for B2B?",
+        "Not in general. Google Ads captures people already searching for a solution. LinkedIn reaches specific job titles and companies who may not be searching yet. Many B2B businesses use both for different jobs."
+      ],
+      [
+        "Why are LinkedIn Ads so expensive?",
+        "Its professional targeting is precise and B2B advertisers compete for the same decision makers, which raises auction prices. Judge it on cost per qualified lead and pipeline, not cost per click."
+      ],
+      [
+        "Does Meta work for B2B in the UAE?",
+        "It can, especially for reaching SME owners and for retargeting. Leads usually need more qualification, so add qualifying questions and track outcomes in a CRM."
+      ],
+      [
+        "Which channel should a small B2B budget start with?",
+        "Usually Google Search on core service keywords, because it captures existing demand. Add LinkedIn or Meta once tracking works and you know which audiences close."
+      ]
+    ],
+    "related": [
+      "/blog/google-ads-vs-meta-ads",
+      "/blog/crm-lead-tracking-paid-ads",
+      "/blog/google-ads-lead-quality",
+      "/blog/performance-marketing-consultant-vs-agency"
+    ],
+    "sources": []
+  },
+  "performance-marketing-tools-compared": {
+    "service": "/services/performance-marketing-services",
+    "cta": "Get your tracking stack reviewed",
+    "sections": [
+      {
+        "title": "Which tools do you actually need: the short answer",
+        "paragraphs": [
+          "Most UAE businesses running paid ads need only four things to start: the ad platforms themselves, Google Tag Manager to install tracking, Google Analytics 4 to see what happens on the site, and a CRM to record which leads become customers. All except some CRMs have a free tier. Dashboards, heatmaps and attribution tools are useful later, once the basics are reliable.",
+          "The table summarises the most common tools, what each is for and whether it costs money."
+        ],
+        "table": {
+          "headers": [
+            "Tool",
+            "What it does",
+            "Cost",
+            "Do you need it?"
+          ],
+          "rows": [
+            [
+              "Google Tag Manager",
+              "Installs and manages tracking tags without code changes",
+              "Free",
+              "Yes, almost always"
+            ],
+            [
+              "Google Analytics 4",
+              "Shows traffic, behaviour and conversions on your site",
+              "Free (paid 360 tier for enterprises)",
+              "Yes"
+            ],
+            [
+              "Google Ads conversion tracking",
+              "Tells Google which clicks became enquiries",
+              "Free",
+              "Yes, if you run Google Ads"
+            ],
+            [
+              "Meta Pixel and Conversions API",
+              "Tells Meta which ad viewers became leads",
+              "Free",
+              "Yes, if you run Meta Ads"
+            ],
+            [
+              "HubSpot CRM",
+              "Records leads, their source and whether they became customers",
+              "Free CRM; paid hubs for automation",
+              "Yes, or another CRM"
+            ],
+            [
+              "Looker Studio",
+              "Builds dashboards from GA4, ads and spreadsheets",
+              "Free (paid Pro tier)",
+              "Useful once data is reliable"
+            ],
+            [
+              "Microsoft Clarity",
+              "Session recordings and heatmaps",
+              "Free",
+              "Useful for landing page fixes"
+            ],
+            [
+              "Hotjar",
+              "Heatmaps, recordings and on-site surveys",
+              "Free plan; paid plans",
+              "Optional alternative to Clarity"
+            ],
+            [
+              "Google Search Console",
+              "Shows the searches your site appears for in Google",
+              "Free",
+              "Yes, for SEO"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Which question does each tool answer?",
+        "paragraphs": [
+          "The easiest way to choose tools is to start with the question you need answered. If no tool in your stack answers a question you care about, that is the gap to fill."
+        ],
+        "table": {
+          "headers": [
+            "Question",
+            "Tool that answers it"
+          ],
+          "rows": [
+            [
+              "Which ads are people clicking?",
+              "Google Ads, Meta Ads Manager"
+            ],
+            [
+              "What do visitors do on the landing page?",
+              "GA4, Clarity or Hotjar"
+            ],
+            [
+              "Which campaign did this enquiry come from?",
+              "UTM parameters, GA4 and the CRM"
+            ],
+            [
+              "Which leads became customers?",
+              "CRM (HubSpot or similar)"
+            ],
+            [
+              "What does each customer cost by channel?",
+              "CRM joined with ad spend, often in Looker Studio"
+            ],
+            [
+              "Is my tracking firing correctly?",
+              "Tag Manager preview, GA4 DebugView, Meta Events Manager"
+            ],
+            [
+              "Which searches show my site organically?",
+              "Google Search Console"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "GA4 vs CRM: which one tells the truth?",
+        "paragraphs": [
+          "They answer different questions, so you need both. GA4 tells you what happened on the website, including which campaign brought a visitor and whether they submitted a form. The CRM tells you what happened after the form: whether the lead was qualified, became a customer and how much they were worth.",
+          "Most reporting problems in lead generation come from stopping at GA4 or the ad platform. Connecting the CRM back to campaigns is what turns cost per lead into cost per customer. See [GA4 for performance marketers](/blog/ga4-performance-marketing) and [CRM lead tracking for paid ads](/blog/crm-lead-tracking-paid-ads)."
+        ]
+      },
+      {
+        "title": "What does a good tool stack look like at each stage?",
+        "paragraphs": [
+          "Add tools as the business needs them. A small business with one campaign does not need the stack of a company spending across five channels."
+        ],
+        "table": {
+          "headers": [
+            "Stage",
+            "Core stack",
+            "Add when ready"
+          ],
+          "rows": [
+            [
+              "Just starting ads",
+              "Ad platform, GTM, GA4, simple CRM or spreadsheet",
+              "UTM builder for consistent campaign tags"
+            ],
+            [
+              "Running Google and Meta",
+              "Above plus conversion tracking on both and a proper CRM",
+              "Meta Conversions API, Clarity for landing pages"
+            ],
+            [
+              "Scaling spend",
+              "Above plus offline conversion imports from the CRM",
+              "Looker Studio dashboard joining spend and outcomes"
+            ],
+            [
+              "Multiple channels and a sales team",
+              "Above plus CRM automation and lead scoring",
+              "Server-side tagging and a formal attribution review"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Common tool setup mistakes",
+        "paragraphs": [
+          "Most tracking problems are setup problems, not tool problems. These are the ones to check first."
+        ],
+        "items": [
+          "Counting page views or button clicks as conversions instead of real enquiries.",
+          "Installing the same tag twice, once in the site code and once in Tag Manager, so conversions double.",
+          "Running campaigns without consistent UTM tags, so GA4 and the CRM cannot match leads to campaigns.",
+          "Ad accounts, GA4 or Tag Manager owned by a former supplier instead of the business.",
+          "Never sending qualified lead or sale outcomes back to Google and Meta, so bidding optimises for any form fill.",
+          "Building dashboards before checking that the data feeding them is correct."
+        ]
+      },
+      {
+        "title": "How to audit your current stack in an hour",
+        "paragraphs": [
+          "You can check the basics yourself before paying anyone. Work through these in order and note what fails."
+        ],
+        "items": [
+          "Confirm the business owns every account: Google Ads, Meta Business Manager, GA4, Tag Manager and the CRM.",
+          "Submit a test enquiry and check it appears once in GA4, once in each ad platform and once in the CRM.",
+          "Open the conversion actions in Google Ads and Meta and check each one is a real enquiry.",
+          "Check a recent lead in the CRM shows the campaign it came from.",
+          "Generate consistent campaign links with the [UTM builder](/resources/utm-builder)."
+        ]
+      },
+      {
+        "title": "Getting your tracking right",
+        "paragraphs": [
+          "If the audit shows gaps, fixing measurement is usually the highest-value first step before changing campaigns. I work as a [performance marketing consultant](/) in Dubai and set up GA4, Tag Manager, conversion tracking and CRM feedback as part of [performance marketing services](/services/performance-marketing-services)."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "What tools do I need for performance marketing?",
+        "At minimum: the ad platforms, Google Tag Manager, Google Analytics 4, conversion tracking on each ad platform and a CRM. Add dashboards and heatmaps once that data is reliable."
+      ],
+      [
+        "Are GA4 and Google Tag Manager free?",
+        "Yes. Both have free versions that are enough for most small and mid-sized businesses. Google offers a paid Analytics 360 tier for large enterprises."
+      ],
+      [
+        "Do I need HubSpot?",
+        "You need a CRM that records each lead's source and outcome. HubSpot has a free CRM; other CRMs work if they capture campaign data and lead status."
+      ],
+      [
+        "Is Looker Studio worth setting up?",
+        "Yes, once tracking is correct. It is free and can join ad spend with GA4 and CRM data in one dashboard, but a dashboard built on bad data only spreads the error."
+      ]
+    ],
+    "related": [
+      "/blog/ga4-performance-marketing",
+      "/blog/google-ads-conversion-tracking",
+      "/blog/conversion-tracking-performance-marketing",
+      "/resources/utm-builder"
+    ],
+    "sources": []
+  },
+  "performance-marketing-consultant-cost-uae": {
+    "service": "/services/performance-marketing-services",
+    "cta": "Ask for a scoped quote",
+    "sections": [
+      {
+        "title": "The short answer",
+        "paragraphs": [
+          "A performance marketing consultant in the UAE is usually paid in one of three ways: a one-off fee for an audit, a project fee for a defined set-up, or a monthly fee for ongoing management or advice. Ad spend is paid to Google, Meta or other platforms on top of that, and should never be bundled into the consultant's fee without being itemised.",
+          "There is no published standard rate. Fees depend on how many channels are involved, how much of the funnel the consultant owns (ads only, or ads plus tracking, landing pages and CRM), how much spend they manage and how much of their time you get. Independent consultants are often priced below full-service agencies because there is no account management layer, but the cheapest quote is rarely the cheapest way to get customers.",
+          "This guide explains what each type of fee should cover, so you can compare quotes on the work and the outcome rather than on the number alone. For agency retainers and percentage-of-spend models, see the [guide to performance marketing pricing in Dubai](/blog/performance-marketing-cost-dubai)."
+        ]
+      },
+      {
+        "title": "How do performance marketing consultants charge?",
+        "paragraphs": [
+          "Consultants charge for an audit, a set-up project, monthly management or advisory time. Each covers a different amount of work, so they should be compared with each other only once you know which one you need."
+        ],
+        "table": {
+          "headers": [
+            "Engagement",
+            "What you get",
+            "Typical length",
+            "Good fit"
+          ],
+          "rows": [
+            [
+              "Audit",
+              "A written review of the ad accounts, tracking, landing pages and lead handling, with a prioritised fix list",
+              "One-off, usually one to three weeks",
+              "You already spend on ads and are not sure what is working"
+            ],
+            [
+              "Set-up project",
+              "Tracking, conversion actions, campaign structure, landing pages or CRM connection built to an agreed spec",
+              "One-off, a few weeks",
+              "New accounts, a relaunch or broken measurement"
+            ],
+            [
+              "Monthly management",
+              "The consultant runs and optimises the campaigns and reports on qualified leads and customers",
+              "Ongoing, often with a short minimum term",
+              "You want results owned by one accountable person"
+            ],
+            [
+              "Advisory or fractional",
+              "Strategy, reviews and direction for an in-house marketer or another supplier",
+              "Ongoing, a set number of hours or calls per month",
+              "You have someone to execute but need senior judgement"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "What makes a consultant's fee higher or lower?",
+        "paragraphs": [
+          "The fee mostly follows scope: how many channels, how much of the funnel and how messy the account is. Spend and reporting depth come next."
+        ],
+        "items": [
+          "Number of channels: Google Ads only is a smaller job than Google Ads, Meta Ads and LinkedIn together.",
+          "Funnel ownership: managing campaigns is one scope. Owning conversion tracking, landing pages, lead qualification and CRM reporting is a much larger one, and usually where the biggest gains are.",
+          "Account condition: a clean account with working tracking needs less work than one with duplicated conversions, no offline data and years of messy campaigns.",
+          "Spend and complexity: more budget, more locations, more services and Arabic plus English campaigns all add work.",
+          "Creative: whether the consultant writes ad copy and briefs creative, or you supply finished ads.",
+          "Reporting depth: dashboard screenshots are cheap. Monthly reporting that ties ad spend to qualified leads and closed deals from your CRM takes more effort, and is worth more.",
+          "Contract terms: minimum periods, notice periods and VAT (if the consultant is VAT registered) all affect the real cost."
+        ]
+      },
+      {
+        "title": "What should a consultant's fee include?",
+        "paragraphs": [
+          "It depends on the type of engagement. An audit diagnoses, a set-up project builds, monthly management runs the account and advisory guides someone else who runs it. The table shows what is normally included in each, so you can see what a quote leaves out.",
+          "Whatever the engagement, get the scope in writing, including who you speak to and how quickly they respond, and keep ad accounts, pixels, data and creative in your business's name."
+        ],
+        "items": [
+          "A plan: goals, budget split, audiences, offers and the tests planned for the month.",
+          "Campaign management: building, monitoring and optimising campaigns, including search terms and placements.",
+          "Measurement: conversion tracking that counts real enquiries, and a way to feed qualified leads or sales back from your CRM.",
+          "Lead quality review: looking at what happens to leads after the form, not only at cost per lead.",
+          "Reporting: a regular report on spend, leads, qualified leads and customers, with what changed and why.",
+          "Direct access: who you speak to, how often, and how quickly they respond.",
+          "Ownership: ad accounts, pixels, data and creative stay in your business's name."
+        ],
+        "table": {
+          "headers": [
+            "Work",
+            "Audit",
+            "Set-up project",
+            "Monthly management",
+            "Advisory"
+          ],
+          "rows": [
+            [
+              "Review of ad accounts and tracking",
+              "✓",
+              "✓",
+              "✓",
+              "✓"
+            ],
+            [
+              "Prioritised fix list",
+              "✓",
+              "✓",
+              "✓",
+              "✓"
+            ],
+            [
+              "Conversion tracking built or fixed",
+              "✗",
+              "✓",
+              "✓",
+              "Guidance only"
+            ],
+            [
+              "Campaigns built and run day to day",
+              "✗",
+              "Initial build",
+              "✓",
+              "✗"
+            ],
+            [
+              "Search terms, budgets and bids optimised",
+              "✗",
+              "✗",
+              "✓",
+              "Reviewed"
+            ],
+            [
+              "CRM feedback on lead quality",
+              "Assessed",
+              "Set up",
+              "Reported monthly",
+              "Reviewed"
+            ],
+            [
+              "Ad copy and creative briefs",
+              "✗",
+              "Usually",
+              "Usually",
+              "Feedback"
+            ],
+            [
+              "Regular report on qualified leads and customers",
+              "✗",
+              "✗",
+              "✓",
+              "Reviewed"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Is a consultant cheaper than an agency or an in-house hire?",
+        "paragraphs": [
+          "Often, but not always. A consultant has no account management layer to pay for, and unlike an employee needs no salary, visa or tools budget. An agency costs more because it covers a wider team, and an in-house hire is a fixed cost whether or not campaigns are running. The right comparison is what each option costs for the scope you actually need."
+        ],
+        "table": {
+          "headers": [
+            "",
+            "Independent consultant",
+            "Agency",
+            "In-house hire"
+          ],
+          "rows": [
+            [
+              "What you pay for",
+              "One specialist's time",
+              "A team plus account management",
+              "Salary, visa, tools and training"
+            ],
+            [
+              "Fee structure",
+              "Audit, project or monthly fee",
+              "Retainer, % of spend or both",
+              "Fixed monthly cost"
+            ],
+            [
+              "Who does the work",
+              "The person you hired",
+              "Varies across the team",
+              "Your employee"
+            ],
+            [
+              "Breadth of channels",
+              "A few core channels",
+              "Many channels plus creative",
+              "Depends on the hire"
+            ],
+            [
+              "Easy to scale down",
+              "Yes, by notice period",
+              "Usually, after minimum term",
+              "No"
+            ],
+            [
+              "Best for",
+              "Focused scope, direct senior attention",
+              "Wide, multi-channel programmes",
+              "Constant, long-term workload"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "How do you know if the fee is worth it?",
+        "paragraphs": [
+          "Judge a consultant by what each new customer costs with them compared with before. A fee that lowers cost per customer can pay for itself; a fee that changes nothing is just an expense.",
+          "Illustrative example, not a client result: a business spends AED 10,000 a month on ads and wins five customers, so each customer costs AED 2,000 in media. If an engagement removes wasted spend and lifts the qualified lead rate so the same budget wins eight customers, media cost per customer falls to AED 1,250. Whether the fee is worth it depends on that saving and on what each customer is worth to you.",
+          "You can run your own numbers with the [campaign budget calculator](/resources/campaign-budget-calculator) before you speak to anyone."
+        ],
+        "table": {
+          "headers": [
+            "Measure",
+            "Before (example)",
+            "After (example)"
+          ],
+          "rows": [
+            [
+              "Monthly media spend",
+              "AED 10,000",
+              "AED 10,000"
+            ],
+            [
+              "Customers won",
+              "5",
+              "8"
+            ],
+            [
+              "Media cost per customer",
+              "AED 2,000",
+              "AED 1,250"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Questions to ask before you agree a price",
+        "paragraphs": [
+          "Six questions cover most of the risk in a consultant quote: what is included, who does the work, what is measured, how long you are committed and who owns the accounts."
+        ],
+        "items": [
+          "Is ad spend included or separate, and who pays the platforms?",
+          "Who will actually work on my account each week?",
+          "Which metric will you report on and optimise towards: leads, qualified leads or revenue?",
+          "What is the minimum term and the notice period?",
+          "What happens to the accounts, data and creative if we stop working together?",
+          "Can we start with an audit or a short paid trial before committing to monthly management?"
+        ]
+      },
+      {
+        "title": "Red flags in a consultant quote",
+        "paragraphs": [
+          "Be wary of guarantees, vague scope and reports that stop at cheap metrics. Any one of these is a reason to ask more questions before signing."
+        ],
+        "items": [
+          "Guaranteed leads, rankings or return on ad spend before anyone has seen your accounts.",
+          "A fee with no written scope.",
+          "Ad accounts created in the consultant's own business manager.",
+          "Reports that stop at clicks, impressions and cost per lead.",
+          "No questions about your margins, sales process or how fast leads are called back."
+        ]
+      },
+      {
+        "title": "Getting a quote",
+        "paragraphs": [
+          "If you are comparing options, I work as a [performance marketing consultant](/) in Dubai on Google Ads, Meta Ads, tracking and CRM lead quality. Every engagement starts with a free consultation, and the quote follows the scope rather than a price list. See the [performance marketing consultant services](/services) available, or read [when it makes sense to hire one](/blog/when-to-hire-performance-marketing-consultant)."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "How much does a performance marketing consultant cost in the UAE?",
+        "There is no standard rate. Consultants usually charge a one-off fee for an audit or set-up project, or a monthly fee for management or advice, with ad spend paid to the platforms separately. Scope, channels and how much of the funnel is included make the biggest difference."
+      ],
+      [
+        "Is a consultant cheaper than an agency?",
+        "Often, because there is no account management layer, but not always. Compare what each quote includes and who does the work, not only the monthly figure."
+      ],
+      [
+        "Is ad spend included in a consultant's fee?",
+        "Normally not. Ad spend is paid directly to Google, Meta or other platforms. Ask for media and management to be shown separately."
+      ],
+      [
+        "Should I start with an audit?",
+        "If you already run ads, an audit is a low-risk way to see what is working, what is wasted and whether ongoing management is worth paying for."
+      ]
+    ],
+    "related": [
+      "/blog/performance-marketing-cost-dubai",
+      "/blog/performance-marketing-consultant-vs-agency",
+      "/blog/performance-marketing-services-checklist",
+      "/resources/campaign-budget-calculator"
+    ],
+    "sources": []
+  },
+  "performance-marketing-consultant-vs-agency": {
+    "service": "/services/performance-marketing-services",
+    "cta": "Talk through which option fits",
+    "sections": [
+      {
+        "title": "Consultant or agency: the short answer",
+        "paragraphs": [
+          "A performance marketing consultant is one senior specialist who plans and usually runs your paid acquisition directly. An agency is a team, with account managers, media buyers, designers and sometimes developers. Neither is better in general. The right choice depends on how wide your scope is, how much you spend and how much direct senior attention your account needs.",
+          "As a rough guide, a consultant tends to suit businesses that need focused expertise on one to three channels and want to speak to the person doing the work. An agency tends to suit businesses that need many channels, large volumes of creative or a team that can cover holidays and peaks without a gap.",
+          "The table below compares the two on the factors that usually decide it."
+        ],
+        "table": {
+          "headers": [
+            "Factor",
+            "Consultant",
+            "Agency"
+          ],
+          "rows": [
+            [
+              "Who does the work",
+              "The person you hired",
+              "A team, often coordinated by an account manager"
+            ],
+            [
+              "Seniority on your account",
+              "Senior by default",
+              "Varies; senior people may only review"
+            ],
+            [
+              "Communication",
+              "Direct, fewer handovers",
+              "Through an account manager, more process"
+            ],
+            [
+              "Breadth",
+              "Usually a few core channels",
+              "Many channels plus creative and production"
+            ],
+            [
+              "Capacity",
+              "Limited by one person's time",
+              "Can scale up for launches and peaks"
+            ],
+            [
+              "Cost structure",
+              "Lower overheads, often a lower fee",
+              "Higher fees that cover a wider team"
+            ],
+            [
+              "Speed of change",
+              "Fast decisions, little sign-off",
+              "Can be slower when several people are involved"
+            ],
+            [
+              "Continuity risk",
+              "Depends on one person",
+              "Spread across a team"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Which one fits your situation?",
+        "paragraphs": [
+          "Match your situation to the row that describes it. If most of your rows point the same way, that is your answer; if they are split, the middle path below is usually the best option."
+        ],
+        "table": {
+          "headers": [
+            "Your situation",
+            "Better fit",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Spend is mostly on Google Ads, Meta Ads or both",
+              "Consultant",
+              "Depth on a few channels matters more than breadth"
+            ],
+            [
+              "You need ten or more channels at once",
+              "Agency",
+              "One person cannot cover that many platforms well"
+            ],
+            [
+              "Main problem is lead quality, tracking or sales hand-off",
+              "Consultant",
+              "Needs joined-up thinking more than more hands"
+            ],
+            [
+              "You need lots of new video and design every week",
+              "Agency",
+              "Creative production needs a team"
+            ],
+            [
+              "Past agency: the senior person who sold it never did the work",
+              "Consultant",
+              "You work with the specialist directly"
+            ],
+            [
+              "Large launches with several workstreams in parallel",
+              "Agency",
+              "A team can add people for peaks"
+            ],
+            [
+              "You want to build the system, then maybe hire in-house",
+              "Consultant",
+              "Set up once, then hand over"
+            ],
+            [
+              "Procurement needs formal service levels and cover",
+              "Agency",
+              "A registered team with contracts and cover"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "Is a consultant cheaper than an agency?",
+        "paragraphs": [
+          "A consultant is often cheaper because there is no account management or sales layer to pay for.",
+          "Consultants are often less expensive than agencies because there is no account management or sales layer to pay for. But a lower fee is only better value if it covers the work that moves your cost per customer: tracking, landing pages, lead qualification and reporting on outcomes. Read [what a performance marketing consultant costs](/blog/performance-marketing-consultant-cost-uae) for how fees are structured, and the [Dubai performance marketing pricing guide](/blog/performance-marketing-cost-dubai) for agency models."
+        ]
+      },
+      {
+        "title": "Can you use both?",
+        "paragraphs": [
+          "You do not have to choose one forever. Many businesses start with a consultant and add an agency or an in-house hire later.",
+          "Many businesses do not need to choose one forever. A typical sequence is to bring in a consultant to audit the accounts, fix measurement and set the strategy, then decide who should run execution. Sometimes that is the consultant. Sometimes it is an in-house hire or an agency, with the consultant staying on in an advisory role to keep reporting honest and tied to revenue.",
+          "Whichever you choose, keep ownership of your ad accounts, pixels and data in your own business so you can change suppliers without starting again."
+        ]
+      },
+      {
+        "title": "Questions that settle the decision",
+        "paragraphs": [
+          "If you are still unsure, these five questions usually decide it. Answer them before you speak to either."
+        ],
+        "items": [
+          "How many channels do we really need in the next six months?",
+          "Is our main problem reach, or the quality of leads and what happens after the form?",
+          "Who will do the work each week, and how senior are they?",
+          "How fast do we need changes made, and who has to approve them?",
+          "What happens to our accounts and data if we part ways?"
+        ]
+      },
+      {
+        "title": "Working with me",
+        "paragraphs": [
+          "I work as an independent [performance marketing consultant](/) in Dubai, focused on Google Ads, Meta Ads, conversion tracking and CRM lead quality. If you are weighing a consultant against an agency, a free consultation is the quickest way to see whether your scope suits one person or a team. See the [performance marketing consultant services](/services) or read the [signs it is time to hire a consultant](/blog/when-to-hire-performance-marketing-consultant)."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Is a performance marketing consultant better than an agency?",
+        "Neither is better in general. A consultant suits focused scopes and direct senior attention. An agency suits wide, multi-channel programmes that need a team and creative production."
+      ],
+      [
+        "Is a consultant cheaper than an agency?",
+        "Often, because there are fewer overheads. Compare what each quote includes and who will do the work rather than the monthly figure alone."
+      ],
+      [
+        "Can a consultant work alongside an agency?",
+        "Yes. Some businesses keep an agency for execution and creative and use a consultant for strategy, audits and independent reporting."
+      ],
+      [
+        "What if my consultant is unavailable?",
+        "Ask about cover arrangements up front, and keep ad accounts and data in your own name so work can continue with someone else if needed."
+      ]
+    ],
+    "related": [
+      "/blog/freelance-marketing-consultant-uae",
+      "/blog/performance-marketing-consultant-cost-uae",
+      "/blog/best-performance-marketing-specialist",
+      "/blog/performance-marketing-services-checklist"
+    ],
+    "sources": []
+  },
+  "when-to-hire-performance-marketing-consultant": {
+    "service": "/services/performance-marketing-services",
+    "cta": "Book a free consultation",
+    "sections": [
+      {
+        "title": "The short answer",
+        "paragraphs": [
+          "You probably need a performance marketing consultant when ad spend has become large enough that wasted money hurts, but nobody in the business can say with confidence which campaigns produce customers. Running ads is easy to start. Knowing what to change, and proving that it worked, is where most businesses get stuck."
+        ]
+      },
+      {
+        "title": "9 signs your ads need a consultant",
+        "paragraphs": [
+          "The clearest sign is that you spend on ads but cannot say which campaigns produce customers. One or two of the signs below can be normal; three or more usually means outside help will pay back faster than more trial and error. The table lists each sign, what it usually means and what to check first."
+        ],
+        "table": {
+          "headers": [
+            "Sign",
+            "What it usually means",
+            "Check first"
+          ],
+          "rows": [
+            [
+              "1. Leads arrive but sales says they are poor",
+              "Targeting, offer or form attracts the wrong people",
+              "Which campaigns the good leads came from"
+            ],
+            [
+              "2. CPL looks fine, cost per customer is unknown",
+              "Reporting stops at the form",
+              "Whether the CRM records source and outcome"
+            ],
+            [
+              "3. Google and Meta both claim the same leads",
+              "Platforms over-count conversions",
+              "Platform totals against CRM totals"
+            ],
+            [
+              "4. Nobody is sure what tracking counts",
+              "Page views or clicks counted as leads",
+              "The conversion actions in each account"
+            ],
+            [
+              "5. More budget, more leads, no more customers",
+              "Extra spend bought lower-quality traffic",
+              "Qualified lead rate before and after"
+            ],
+            [
+              "6. Campaigns set up once and left alone",
+              "Waste builds up in search terms and placements",
+              "Date of the last search terms review"
+            ],
+            [
+              "7. Ads are one of many jobs for one person",
+              "Paid acquisition gets leftover time",
+              "Hours a week actually spent on ads"
+            ],
+            [
+              "8. Agency reports stop at clicks and CPL",
+              "Nobody is measured on customers",
+              "Whether reports mention qualified leads"
+            ],
+            [
+              "9. A launch or budget increase is coming",
+              "Mistakes will cost more at higher spend",
+              "Tracking and structure before scaling"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "What should you fix before hiring anyone?",
+        "paragraphs": [
+          "Check account ownership, lead follow-up speed, your definition of a qualified lead, search terms and landing pages. These are free to fix and sometimes solve the problem on their own."
+        ],
+        "items": [
+          "Make sure the business, not a former supplier, owns the Google Ads account, Meta Business Manager, pixel and Analytics property.",
+          "Check that leads are called back quickly. Slow follow-up wastes more paid enquiries than most targeting mistakes.",
+          "Agree internally what a qualified lead means, so marketing and sales judge campaigns the same way.",
+          "Review the Google Ads search terms report and exclude obviously irrelevant searches.",
+          "Confirm that each ad sends people to a page that matches it, rather than to the homepage."
+        ]
+      },
+      {
+        "title": "When is it too early to hire a consultant?",
+        "paragraphs": [
+          "A consultant is too early if the offer is unproven, the budget is tiny or the real bottleneck is sales capacity.",
+          "A consultant is not always the right next step. If you have not yet confirmed that people will pay for the offer, or your monthly ad budget is so small that a fee would be most of the spend, it is usually better to test the offer with a narrow campaign first. Likewise, if the real bottleneck is sales capacity or delivery, better ads will only create more leads that nobody can handle."
+        ]
+      },
+      {
+        "title": "What a good consultant does in the first 30 days",
+        "paragraphs": [
+          "The first month should be diagnosis and measurement, then quick wins and a plan. Big structural changes should come after the audit, not before it."
+        ],
+        "table": {
+          "headers": [
+            "Week",
+            "Focus",
+            "Output"
+          ],
+          "rows": [
+            [
+              "1",
+              "Access and audit",
+              "Review of accounts, tracking, landing pages and lead handling"
+            ],
+            [
+              "2",
+              "Measurement",
+              "Conversion actions that count real enquiries; CRM fields for source and quality"
+            ],
+            [
+              "3",
+              "Quick wins",
+              "Wasted spend removed, search terms cleaned, budget moved to what works"
+            ],
+            [
+              "4",
+              "Plan",
+              "A testing roadmap and a report that ties spend to qualified leads"
+            ]
+          ]
+        }
+      },
+      {
+        "title": "What should you prepare before hiring?",
+        "paragraphs": [
+          "Bring recent spend, lead and customer numbers, customer value and account access. That makes the first conversation useful and the quote accurate."
+        ],
+        "items": [
+          "Your monthly ad spend by channel for the last three to six months.",
+          "Rough numbers for leads, qualified leads and customers over the same period, even from a spreadsheet.",
+          "What a customer is worth to you over a year, or at least the average first sale.",
+          "Admin or read-only access you can grant to the ad accounts and Analytics.",
+          "The one result that would make the engagement worthwhile."
+        ]
+      },
+      {
+        "title": "Next step",
+        "paragraphs": [
+          "If three or more of the signs sound familiar, it is worth a conversation. I work as a [performance marketing consultant](/) for UAE businesses, starting with a free consultation to look at where spend is leaking and what to fix first. See the [performance marketing consultant services](/services), check [what a consultant costs](/blog/performance-marketing-consultant-cost-uae) or compare a [consultant with an agency](/blog/performance-marketing-consultant-vs-agency)."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "When should a business hire a performance marketing consultant?",
+        "When ad spend is large enough that waste matters, but nobody can clearly show which campaigns produce customers. Poor lead quality, unclear tracking and rising cost per customer are the usual triggers."
+      ],
+      [
+        "Do I need a consultant if I already have an agency?",
+        "Not necessarily. But if reports stop at clicks and cost per lead, an independent audit or advisory role can show whether the spend is producing customers."
+      ],
+      [
+        "What should I prepare before hiring a consultant?",
+        "Ad spend by channel, lead and customer numbers for recent months, customer value, and access to your ad accounts and Analytics."
+      ],
+      [
+        "What should happen in the first month?",
+        "An audit, fixed measurement, removal of obvious waste and a testing plan. Large structural changes should follow the diagnosis, not come before it."
+      ]
+    ],
+    "related": [
+      "/blog/meta-ads-audit-checklist-uae",
+      "/blog/google-ads-lead-quality",
+      "/blog/performance-marketing-consultant-vs-agency",
+      "/blog/performance-marketing-consultant-cost-uae"
+    ],
+    "sources": []
+  },
   "google-ads-cost-dubai": {
     "service": "/services/google-ads",
     "cta": "Plan a Google Ads budget for your business",
