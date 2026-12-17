@@ -3,7 +3,7 @@ export const acquisitionArticleMeta = [
     "slug": "meta-vs-google-vs-linkedin-ads-b2b-uae",
     "seoTitle": "Meta vs Google vs LinkedIn Ads for B2B in the UAE",
     "title": "Meta Ads vs Google Ads vs LinkedIn Ads for B2B in the UAE: Which Channel Fits?",
-    "description": "A side-by-side comparison of Meta Ads, Google Ads and LinkedIn Ads for B2B lead generation in the UAE: targeting, intent, cost, lead quality and when to use each.",
+    "description": "Meta Ads vs Google Ads vs LinkedIn Ads for B2B lead generation in the UAE: targeting, intent, cost, lead quality and when to use each channel.",
     "category": "Performance Marketing",
     "date": "2026-12-17",
     "readTime": "7 min read"
