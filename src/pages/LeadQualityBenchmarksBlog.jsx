@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleCta } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 
 const funnel = [
@@ -57,21 +58,9 @@ export default function LeadQualityBenchmarksBlog() {
     mainEntityOfPage: 'https://www.ashwinjames.com/blog/more-leads-revenue-didnt-move',
   }
 
-  return <main className="pms-blog-page">
+  return <ArticleShell crumb="More leads walked in. Revenue didn't move." toc={[{"id": "the-number-that-flatters-the-dashboard-and-the-number-that-pays-the-bills", "label": "The number that flatters the dashboard, and the number that pays the bills"}, {"id": "each-funnel-stage-converts-a-smaller-share-of-what-came-before-it", "label": "Each funnel stage converts a smaller share of what came before it"}, {"id": "chasing-volume-and-chasing-fit-produce-two-different-businesses", "label": "Chasing volume and chasing fit produce two different businesses"}, {"id": "shifting-the-target-without-starving-the-pipeline", "label": "Shifting the target without starving the pipeline"}, {"id": "more-leads-is-still-the-right-call-in-a-few-specific-situations", "label": "More leads is still the right call in a few specific situations"}, {"id": "where-the-numbers-come-from", "label": "Where the numbers come from"}]} readTime="8 min read" published="2026-08-21" category="Lead Generation" title={<>More leads walked in.<br />Revenue didn't <span>move</span>.</>} lede={"Most B2B funnels leak more than 90% of leads before they ever reach a real sales conversation. When pipeline stalls, the instinct is to widen the top of the funnel. The 2026 data says the actual lever is almost never volume."} topics={<>{['Lead Quality', 'MQL / SQL', 'Pipeline Velocity', 'CAC'].map(tag => <span key={tag}>{tag}</span>)}</>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <div className="pms-eyebrow">
-          <Link to="/blog">← Blog</Link>
-          <span>Growth Strategy · Demand Gen</span>
-        </div>
-        <p className="pms-meta">Funnel Benchmarks & CAC Data · 2026</p>
-        <h1>More leads walked in.<br />Revenue didn't <span>move</span>.</h1>
-        <p className="pms-lede">Most B2B funnels leak more than 90% of leads before they ever reach a real sales conversation. When pipeline stalls, the instinct is to widen the top of the funnel. The 2026 data says the actual lever is almost never volume.</p>
-        <div className="pms-links">{['Lead Quality', 'MQL / SQL', 'Pipeline Velocity', 'CAC'].map(tag => <span key={tag}>{tag}</span>)}</div>
-      </header>
-
-      <div className="pms-content">
+    <div className="pms-content">
         <div className="lead-quality-callout lead-quality-stat-callout">
           <strong>9.8%</strong>
           <div><span>MQL to SQL conversion rate in 2026, down from 13% just two years ago, a 24% decline industry wide.</span><p>Marketing is still generating leads at roughly the same pace. Sales is rejecting more of them than ever.</p></div>
@@ -88,23 +77,24 @@ export default function LeadQualityBenchmarksBlog() {
 
         <section>
           <p className="lead-quality-section-tag">01 · The Metric</p>
-          <h2>The number that flatters the dashboard, and the number that pays the bills</h2>
+          <h2 id="the-number-that-flatters-the-dashboard-and-the-number-that-pays-the-bills">The number that flatters the dashboard, and the number that pays the bills</h2>
           <p>"Leads generated" is the easiest growth metric to report because it almost always trends upward as long as budget keeps flowing. It says nothing, though, about whether the person filling out the form was ever going to buy. A rising lead count and a stalling pipeline can, and increasingly do, sit on the same slide.</p>
           <p>The disconnect shows up downstream. Sales teams now dismiss close to half of what marketing hands over as a poor fit, and even among the leads that do get accepted, only a small fraction receive proper, timely follow up. Volume and revenue have quietly come apart.</p>
         </section>
 
         <section>
           <p className="lead-quality-section-tag">02 · Where It Leaks</p>
-          <h2>Each funnel stage converts a smaller share of what came before it</h2>
+          <h2 id="each-funnel-stage-converts-a-smaller-share-of-what-came-before-it">Each funnel stage converts a smaller share of what came before it</h2>
           <div className="lead-quality-funnel">
             {funnel.map(([label, pct, width]) => <div className="lead-quality-funnel-row" key={label}><div><span>{label}</span><strong>{pct}</strong></div><div className="lead-quality-funnel-track"><i style={{ width }} /></div></div>)}
           </div>
           <p className="lead-quality-caption">Stage over stage conversion rate at each step of the funnel, based on aggregated 2026 B2B benchmark data. Each bar shows what share of the previous stage advances, not a share of total visitors.</p>
         </section>
 
+        <ArticleCta variant="mid" />
         <section>
           <p className="lead-quality-section-tag">03 · Key Finding</p>
-          <h2>Chasing volume and chasing fit produce two different businesses</h2>
+          <h2 id="chasing-volume-and-chasing-fit-produce-two-different-businesses">Chasing volume and chasing fit produce two different businesses</h2>
           <div className="lead-quality-vs">
             <div className="lead-quality-vs-box lead-quality-volume"><h3>Chasing Volume</h3><ul>{volumeVsFit.volume.map(item => <li key={item}>{item}</li>)}</ul></div>
             <div className="lead-quality-vs-divider">VS</div>
@@ -115,26 +105,25 @@ export default function LeadQualityBenchmarksBlog() {
 
         <section>
           <p className="lead-quality-section-tag">04 · The Framework</p>
-          <h2>Shifting the target without starving the pipeline</h2>
+          <h2 id="shifting-the-target-without-starving-the-pipeline">Shifting the target without starving the pipeline</h2>
           <div className="lead-quality-steps">{framework.map(([number, title, body]) => <div className="lead-quality-step" key={number}><strong>{number}</strong><div><h3>{title}</h3><p>{body}</p></div></div>)}</div>
           <div className="lead-quality-reframe">Move the scoreboard from "leads generated" to "qualified conversations reached". The first number can go up every month without the business getting any healthier.</div>
         </section>
 
         <section>
           <p className="lead-quality-section-tag">05 · Where This Doesn't Apply</p>
-          <h2>More leads is still the right call in a few specific situations</h2>
+          <h2 id="more-leads-is-still-the-right-call-in-a-few-specific-situations">More leads is still the right call in a few specific situations</h2>
           <div className="lead-quality-caveat"><p>This isn't an argument for scarcity for its own sake. A smaller lead count that's mismatched to sales capacity wastes resources in the opposite direction. Volume is still the right short term target when:</p><ul>{caveats.map(item => <li key={item}>{item}</li>)}</ul><p>Even in these cases, the goal is to graduate off pure volume once there's enough data to define fit, not to keep it as the permanent target.</p></div>
         </section>
 
         <section>
           <p className="lead-quality-section-tag">06 · Sources</p>
-          <h2>Where the numbers come from</h2>
+          <h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
           <div className="lead-quality-sources">{sources.map(([metric, source]) => <div key={metric}><strong>{metric}</strong><span>{source}</span></div>)}</div>
           <p className="lead-quality-source-note">Figures are aggregated industry benchmarks compiled from multiple third party research reports, not results from a specific client engagement. Presented here to make the general argument, not as a claim about any one company's numbers.</p>
         </section>
 
-        <section className="pms-cta"><p className="lead-quality-section-tag">Want better lead economics?</p><h2>Let's look beyond CPL and find where the funnel is actually leaking.</h2><p>Use the contact page to start a conversation about acquisition, lead quality and downstream conversion.</p><Link to="/contact">Start a conversation ↗</Link></section>
+        
       </div>
-    </article>
-  </main>
+  </ArticleShell>
 }

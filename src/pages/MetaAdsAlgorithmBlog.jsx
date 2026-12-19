@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleCta } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 
 const faq = [
@@ -48,36 +49,28 @@ export default function MetaAdsAlgorithmBlog() {
     })),
   }
 
-  return <main className="pms-blog-page">
+  return <ArticleShell faq={faq} toc={[{"id": "the-short-version-four-steps-one-impression-200-milliseconds", "label": "The short version: four steps, one impression, 200 milliseconds"}, {"id": "step-1-retrieval-your-creative-is-your-targeting", "label": "Step 1: Retrieval — your creative is your targeting"}, {"id": "step-2-and-3-ranking-from-thousands-to-the-real-competition", "label": "Step 2 and 3: Ranking — from thousands to the real competition"}, {"id": "step-4-the-auction-why-the-highest-bid-does-not-automatically-win", "label": "Step 4: The auction — why the highest bid does not automatically win"}, {"id": "what-this-means-for-how-you-run-meta-ads", "label": "What this means for how you run Meta ads"}]} published="2026-08-21" category={"Performance Marketing"} title={"How Meta's Ad Algorithm Actually Works in 2026"} lede={"Every time someone opens Instagram or Facebook, millions of ads compete for one impression. Here is the four step process behind how Meta narrows that field, ranks candidates and selects a winner."} readTime={"9 min read"}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">← Back to all blogs</Link>
-        <p className="pms-eyebrow">META ADS · HOW IT WORKS</p>
-        <div className="pms-meta"><span>Performance Marketing</span><span>•</span><span>9 min read</span><span>•</span><span>Updated 2026</span></div>
-        <h1>How Meta's Ad Algorithm Actually Works in 2026</h1>
-        <p className="pms-lede">Every time someone opens Instagram or Facebook, millions of ads compete for one impression. Here is the four step process behind how Meta narrows that field, ranks candidates and selects a winner.</p>
-      </header>
-
-      <div className="pms-content">
+    <div className="pms-content">
         <p>If you run Meta ads, you have probably felt it: two campaigns with near identical budgets and audiences can produce wildly different costs. One scales smoothly. The other burns budget and barely delivers.</p>
         <p>This article breaks down the mechanics of retrieval, ranking and the auction, then translates each stage into practical decisions for advertisers.</p>
 
-        <h2>The short version: four steps, one impression, 200 milliseconds</h2>
+        <h2 id="the-short-version-four-steps-one-impression-200-milliseconds">The short version: four steps, one impression, 200 milliseconds</h2>
         <p>Every time someone opens Instagram or Facebook, Meta runs a four step process to decide which ad, if any, reaches that person.</p>
         <div className="algorithm-pipeline">{steps.map(([number, title, description, count]) => <div className="algorithm-step" key={number}><span>{number}</span><div><h3>{title}</h3><p>{description}</p></div><strong>{count}</strong></div>)}</div>
         <p>The sequence runs continuously as people use the platform. The important point is that the auction is only the final stage. Creative and relevance affect which ads make it through the earlier stages.</p>
 
-        <h2>Step 1: Retrieval — your creative is your targeting</h2>
+        <h2 id="step-1-retrieval-your-creative-is-your-targeting">Step 1: Retrieval — your creative is your targeting</h2>
         <p>Retrieval asks which active ads are plausibly relevant to a specific person. The source describes Andromeda as a retrieval stage system that reads the ad itself, including the hook, format, talent, copy and landing page.</p>
         <div className="algorithm-callout"><strong>Why this matters</strong><p>If the creative is vague, the system has less clarity about who the ad is for and what demand it should match. Clear positioning and specific creative therefore become important inputs before the auction even happens.</p></div>
+        <ArticleCta variant="mid" />
 
-        <h2>Step 2 and 3: Ranking — from thousands to the real competition</h2>
+        <h2 id="step-2-and-3-ranking-from-thousands-to-the-real-competition">Step 2 and 3: Ranking — from thousands to the real competition</h2>
         <p>Light ranking applies a fast scoring model across a large candidate pool. Heavy ranking then applies a deeper model to the survivors, predicting how likely the specific user is to take the action the campaign is optimising for.</p>
         <div className="algorithm-two-col"><div><span>LIGHT RANKING</span><h3>Fast filtering</h3><p>Efficient enough to run across a large pool without the cost of deep scoring for every candidate.</p></div><div><span>HEAVY RANKING</span><h3>Precise prediction</h3><p>More detailed modelling narrows the field to genuine finalists for the auction.</p></div></div>
 
-        <h2>Step 4: The auction — why the highest bid does not automatically win</h2>
+        <h2 id="step-4-the-auction-why-the-highest-bid-does-not-automatically-win">Step 4: The auction — why the highest bid does not automatically win</h2>
         <p>Meta does not simply award the impression to the advertiser willing to pay the most. The article describes Total Value as a combination of three inputs.</p>
         <div className="algorithm-formula"><div><strong>Bid</strong><span>What you are willing to pay</span></div><b>×</b><div><strong>Estimated Action Rate</strong><span>Likelihood of the desired action</span></div><b>+</b><div><strong>Ad Quality</strong><span>Relevance and user experience</span></div></div>
         <p className="algorithm-note">The source article explicitly notes that Meta has not published one fixed arithmetic equation with fixed coefficients. Treat this as a directional model rather than a formula to reverse engineer.</p>
@@ -85,14 +78,10 @@ export default function MetaAdsAlgorithmBlog() {
         <h3>The three diagnostics you can actually see</h3>
         <div className="algorithm-diagnostics">{diagnostics.map(([title, description]) => <div key={title}><h3>{title}</h3><p>{description}</p></div>)}</div>
 
-        <h2>What this means for how you run Meta ads</h2>
+        <h2 id="what-this-means-for-how-you-run-meta-ads">What this means for how you run Meta ads</h2>
         <div className="algorithm-takeaways"><h3>Practical takeaways</h3><ul>{takeaways.map(([title, description]) => <li key={title}><strong>{title}</strong> {description}</li>)}</ul></div>
 
-        <h2>Frequently asked questions</h2>
-        <div className="pms-faq">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
-
-        <section className="pms-cta"><p className="pms-eyebrow">Want a stronger Meta Ads system?</p><h2>Get a practical Meta Ads audit focused on creative, signals and conversion quality.</h2><p>I can review your current setup and identify the highest priority areas to improve.</p><Link to="/contact">Request a Meta Ads audit ↗</Link></section>
+        
       </div>
-    </article>
-  </main>
+  </ArticleShell>
 }

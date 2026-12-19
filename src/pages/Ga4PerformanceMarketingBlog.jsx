@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/ga4-performance-marketing.md?raw'
 
@@ -98,35 +99,16 @@ function DecisionFramework() {
   return <section className="pms-learning"><div className="pms-section-label">THE OPERATING MODEL</div><h2>Turn GA4 analytics into an operating rhythm.</h2><div className="pms-learning-track">{steps.map(([number, title, body]) => <div className="pms-learning-step" key={number}><span>{number}</span><div><strong>{title}</strong><p>{body}</p></div></div>)}</div></section>
 }
 
-function FAQSection() { return <section className="pms-faq" aria-labelledby="ga4-faq-heading"><div className="pms-section-label">FAQ</div><h2 id="ga4-faq-heading">Frequently asked questions</h2><div className="pms-faq-list">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><div><p>{answer}</p></div></details>)}</div></section> }
-
 export default function Ga4PerformanceMarketingBlog() {
 
 
   const cleanedMarkdown = articleMarkdown.replace(/cite[^]+/g, '')
   const renderedArticle = renderMarkdown(cleanedMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Analytics"} title={"GA4 for Performance Marketers: What Should You Actually Track?"} lede={"A practical framework for deciding which GA4 signals matter for acquisition, optimisation, lead quality and business outcomes."} published="2026-09-15" readTime={"14 min read"} toc={[{"id": "what-ga4-is-actually-useful-for-in-performance-marketing", "label": "What GA4 is useful for"}, {"id": "the-measurement-hierarchy-track-from-outcome-backwards", "label": "Measurement hierarchy"}, {"id": "1-acquisition-where-did-the-user-come-from", "label": "Acquisition"}, {"id": "2-engagement-use-it-as-a-diagnostic-layer", "label": "Engagement"}, {"id": "3-events-track-meaningful-actions-not-every-possible-click", "label": "Events"}, {"id": "4-key-events-identify-the-actions-that-matter", "label": "Key events"}, {"id": "what-should-a-performance-marketer-actually-track-in-ga4", "label": "What to track"}, {"id": "common-ga4-mistakes-performance-marketers-should-avoid", "label": "Common mistakes"}, {"id": "conclusion-track-what-helps-you-make-the-next-decision", "label": "Conclusion"}]} faq={faq} cta={{ title: "Build measurement around decisions, not dashboard volume.", text: "Connect acquisition, behaviour, key events, CRM outcomes and revenue so your analytics stack helps you decide what to scale, test and fix." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link><Link to="/blog/google-ads-conversion-tracking">Google Ads Conversion Tracking</Link><Link to="/blog/crm-lead-tracking-paid-ads">CRM Lead Tracking</Link></>} before={<div className="article-before"><MeasurementFlow /></div>} after={<div className="article-after"><MetricCards />
+      <DecisionFramework /></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">PERFORMANCE MARKETING · GA4 · ANALYTICS</p>
-        <div className="pms-meta"><span>Analytics</span><span>•</span><span>14 min read</span><span>•</span><span>September 15, 2026</span></div>
-        <h1>GA4 for Performance Marketers: What Should You Actually Track?</h1>
-        <p className="pms-lede">A practical framework for deciding which GA4 signals matter for acquisition, optimisation, lead quality and business outcomes.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link><Link to="/blog/google-ads-conversion-tracking">Google Ads Conversion Tracking</Link><Link to="/blog/crm-lead-tracking-paid-ads">CRM Lead Tracking</Link></div>
-      </header>
-      <MeasurementFlow />
-      <div className="pms-article-grid">
-        <aside className="pms-toc"><span>ON THIS PAGE</span><a href="#what-ga4-is-actually-useful-for-in-performance-marketing">What GA4 is useful for</a><a href="#the-measurement-hierarchy-track-from-outcome-backwards">Measurement hierarchy</a><a href="#1-acquisition-where-did-the-user-come-from">Acquisition</a><a href="#2-engagement-use-it-as-a-diagnostic-layer">Engagement</a><a href="#3-events-track-meaningful-actions-not-every-possible-click">Events</a><a href="#4-key-events-identify-the-actions-that-matter">Key events</a><a href="#what-should-a-performance-marketer-actually-track-in-ga4">What to track</a><a href="#common-ga4-mistakes-performance-marketers-should-avoid">Common mistakes</a><a href="#conclusion-track-what-helps-you-make-the-next-decision">Conclusion</a></aside>
-        <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      </div>
-      <MetricCards />
-      <DecisionFramework />
-      <FAQSection />
-      <footer className="pms-cta"><span>GA4 FOR PERFORMANCE MARKETING</span><h2>Build measurement around decisions, not dashboard volume.</h2><p>Connect acquisition, behaviour, key events, CRM outcomes and revenue so your analytics stack helps you decide what to scale, test and fix.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-    </article>
-  </main>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

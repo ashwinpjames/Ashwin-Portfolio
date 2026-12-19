@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml, tocFromHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/free-invoice-generator-for-freelancers.md?raw'
 
@@ -146,22 +147,10 @@ export default function FreelanceInvoiceGeneratorBlog() {
 
   const html = renderMarkdown(normalizeArticleMarkdown(articleMarkdown.replace(/^# .+\n\n/, '')))
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Freelancing"} title={"Free Invoice Generator for Freelancers: Create Professional Invoices"} lede={"A practical guide to professional invoicing, client trust, payment tracking and building a simple invoicing process as a freelancer."} published="2026-09-14" readTime={"9 min read"} toc={tocFromHtml(html)} cta={{ title: "Ready to create your next invoice?", text: "Use InvoiceFlow to create a professional invoice for your freelance work without rebuilding the document from scratch." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/lead-generation">Lead Generation</Link><Link to="/contact">Work with Ashwin</Link></>} before={<div className="article-before"><InvoiceSystemGraphic /></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(howToSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">FREELANCING · BUSINESS · INVOICING</p>
-        <div className="pms-meta"><span>Freelancing</span><span>•</span><span>9 min read</span><span>•</span><span>September 14, 2026</span></div>
-        <h1>Free Invoice Generator for Freelancers: Create Professional Invoices</h1>
-        <p className="pms-lede">A practical guide to professional invoicing, client trust, payment tracking and building a simple invoicing process as a freelancer.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/lead-generation">Lead Generation</Link><Link to="/contact">Work with Ashwin</Link></div>
-      </header>
-      <InvoiceSystemGraphic />
-      <div className="pms-content"><InvoiceVisual /><div dangerouslySetInnerHTML={{ __html: html }} /><InvoiceMetricsGraphic /><InvoiceFaq /></div>
-      <footer className="pms-cta"><span>FREE INVOICE GENERATOR FOR FREELANCERS</span><h2>Ready to create your next invoice?</h2><p>Use InvoiceFlow to create a professional invoice for your freelance work without rebuilding the document from scratch.</p><div><a href="https://invoiceflow.myportfoliowebsite.com/" target="_blank" rel="noreferrer">Try InvoiceFlow</a><Link to="/contact">Work with Ashwin</Link></div></footer>
-    </article>
-  </main>
+    <div className="pms-content"><InvoiceVisual /><ArticleHtml html={html} /><InvoiceMetricsGraphic /><InvoiceFaq /></div>
+  </ArticleShell>
 }

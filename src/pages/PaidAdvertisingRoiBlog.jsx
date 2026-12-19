@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/paid-advertising-roi.md?raw'
 
@@ -95,9 +96,6 @@ function ROIQuestions() {
   return <section className="pms-metric-panel" aria-label="ROI measurement questions"><div className="pms-section-label">THE DECISION LAYER</div><h2>Four questions that make ROI useful.</h2><div className="pms-metric-grid">{metrics.map(([label, title, text]) => <div className="pms-metric-card" key={label}><b>{label}</b><strong>{title}</strong><p>{text}</p></div>)}</div></section>
 }
 
-function FAQSection() {
-  return <section className="pms-faq" aria-labelledby="paid-advertising-roi-faq"><div className="pms-section-label">FAQ</div><h2 id="paid-advertising-roi-faq">Frequently asked questions</h2><div className="pms-faq-list">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><div><p>{answer}</p></div></details>)}</div></section>
-}
 
 export default function PaidAdvertisingRoiBlog() {
 
@@ -105,26 +103,9 @@ export default function PaidAdvertisingRoiBlog() {
   const cleanedMarkdown = articleMarkdown.replace(/cite[^]+/g, '').replace(/url[^]*/g, '')
   const renderedArticle = renderMarkdown(cleanedMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Performance Marketing"} title={"How to Measure the Real ROI of Paid Advertising"} lede={"A practical framework for measuring advertising value beyond clicks, leads and ROAS by connecting spend with qualification, customers, revenue and contribution."} published="2026-09-15" readTime={"12 min read"} toc={[{"id": "what-paid-advertising-roi-actually-means", "label": "What ROI means"}, {"id": "roi-vs-roas-they-are-not-the-same-metric", "label": "ROI vs ROAS"}, {"id": "the-real-measurement-chain", "label": "Measurement chain"}, {"id": "measure-contribution-margin-not-revenue-alone", "label": "Contribution margin"}, {"id": "lead-generation-needs-a-different-roi-model", "label": "Lead generation ROI"}, {"id": "the-difference-between-attributed-roi-and-incremental-roi", "label": "Incremental ROI"}, {"id": "build-a-marketing-roi-dashboard-around-decisions", "label": "ROI dashboard"}, {"id": "a-practical-paid-advertising-roi-framework", "label": "Practical framework"}, {"id": "conclusion-measure-the-business-not-just-the-ad-account", "label": "Conclusion"}]} faq={faq} cta={{ title: "Make advertising measurement a business decision system.", text: "Connect spend, lead quality, CRM outcomes, customer value and contribution so the next budget decision is based on economics rather than dashboard vanity." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link><Link to="/blog/conversion-tracking-performance-marketing">Conversion Tracking</Link><Link to="/blog/crm-lead-tracking-paid-ads">CRM Lead Tracking</Link></>} before={<div className="article-before"><ValueChain /></div>} after={<div className="article-after"><ROIQuestions /></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">PERFORMANCE MARKETING · PAID ADVERTISING · ROI</p>
-        <div className="pms-meta"><span>Performance Marketing</span><span>•</span><span>12 min read</span><span>•</span><span>September 15, 2026</span></div>
-        <h1>How to Measure the Real ROI of Paid Advertising</h1>
-        <p className="pms-lede">A practical framework for measuring advertising value beyond clicks, leads and ROAS by connecting spend with qualification, customers, revenue and contribution.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link><Link to="/blog/conversion-tracking-performance-marketing">Conversion Tracking</Link><Link to="/blog/crm-lead-tracking-paid-ads">CRM Lead Tracking</Link></div>
-      </header>
-      <ValueChain />
-      <div className="pms-article-grid">
-        <aside className="pms-toc"><span>ON THIS PAGE</span><a href="#what-paid-advertising-roi-actually-means">What ROI means</a><a href="#roi-vs-roas-they-are-not-the-same-metric">ROI vs ROAS</a><a href="#the-real-measurement-chain">Measurement chain</a><a href="#measure-contribution-margin-not-revenue-alone">Contribution margin</a><a href="#lead-generation-needs-a-different-roi-model">Lead generation ROI</a><a href="#the-difference-between-attributed-roi-and-incremental-roi">Incremental ROI</a><a href="#build-a-marketing-roi-dashboard-around-decisions">ROI dashboard</a><a href="#a-practical-paid-advertising-roi-framework">Practical framework</a><a href="#conclusion-measure-the-business-not-just-the-ad-account">Conclusion</a></aside>
-        <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      </div>
-      <ROIQuestions />
-      <FAQSection />
-      <footer className="pms-cta"><span>PAID ADVERTISING ROI</span><h2>Make advertising measurement a business decision system.</h2><p>Connect spend, lead quality, CRM outcomes, customer value and contribution so the next budget decision is based on economics rather than dashboard vanity.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-    </article>
-  </main>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

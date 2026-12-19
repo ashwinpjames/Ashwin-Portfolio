@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleCta } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 
 const faq = [
@@ -41,21 +42,10 @@ const faqSchema = {
 }
 
 export default function SeoAiSearchBlog() {
-  return <main className="pms-blog-page">
+  return <ArticleShell faq={faq} toc={[{"id": "1-the-old-seo-mental-model", "label": "1. The old SEO mental model"}, {"id": "2-search-intent-comes-before-keywords", "label": "2. Search intent comes before keywords"}, {"id": "3-from-keywords-to-entities", "label": "3. From keywords to entities"}, {"id": "4-relevance-is-not-the-same-as-authority", "label": "4. Relevance is not the same as authority"}, {"id": "5-evidence-beats-empty-claims", "label": "5. Evidence beats empty claims"}, {"id": "6-your-website-is-only-one-part-of-seo", "label": "6. Your website is only one part of SEO"}, {"id": "7-topical-authority-is-built-through-depth-not-random-blogging", "label": "7. Topical authority is built through depth, not random blogging"}, {"id": "8-local-seo-is-more-than-adding-dubai", "label": "8. Local SEO is more than adding “Dubai”"}, {"id": "9-technical-seo-still-matters", "label": "9. Technical SEO still matters"}, {"id": "10-structured-data-helps-clarify-meaning", "label": "10. Structured data helps clarify meaning"}, {"id": "11-ai-search-does-not-mean-seo-is-dead", "label": "11. AI search does not mean SEO is dead"}, {"id": "12-my-7-layer-seo-framework", "label": "12. My 7 layer SEO framework"}, {"id": "13-how-i-am-applying-this-to-my-own-portfolio", "label": "13. How I am applying this to my own portfolio"}, {"id": "14-how-to-measure-seo-in-the-ai-search-era", "label": "14. How to measure SEO in the AI search era"}, {"id": "15-the-bigger-lesson", "label": "15. The bigger lesson"}, {"id": "conclusion", "label": "Conclusion"}]} category={"Search &amp; Discovery"} title={"SEO Is No Longer Just About Keywords: How Search Engines and AI Understand Websites in 2026"} lede={"What happens when search systems need to understand not only your page, but also who you are, what you do and what evidence supports it? My own search experiment changed how I think about modern SEO."} published="2026-08-24" readTime={"14 min read"} topics={<><Link to="/">Ashwin James, performance marketing consultant</Link><Link to="/services/seo">Explore SEO services</Link></>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">← Back to all blogs</Link>
-        <p className="pms-eyebrow">SEO · AI SEARCH · PERSONAL BRAND</p>
-        <div className="pms-meta"><span>Search &amp; Discovery</span><span>•</span><span>14 min read</span><span>•</span><span>August 24, 2026</span></div>
-        <h1>SEO Is No Longer Just About Keywords: How Search Engines and AI Understand Websites in 2026</h1>
-        <p className="pms-lede">What happens when search systems need to understand not only your page, but also who you are, what you do and what evidence supports it? My own search experiment changed how I think about modern SEO.</p>
-        <div className="pms-links"><Link to="/">Ashwin James, performance marketing consultant</Link><Link to="/services/seo">Explore SEO services</Link></div>
-      </header>
-
-      <div className="pms-content">
+    <div className="pms-content">
         <p className="seo-ai-lede-question">I searched ChatGPT for “best performance marketing specialist in Dubai”. My own website did not appear in that particular search.</p>
         <p>I was not looking for a performance marketer to hire. I was trying to understand something more interesting: <strong>how does an AI powered search system discover and select professionals when someone asks for a recommendation?</strong></p>
         <p>The search process included web searches around phrases such as “best performance marketing specialist Dubai UAE 2026”, alongside broader discovery around performance marketing specialists, digital marketing consultants and agencies.</p>
@@ -65,14 +55,14 @@ export default function SeoAiSearchBlog() {
         <blockquote>If the relevant keywords are already there, why was my website not surfaced?</blockquote>
         <div className="seo-ai-note"><strong>Important limitation</strong><p>This experiment does not reveal the private ranking or retrieval logic behind ChatGPT Search. It is an observation from one query at one point in time, not evidence that another professional was objectively “better”. The useful lesson is the gap between keyword relevance and broader information retrieval.</p></div>
 
-        <h2>1. The old SEO mental model</h2>
+        <h2 id="1-the-old-seo-mental-model">1. The old SEO mental model</h2>
         <p>For a long time, a useful mental model for SEO was:</p>
         <div className="seo-ai-model seo-ai-model-old"><span>OLD MODEL</span><strong>Keyword → Page → Ranking</strong></div>
         <p>Someone searches for “performance marketing specialist Dubai”. You create a relevant page, include the phrase in important places, build internal links, earn legitimate external references and make sure the page can be crawled and indexed.</p>
         <p>This model is not wrong. Google still recommends using words people search for in important locations such as titles, headings and link text. The mistake is treating keyword relevance as the whole model.</p>
         <p>Two websites can both contain the phrase <strong>Performance Marketing Specialist in Dubai</strong>. The keyword alone cannot answer who is behind the page, what they have done, what evidence demonstrates their experience, how consistent their professional identity is or what other information corroborates the claims.</p>
 
-        <h2>2. Search intent comes before keywords</h2>
+        <h2 id="2-search-intent-comes-before-keywords">2. Search intent comes before keywords</h2>
         <p>Consider these three searches:</p>
         <div className="seo-ai-query-grid">
           <div>“performance marketing Dubai”<span>Exploratory</span></div>
@@ -86,7 +76,7 @@ export default function SeoAiSearchBlog() {
         <p>This is very similar to performance marketing. I would not optimise a campaign simply because a demographic exists. I start with the objective, then the audience, intent, offer, message and conversion path.</p>
         <div className="seo-ai-callout"><strong>SEO principle</strong><p>Intent should determine the content architecture.</p></div>
 
-        <h2>3. From keywords to entities</h2>
+        <h2 id="3-from-keywords-to-entities">3. From keywords to entities</h2>
         <p>A keyword is a search expression. An entity is the thing the information is about.</p>
         <div className="seo-ai-entity-compare"><div><span>KEYWORD</span><strong>performance marketing specialist Dubai</strong></div><div><span>ENTITY</span><strong>Ashwin James</strong></div></div>
         <p>The entity can then be connected to concepts such as Performance Marketing, Meta Ads, Google Ads, Lead Generation, CRM, CRO, Analytics, Dubai, UAE, Case Studies and Professional Experience.</p>
@@ -94,7 +84,7 @@ export default function SeoAiSearchBlog() {
         <p>That does <strong>not</strong> mean adding Person schema causes ChatGPT to recommend you. That would be an unsupported claim.</p>
         <p>The practical lesson is simpler: <strong>make it easy for humans and machines to understand exactly who or what the website represents.</strong></p>
 
-        <h2>4. Relevance is not the same as authority</h2>
+        <h2 id="4-relevance-is-not-the-same-as-authority">4. Relevance is not the same as authority</h2>
         <div className="seo-ai-four-signals">
           <div><span>RELEVANCE</span><strong>Does this page match the topic?</strong></div>
           <div><span>EVIDENCE</span><strong>What demonstrates the expertise?</strong></div>
@@ -104,7 +94,7 @@ export default function SeoAiSearchBlog() {
         <p>My homepage already contained substantial keyword relevance. The more useful question became whether the wider body of work made the professional identity easy to evaluate.</p>
         <p>Google’s people first guidance similarly emphasises first hand expertise, original information or analysis, clear authorship and reasons for users to trust the source.</p>
 
-        <h2>5. Evidence beats empty claims</h2>
+        <h2 id="5-evidence-beats-empty-claims">5. Evidence beats empty claims</h2>
         <p>Compare these two statements:</p>
         <div className="seo-ai-quote-grid"><blockquote>“I am an expert performance marketer.”</blockquote><blockquote>“I have managed 140+ campaigns, generated 12,000+ qualified leads, achieved a 31% average CPL reduction and delivered 4.8× average ROAS across my reported engagements.”</blockquote></div>
         <p>The second statement is more useful because it gives the reader something to examine.</p>
@@ -112,8 +102,9 @@ export default function SeoAiSearchBlog() {
         <p>These figures are not independent proof that I am objectively better than another marketer. They are first party evidence presented by me about work I have done.</p>
         <div className="seo-ai-evidence-grid"><span>Case studies</span><span>Screenshots</span><span>Before / after data</span><span>Methodology</span><span>Experiments</span><span>CRM analysis</span><span>Attribution analysis</span><span>Original research</span></div>
         <p><strong>Do not merely describe your expertise. Show the work behind it.</strong></p>
+        <ArticleCta variant="mid" />
 
-        <h2>6. Your website is only one part of SEO</h2>
+        <h2 id="6-your-website-is-only-one-part-of-seo">6. Your website is only one part of SEO</h2>
         <p>For personal brand SEO, I increasingly think about the information ecosystem rather than one homepage:</p>
         <div className="seo-ai-ecosystem"><strong>Website + professional profiles + case studies + published content + external mentions + client references + original research</strong></div>
         <p>The objective is not to copy and paste the same keyword everywhere. Distribution is useful when each source adds legitimate context.</p>
@@ -125,7 +116,7 @@ export default function SeoAiSearchBlog() {
         </div>
         <p>This is different from keyword stuffing. Legitimate links and references should help users understand the subject, not manufacture reputation.</p>
 
-        <h2>7. Topical authority is built through depth, not random blogging</h2>
+        <h2 id="7-topical-authority-is-built-through-depth-not-random-blogging">7. Topical authority is built through depth, not random blogging</h2>
         <p>“Write more articles” is not a strategy by itself.</p>
         <p>A blog containing Meta Ads, WordPress, AI news, email marketing, productivity and web design may have many pages but weak topical identity.</p>
         <p>A focused structure is stronger:</p>
@@ -136,24 +127,24 @@ export default function SeoAiSearchBlog() {
         <p>The goal is not simply more content. It is stronger relationships between useful pieces of content.</p>
         <p>For my own site, I would rather publish ten genuinely useful articles around performance marketing and growth systems than fifty unrelated pages built only because a keyword tool shows search volume.</p>
 
-        <h2>8. Local SEO is more than adding “Dubai”</h2>
+        <h2 id="8-local-seo-is-more-than-adding-dubai">8. Local SEO is more than adding “Dubai”</h2>
         <p>If you want to be discoverable in Dubai, adding “Dubai” to every heading is easy. It is also not enough to create genuine local context.</p>
         <p>A stronger local strategy can include Dubai case studies, UAE client experience, local industry examples, UAE specific customer behaviour, relevant professional profiles, consistent geographic information and legitimate local references.</p>
         <div className="seo-ai-local-model"><span>WEAKER</span><strong>Dubai as a repeated keyword</strong><span>STRONGER</span><strong>Dubai as part of the professional context</strong></div>
         <p><strong>Dubai should become context, not just a keyword.</strong></p>
 
-        <h2>9. Technical SEO still matters</h2>
+        <h2 id="9-technical-seo-still-matters">9. Technical SEO still matters</h2>
         <p>None of this makes technical SEO obsolete. A search system cannot make much use of a page it cannot reliably access, render or index.</p>
         <div className="seo-ai-check-grid">{['Crawlability', 'Indexability', 'XML sitemap', 'Robots.txt', 'Canonical URLs', 'Page speed', 'Mobile experience', 'Structured data', 'Internal linking', 'HTTPS', 'Clean URLs', 'Rendering'].map(item => <span key={item}>{item}</span>)}</div>
         <p>Think about this like a marketing funnel. Excellent messaging cannot compensate for a broken tracking system. Likewise, excellent content cannot compensate for a page that cannot be reliably discovered or indexed.</p>
         <p>Google’s current generative AI guidance says the foundational SEO practices used for normal search remain relevant to AI Overviews and AI Mode, while the same technical eligibility principles still apply.</p>
 
-        <h2>10. Structured data helps clarify meaning</h2>
+        <h2 id="10-structured-data-helps-clarify-meaning">10. Structured data helps clarify meaning</h2>
         <p>Structured data is useful, but it is frequently overpromised.</p>
         <div className="seo-ai-schema-grid"><div><strong>Person</strong><span>Professional identity</span></div><div><strong>Article</strong><span>Article content and metadata</span></div><div><strong>WebSite</strong><span>Overall website identity</span></div><div><strong>BreadcrumbList</strong><span>Navigation hierarchy</span></div><div><strong>ProfessionalService</strong><span>Only where factually appropriate</span></div></div>
         <p>Schema does not magically make a website authoritative. Use it to accurately describe information already present on the site.</p>
 
-        <h2>11. AI search does not mean SEO is dead</h2>
+        <h2 id="11-ai-search-does-not-mean-seo-is-dead">11. AI search does not mean SEO is dead</h2>
         <div className="seo-ai-venn">
           <div><h3>Traditional Search</h3><span>Crawlability</span><span>Indexability</span><span>Keywords</span><span>Links</span><span>Technical SEO</span><span>Content</span></div>
           <div><h3>AI Powered Search</h3><span>Query interpretation</span><span>Information retrieval</span><span>Synthesis</span><span>Citations</span><span>Context</span><span>Recommendations</span></div>
@@ -163,22 +154,22 @@ export default function SeoAiSearchBlog() {
         <p>Google similarly documents AI search experiences while keeping foundational SEO in the picture.</p>
         <div className="seo-ai-warning"><strong>Be sceptical of certainty</strong><p>There is no publicly documented universal “AI authority score” and no legitimate checklist that guarantees inclusion in every AI answer.</p></div>
 
-        <h2>12. My 7 layer SEO framework</h2>
+        <h2 id="12-my-7-layer-seo-framework">12. My 7 layer SEO framework</h2>
         <div className="seo-ai-seven-layer">{layers.map(([number, title, description]) => <div key={number}><span>{number}</span><div><h3>{title}</h3><p>{description}</p></div></div>)}</div>
         <p>This is not a ranking formula. I am not claiming that Google or OpenAI uses these seven layers in this exact order. It is a practical mental model for testing whether a professional identity is understandable, relevant and supported.</p>
 
-        <h2>13. How I am applying this to my own portfolio</h2>
+        <h2 id="13-how-i-am-applying-this-to-my-own-portfolio">13. How I am applying this to my own portfolio</h2>
         <p>The experiment changed the question I ask about my website.</p>
         <div className="seo-ai-question-card"><span>BEFORE</span><strong>“How do I optimise this page for the keyword?”</strong><span>NOW</span><strong>“What information would a search system need to understand who I am, what I do and why I am relevant?”</strong></div>
         <p>That means improving entity clarity, creating stronger Dubai specific content, expanding case study depth, strengthening internal linking, implementing appropriate structured data, improving technical SEO, building topical clusters, connecting professional profiles, publishing original research and tracking AI search visibility where measurement is possible.</p>
         <p>The honest part is important: I am testing whether a clearer, more useful and better supported professional information ecosystem improves discoverability over time. I am not claiming that these changes will make ChatGPT recommend me.</p>
 
-        <h2>14. How to measure SEO in the AI search era</h2>
+        <h2 id="14-how-to-measure-seo-in-the-ai-search-era">14. How to measure SEO in the AI search era</h2>
         <div className="seo-ai-metrics">{['Rankings', 'Organic traffic', 'Clicks', 'Impressions', 'Conversions', 'AI answer appearances', 'Pages referenced', 'Competitors surfaced', 'Brand facts associated with the site', 'Citation patterns', 'Branded search growth', 'Non branded impressions'].map(item => <span key={item}>{item}</span>)}</div>
         <p>Some AI visibility measurements are difficult and some platforms do not provide equivalent analytics. Manual sampling can still be useful, provided the sample is documented and its limitations are clear.</p>
         <p>The right approach is not to throw away traditional SEO reporting. Add new questions where reliable data exists.</p>
 
-        <h2>15. The bigger lesson</h2>
+        <h2 id="15-the-bigger-lesson">15. The bigger lesson</h2>
         <p>The most interesting part of the experiment was not that my website failed to appear. It was what that failure revealed about my mental model.</p>
         <p>I initially thought I needed to optimise a page.</p>
         <p>The broader lesson was that I needed to think about the <strong>information ecosystem around the person</strong>.</p>
@@ -186,7 +177,7 @@ export default function SeoAiSearchBlog() {
         <p>That does not mean keywords are irrelevant. It does not mean links are irrelevant. It does not mean technical SEO is obsolete. It does not mean AI has replaced Google.</p>
         <p>It means the web is becoming more interpretable and search interfaces are increasingly able to handle longer questions, retrieve information from multiple sources and synthesise it into answers.</p>
 
-        <h2>Conclusion</h2>
+        <h2 id="conclusion">Conclusion</h2>
         <p>SEO is not disappearing. It is becoming harder to reduce to a checklist.</p>
         <p>Keywords still matter. Technical SEO still matters. Content still matters. Links still matter.</p>
         <p>But the deeper question I now ask when building my portfolio is:</p>
@@ -194,11 +185,6 @@ export default function SeoAiSearchBlog() {
         <p>For a performance marketer, this should feel familiar. The best campaigns are rarely built around one metric. You look at the audience, the intent, the offer, the message, the landing page, the conversion, the CRM, the sales process and the revenue.</p>
         <p>SEO is moving in a similar direction.</p>
         <p>The page still matters. But the page exists inside a much larger information system.</p>
-
-        <section className="pms-cta"><p className="pms-eyebrow">Build discoverability around real expertise</p><h2>Want your portfolio, service pages and case studies to form a clearer search ecosystem?</h2><p>I can help you audit the structure, content, technical foundation and evidence across your site.</p><div><Link to="/contact">Start a conversation</Link><Link to="/case-studies">See the case studies</Link></div></section>
-
-        <h2>Frequently asked questions</h2>
-        <div className="pms-faq">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
 
         <footer className="seo-ai-sources">
           <p>Further reading</p>
@@ -210,6 +196,5 @@ export default function SeoAiSearchBlog() {
           <a href="https://schema.org/Person" target="_blank" rel="noopener noreferrer">Schema.org: Person</a>
         </footer>
       </div>
-    </article>
-  </main>
+  </ArticleShell>
 }

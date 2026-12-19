@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/meta-ads-lead-generation-uae.md?raw'
 
@@ -68,17 +69,13 @@ function MetricCards() {
   return <section className="pms-metric-panel" aria-label="Meta Ads lead generation metrics"><div className="pms-section-label">MEASURE THE SYSTEM</div><h2>Do not let CPL become the whole strategy.</h2><div className="pms-metric-grid">{metrics.map(([metric, label, text]) => <div className="pms-metric-card" key={metric}><b>{metric}</b><strong>{label}</strong><p>{text}</p></div>)}</div></section>
 }
 
-function FAQSection() { return <section className="pms-faq" aria-labelledby="meta-faq-heading"><div className="pms-section-label">FAQ</div><h2 id="meta-faq-heading">Frequently asked questions</h2><div className="pms-faq-list">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><div><p>{answer}</p></div></details>)}</div></section> }
-
 export default function MetaAdsLeadGenerationUaeBlog() {
 
   const cleanedMarkdown = articleMarkdown.replace(/cite[^]+/g, '')
   const renderedArticle = renderMarkdown(cleanedMarkdown.replace(/^# .+\n\n/, ''))
-  return <main className="pms-blog-page"><script type="application/ld+json">{JSON.stringify(articleSchema)}</script><script type="application/ld+json">{JSON.stringify(faqSchema)}</script><article className="pms-blog-shell">
-    <header className="pms-hero"><Link to="/blog" className="pms-back">Back to all blogs</Link><p className="pms-eyebrow">META ADS · LEAD GENERATION · UAE</p><div className="pms-meta"><span>Meta Ads</span><span>•</span><span>12 min read</span><span>•</span><span>September 15, 2026</span></div><h1>Meta Ads for Lead Generation: A Practical Guide for UAE Businesses</h1><p className="pms-lede">A practical framework for using Meta Ads to attract, qualify and convert better leads instead of treating low cost per lead as the end goal.</p><div className="pms-links"><Link to="/services/meta-ads">Meta Ads</Link><Link to="/services/lead-generation">Lead Generation</Link><Link to="/blog/meta-ads-generating-leads-but-not-sales">Leads but not sales</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link></div></header>
-    <LeadFlow />
-    <div className="pms-article-grid"><aside className="pms-toc"><span>ON THIS PAGE</span><a href="#start-with-the-business-outcome">Business outcome</a><a href="#how-meta-ads-lead-generation-works">How it works</a><a href="#facebook-ads-lead-generation-versus-instagram-ads">Facebook and Instagram</a><a href="#choose-the-right-lead-capture-experience">Lead capture</a><a href="#targeting-for-uae-businesses">Targeting</a><a href="#creative-is-part-of-the-targeting-system">Creative</a><a href="#measure-more-than-cost-per-lead">Measurement</a><a href="#common-meta-ads-lead-generation-mistakes">Common mistakes</a><a href="#conclusion">Conclusion</a></aside><div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} /></div>
-    <MetricCards /><FAQSection />
-    <footer className="pms-cta"><span>META ADS LEAD GENERATION</span><h2>Build a lead system that the sales team can actually use.</h2><p>Connect offer, audience, creative, lead capture, qualification and business outcomes instead of optimising only for cheap enquiries.</p><div><Link to="/services/meta-ads">Explore Meta Ads</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-  </article></main>
+  return <ArticleShell category={"Meta Ads"} title={"Meta Ads for Lead Generation: A Practical Guide for UAE Businesses"} lede={"A practical framework for using Meta Ads to attract, qualify and convert better leads instead of treating low cost per lead as the end goal."} published="2026-09-15" readTime={"12 min read"} toc={[{"id": "start-with-the-business-outcome", "label": "Business outcome"}, {"id": "how-meta-ads-lead-generation-works", "label": "How it works"}, {"id": "facebook-ads-lead-generation-versus-instagram-ads", "label": "Facebook and Instagram"}, {"id": "choose-the-right-lead-capture-experience", "label": "Lead capture"}, {"id": "targeting-for-uae-businesses", "label": "Targeting"}, {"id": "creative-is-part-of-the-targeting-system", "label": "Creative"}, {"id": "measure-more-than-cost-per-lead", "label": "Measurement"}, {"id": "common-meta-ads-lead-generation-mistakes", "label": "Common mistakes"}, {"id": "conclusion", "label": "Conclusion"}]} faq={faq} cta={{ title: "Build a lead system that the sales team can actually use.", text: "Connect offer, audience, creative, lead capture, qualification and business outcomes instead of optimising only for cheap enquiries." }} topics={<><Link to="/services/meta-ads">Meta Ads</Link><Link to="/services/lead-generation">Lead Generation</Link><Link to="/blog/meta-ads-generating-leads-but-not-sales">Leads but not sales</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link></>} before={<div className="article-before"><LeadFlow /></div>} after={<div className="article-after"><MetricCards /></div>}>
+    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

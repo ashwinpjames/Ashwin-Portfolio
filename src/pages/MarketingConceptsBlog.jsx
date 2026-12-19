@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleCta } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 
 const concepts = [
@@ -65,34 +66,38 @@ function ConceptVisual({ concept }) {
 
 export default function MarketingConceptsBlog() {
   return (
-    <main className="pms-blog-page">
-      <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-      <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-      <article className="pms-blog-shell">
-        <header className="pms-hero">
-          <Link to="/blog" className="pms-back">Back to all blogs</Link>
-          <p className="pms-eyebrow">MARKETING · BEHAVIOURAL SCIENCE · PERFORMANCE</p>
-          <div className="pms-meta"><span>Marketing Psychology</span><span>•</span><span>22 min read</span><span>•</span><span>August 24, 2026</span></div>
-          <h1>17 Marketing Psychology Concepts Every Modern Marketer Should Know</h1>
-          <p className="pms-lede">Marketing gets more interesting when you stop asking only what should I run and start asking why a person might notice, remember, choose or act. Here are 17 concepts worth understanding, with practical examples and visual models.</p>
-          <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/case-studies">View case studies</Link></div>
-        </header>
-
-        <div className="pms-content">
+    <ArticleShell faq={faq} toc={[{"id": "how-to-use-this-article", "label": "How to use this article"}, {"id": "the-17-concepts-at-a-glance", "label": "The 17 concepts at a glance"}, {"id": "how-these-principles-connect-to-performance-marketing", "label": "How these principles connect to performance marketing"}, {"id": "five-mistakes-marketers-should-avoid", "label": "Five mistakes marketers should avoid"}, {"id": "a-practical-checklist", "label": "A practical checklist"}, {"id": "the-bigger-lesson", "label": "The bigger lesson"}, {"id": "sources-and-research-notes", "label": "Sources and research notes"}]} category={"Marketing Psychology"} title={"17 Marketing Psychology Concepts Every Modern Marketer Should Know"} lede={"Marketing gets more interesting when you stop asking only what should I run and start asking why a person might notice, remember, choose or act. Here are 17 concepts worth understanding, with practical examples and visual models."} published="2026-08-24" readTime={"22 min read"} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/case-studies">View case studies</Link></>}>
+    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+    <div className="pms-content">
           <p className="marketing-concepts-opening">A marketer can know Meta Ads, Google Ads, analytics and CRO and still misunderstand the person on the other side of the screen.</p>
           <p>Platforms tell us what happened. Behavioural science can help us form better hypotheses about why people noticed something, remembered it, evaluated an option or decided to act.</p>
           <p>This is not a collection of psychological tricks. A behavioural principle is useful when it helps us understand a customer, create a clearer experience and test a meaningful business hypothesis.</p>
 
           <div className="marketing-concepts-principle"><span>THE CORE IDEA</span><strong>Use psychology to improve the decision environment, not to manipulate people into decisions they would not otherwise want to make.</strong><p>The strongest applications reduce friction, clarify value, improve memory or make the next step easier to understand.</p></div>
 
-          <h2>How to use this article</h2>
+          <h2 id="how-to-use-this-article">How to use this article</h2>
           <p>Each concept is explained through four layers: what it means, what it could look like in marketing, how a performance marketer might apply it, and what should be tested.</p>
           <div className="marketing-concepts-test"><div><span>CONCEPT</span><strong>Understand the principle</strong></div><div><span>EXAMPLE</span><strong>Translate it into marketing</strong></div><div><span>APPLICATION</span><strong>Build a practical hypothesis</strong></div><div><span>MEASURE</span><strong>Test the business outcome</strong></div></div>
 
-          <h2>The 17 concepts at a glance</h2>
+          <h2 id="the-17-concepts-at-a-glance">The 17 concepts at a glance</h2>
           <div className="marketing-concepts-grid">{concepts.map(c => <section key={c.n}><span>{c.n}</span><h3>{c.title}</h3><p>{c.definition}</p></section>)}</div>
 
-          {concepts.map(c => (
+          {concepts.slice(0, 8).map(c => (
+            <section className="marketing-psych-section" key={c.n}>
+              <div className="marketing-psych-number">{c.n}</div>
+              <h2>{c.title}</h2>
+              <p><strong>What it means:</strong> {c.definition}</p>
+              <ConceptVisual concept={c} />
+              <div className="marketing-concepts-scenarios">
+                <div><span>MARKETING EXAMPLE</span><h3>What it could look like</h3><p>{c.example}</p></div>
+                <div><span>PERFORMANCE APPLICATION</span><h3>How to use it responsibly</h3><p>{c.application}</p></div>
+              </div>
+              <div className="marketing-concepts-measure"><strong>What to test</strong><span>{c.test}</span></div>
+            </section>
+          ))}
+          <ArticleCta variant="mid" />
+          {concepts.slice(8).map(c => (
             <section className="marketing-psych-section" key={c.n}>
               <div className="marketing-psych-number">{c.n}</div>
               <h2>{c.title}</h2>
@@ -106,13 +111,13 @@ export default function MarketingConceptsBlog() {
             </section>
           ))}
 
-          <h2>How these principles connect to performance marketing</h2>
+          <h2 id="how-these-principles-connect-to-performance-marketing">How these principles connect to performance marketing</h2>
           <p>Behavioural principles become more useful when connected to the actual funnel rather than treated as isolated tricks.</p>
           <div className="marketing-concepts-chain"><span>Customer insight</span><b>→</b><span>Positioning</span><b>→</b><span>Frame</span><b>→</b><span>Creative</span><b>→</b><span>Landing page</span><b>→</b><span>Choice</span><b>→</b><span>Conversion</span><b>→</b><span>CRM</span><b>→</b><span>Revenue</span></div>
           <p>For example, a lead generation campaign may use framing to clarify the problem, processing fluency to simplify the landing page, choice architecture to make the next step clearer and loss aversion to explain a genuine cost of delaying action.</p>
           <p>The real test is not whether the page looks more persuasive. It is whether qualified conversion and downstream commercial outcomes improve.</p>
 
-          <h2>Five mistakes marketers should avoid</h2>
+          <h2 id="five-mistakes-marketers-should-avoid">Five mistakes marketers should avoid</h2>
           <div className="marketing-concepts-final">
             <strong>Do not treat every psychology principle as equally established science.</strong>
             <strong>Do not manufacture scarcity, mistakes, urgency or fear.</strong>
@@ -121,7 +126,7 @@ export default function MarketingConceptsBlog() {
             <strong>Do not confuse a memorable experience with a profitable customer journey.</strong>
           </div>
 
-          <h2>A practical checklist</h2>
+          <h2 id="a-practical-checklist">A practical checklist</h2>
           <div className="marketing-concepts-checklist">
             <div><span>01</span><p><strong>What customer problem are we solving?</strong> Psychology should support a real customer need.</p></div>
             <div><span>02</span><p><strong>What behaviour are we trying to change?</strong> Attention, comprehension, consideration, conversion or retention?</p></div>
@@ -131,14 +136,14 @@ export default function MarketingConceptsBlog() {
             <div><span>06</span><p><strong>Could the tactic reduce trust?</strong> If it depends on deception, fake scarcity or hidden information, reconsider it.</p></div>
           </div>
 
-          <h2>The bigger lesson</h2>
+          <h2 id="the-bigger-lesson">The bigger lesson</h2>
           <p>The strongest marketers do not memorise psychology principles so they can sprinkle them across landing pages.</p>
           <p>They use behavioural ideas to ask better questions: Why did people stop here? Why did they choose this option? Why did they remember this message? Why did they abandon the form?</p>
           <p>That mindset is especially useful in performance marketing because the feedback loop is measurable. A behavioural hypothesis can become a creative test, landing page experiment or funnel change, and the result can be connected to the commercial outcome.</p>
 
-          <div className="pms-cta"><h2>Use psychology to improve decisions, not to replace them.</h2><p>The goal is not to find a magic trigger. It is to understand people well enough to create clearer offers, better experiences and stronger experiments.</p><div><Link to="/services/performance-marketing-services">Explore performance marketing</Link><Link to="/blog">Read more insights</Link></div></div>
+          
 
-          <h2>Sources and research notes</h2>
+          <h2 id="sources-and-research-notes">Sources and research notes</h2>
           <div className="marketing-concepts-sources">
             <p>Goal Gradient Effect</p><a href="https://journals.sagepub.com/doi/full/10.1509/jmkr.43.1.39" target="_blank" rel="noreferrer">Kivetz, Urminsky and Zheng, Journal of Marketing Research</a>
             <p>Von Restorff Effect</p><a href="https://pubmed.ncbi.nlm.nih.gov/24203592/" target="_blank" rel="noreferrer">Hunt, Psychonomic Bulletin and Review</a>
@@ -150,11 +155,7 @@ export default function MarketingConceptsBlog() {
             <p>Endowment Effect</p><a href="https://pubmed.ncbi.nlm.nih.gov/33816642/" target="_blank" rel="noreferrer">Research examining ownership, market beliefs and valuation</a>
           </div>
           <p className="marketing-concepts-note"><strong>Research note:</strong> Some labels in this article are established psychological effects, while others are marketing heuristics or modern industry language. Vibe Branding is treated as a branding practice rather than a validated psychological law. The Rule of Seven is treated as a popular heuristic, not a universal empirical threshold.</p>
-
-          <h2>FAQ</h2>
-          <div className="pms-faq">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
         </div>
-      </article>
-    </main>
+  </ArticleShell>
   )
 }

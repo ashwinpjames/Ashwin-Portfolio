@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/crm-data-for-paid-ads.md?raw'
 
@@ -92,23 +93,9 @@ export default function CrmDataForPaidAdsBlog() {
   const cleanedMarkdown = articleMarkdown.replace(/cite[^]+/g, '').replace(/url[^]*/g, '')
   const renderedArticle = renderMarkdown(cleanedMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Performance Marketing"} title={"How CRM Data Can Improve Meta and Google Ads Optimisation"} lede={"Learn how CRM data for paid ads connects lead quality, first party data and campaign optimisation across Meta Ads and Google Ads."} published="2026-09-15" readTime={"14 min read"} toc={[{"id": "what-crm-data-changes-about-paid-advertising", "label": "The CRM feedback loop"}, {"id": "how-crm-data-can-improve-meta-ads-optimisation", "label": "Meta Ads"}, {"id": "how-crm-data-can-improve-google-ads-optimisation", "label": "Google Ads"}, {"id": "the-most-important-decision-what-should-count-as-a-conversion", "label": "Choosing conversion events"}, {"id": "a-practical-campaign-optimisation-framework", "label": "Optimisation framework"}, {"id": "common-mistakes-with-crm-data-for-paid-ads", "label": "Common mistakes"}, {"id": "conclusion", "label": "Conclusion"}]} cta={{ title: "Optimise for what happens after the lead.", text: "Connect paid media, CRM qualification and customer outcomes so campaign decisions are based on business value rather than lead volume alone." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/blog/crm-lead-tracking-paid-ads">CRM Lead Tracking</Link><Link to="/blog/conversion-tracking-performance-marketing">Conversion Tracking</Link><Link to="/blog/google-ads-lead-quality">Google Ads Lead Quality</Link></>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">PERFORMANCE MARKETING · CRM · ANALYTICS</p>
-        <div className="pms-meta"><span>Performance Marketing</span><span>•</span><span>14 min read</span><span>•</span><span>September 15, 2026</span></div>
-        <h1>How CRM Data Can Improve Meta and Google Ads Optimisation</h1>
-        <p className="pms-lede">Learn how CRM data for paid ads connects lead quality, first party data and campaign optimisation across Meta Ads and Google Ads.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/blog/crm-lead-tracking-paid-ads">CRM Lead Tracking</Link><Link to="/blog/conversion-tracking-performance-marketing">Conversion Tracking</Link><Link to="/blog/google-ads-lead-quality">Google Ads Lead Quality</Link></div>
-      </header>
-      <div className="pms-article-grid">
-        <aside className="pms-toc"><span>ON THIS PAGE</span><a href="#what-crm-data-changes-about-paid-advertising">The CRM feedback loop</a><a href="#how-crm-data-can-improve-meta-ads-optimisation">Meta Ads</a><a href="#how-crm-data-can-improve-google-ads-optimisation">Google Ads</a><a href="#the-most-important-decision-what-should-count-as-a-conversion">Choosing conversion events</a><a href="#a-practical-campaign-optimisation-framework">Optimisation framework</a><a href="#common-mistakes-with-crm-data-for-paid-ads">Common mistakes</a><a href="#conclusion">Conclusion</a></aside>
-        <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      </div>
-      <footer className="pms-cta"><span>CRM DATA FOR PAID ADS</span><h2>Optimise for what happens after the lead.</h2><p>Connect paid media, CRM qualification and customer outcomes so campaign decisions are based on business value rather than lead volume alone.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-    </article>
-  </main>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

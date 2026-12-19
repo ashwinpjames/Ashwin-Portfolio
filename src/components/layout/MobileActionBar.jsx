@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { emailAddress, whatsappUrl } from '../../utils/contact.js'
+import { calendlyUrl, whatsappUrl } from '../../utils/contact.js'
 
 export default function MobileActionBar() {
   const [visible, setVisible] = useState(false)
@@ -10,5 +10,5 @@ export default function MobileActionBar() {
     window.addEventListener('resize', update, { passive: true })
     return () => { window.removeEventListener('scroll', update); window.removeEventListener('resize', update) }
   }, [])
-  return <div className={`mobile-action-bar${visible ? ' is-visible' : ''}`} aria-hidden={!visible}><a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">WhatsApp</a><a href={`mailto:${emailAddress}`} aria-label="Send email">Email</a></div>
+  return <div className={`mobile-action-bar${visible ? ' is-visible' : ''}`} aria-hidden={!visible}><a className="is-primary" href={calendlyUrl} target="_blank" rel="noreferrer" data-cta="mobile-book">Book a call</a><a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp" data-cta="mobile-whatsapp">WhatsApp</a></div>
 }

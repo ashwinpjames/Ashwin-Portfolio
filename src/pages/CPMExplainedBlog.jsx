@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml, tocFromHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/cpm-explained.md?raw'
 
@@ -109,52 +110,15 @@ function VisualCard({ item }) {
   )
 }
 
-function FAQSection() {
-  return (
-    <section className="pms-faq" aria-labelledby="cpm-faq-heading">
-      <div className="cpm-faq-heading">
-        <span>FAQ</span>
-        <h2 id="cpm-faq-heading">Frequently asked questions</h2>
-        <p>Practical answers to common questions about diagnosing Meta Ads CPM.</p>
-      </div>
-      <div className="pms-faq-list">
-        {faq.map(([question, answer]) => (
-          <details className="cpm-faq-item" key={question}>
-            <summary>{question}<span aria-hidden="true">+</span></summary>
-            <div className="cpm-faq-answer"><p>{answer}</p></div>
-          </details>
-        ))}
-      </div>
-    </section>
-  )
-}
 
 export default function CPMExplainedBlog() {
   const body = articleMarkdown.replace(/^# .+\n\n/, '')
   const renderedArticle = renderMarkdown(body)
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Meta Ads"} title={"Why Is Your Meta Ads CPM So High? A Data-Driven Diagnostic Framework"} lede={"A practical framework for understanding Meta's ad auction, diagnosing rising CPM and connecting impression costs with qualified lead acquisition."} published="2026-11-04" readTime={"14 min read"} toc={tocFromHtml(renderedArticle)} faq={faq} cta={{ title: "Measure the cost of acquisition, not impressions alone.", text: "Connect paid advertising, conversion tracking and CRM outcomes to understand what your campaigns actually deliver." }} topics={<><Link to="/services/meta-ads">Meta Ads</Link><Link to="/resources">Explore resources</Link></>} before={<div className="article-before"><section className="cpm-visual-grid" aria-label="Meta Ads CPM diagnostic summary">
+        {visuals.map(item => <VisualCard key={item.label} item={item} />)}
+      </section></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">META ADS · PAID ACQUISITION · ANALYTICS</p>
-        <div className="pms-meta"><span>Meta Ads</span><span>•</span><span>14 min read</span><span>•</span><span>November 4, 2026</span></div>
-        <h1>Why Is Your Meta Ads CPM So High? A Data-Driven Diagnostic Framework</h1>
-        <p className="pms-lede">A practical framework for understanding Meta's ad auction, diagnosing rising CPM and connecting impression costs with qualified lead acquisition.</p>
-        <div className="pms-links"><Link to="/services/meta-ads">Meta Ads</Link><Link to="/resources">Explore resources</Link></div>
-      </header>
-      <section className="cpm-visual-grid" aria-label="Meta Ads CPM diagnostic summary">
-        {visuals.map(item => <VisualCard key={item.label} item={item} />)}
-      </section>
-      <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      <FAQSection />
-      <footer className="pms-cta">
-        <span>PERFORMANCE MARKETING</span>
-        <h2>Measure the cost of acquisition, not impressions alone.</h2>
-        <p>Connect paid advertising, conversion tracking and CRM outcomes to understand what your campaigns actually deliver.</p>
-        <div><Link to="/">Performance Marketing Specialist</Link><Link to="/case-studies">Explore case studies</Link><Link to="/blog">Read more insights</Link></div>
-      </footer>
-    </article>
-  </main>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

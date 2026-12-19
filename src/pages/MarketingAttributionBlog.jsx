@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/why-attribution-matters-performance-marketing.md?raw'
 
@@ -92,23 +93,9 @@ export default function MarketingAttributionBlog() {
   const cleanedMarkdown = articleMarkdown.replace(/cite[^]+/g, '').replace(/url[^]*/g, '')
   const renderedArticle = renderMarkdown(cleanedMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Performance Marketing"} title={"Why Attribution Matters in Performance Marketing"} lede={"Understand marketing attribution, attribution models and how attribution should influence performance marketing decisions."} published="2026-09-15" readTime={"14 min read"} toc={[{"id": "what-marketing-attribution-actually-means", "label": "What attribution means"}, {"id": "why-attribution-matters-in-performance-marketing", "label": "Why it matters"}, {"id": "attribution-models-the-main-approaches-marketers-should-understand", "label": "Attribution models"}, {"id": "why-no-attribution-model-should-be-treated-as-absolute-truth", "label": "Why models are not truth"}, {"id": "attribution-and-the-difference-between-conversion-and-business-outcome", "label": "Business outcomes"}, {"id": "attribution-vs-incrementality", "label": "Attribution vs incrementality"}, {"id": "a-practical-attribution-framework-for-performance-marketers", "label": "Practical framework"}, {"id": "conclusion", "label": "Conclusion"}]} cta={{ title: "Measure the journey, not just the final click.", text: "Use attribution as a decision framework while connecting acquisition data with lead quality, customers and business outcomes." }} topics={<><Link to="/blog/conversion-tracking-performance-marketing">Conversion Tracking</Link><Link to="/blog/ga4-performance-marketing">GA4 for Performance Marketers</Link><Link to="/blog/crm-data-for-paid-ads">CRM Data for Paid Ads</Link><Link to="/blog/paid-advertising-roi">Paid Advertising ROI</Link></>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">PERFORMANCE MARKETING · ANALYTICS · ATTRIBUTION</p>
-        <div className="pms-meta"><span>Performance Marketing</span><span>•</span><span>14 min read</span><span>•</span><span>September 15, 2026</span></div>
-        <h1>Why Attribution Matters in Performance Marketing</h1>
-        <p className="pms-lede">Understand marketing attribution, attribution models and how attribution should influence performance marketing decisions.</p>
-        <div className="pms-links"><Link to="/blog/conversion-tracking-performance-marketing">Conversion Tracking</Link><Link to="/blog/ga4-performance-marketing">GA4 for Performance Marketers</Link><Link to="/blog/crm-data-for-paid-ads">CRM Data for Paid Ads</Link><Link to="/blog/paid-advertising-roi">Paid Advertising ROI</Link></div>
-      </header>
-      <div className="pms-article-grid">
-        <aside className="pms-toc"><span>ON THIS PAGE</span><a href="#what-marketing-attribution-actually-means">What attribution means</a><a href="#why-attribution-matters-in-performance-marketing">Why it matters</a><a href="#attribution-models-the-main-approaches-marketers-should-understand">Attribution models</a><a href="#why-no-attribution-model-should-be-treated-as-absolute-truth">Why models are not truth</a><a href="#attribution-and-the-difference-between-conversion-and-business-outcome">Business outcomes</a><a href="#attribution-vs-incrementality">Attribution vs incrementality</a><a href="#a-practical-attribution-framework-for-performance-marketers">Practical framework</a><a href="#conclusion">Conclusion</a></aside>
-        <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      </div>
-      <footer className="pms-cta"><span>MARKETING ATTRIBUTION</span><h2>Measure the journey, not just the final click.</h2><p>Use attribution as a decision framework while connecting acquisition data with lead quality, customers and business outcomes.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-    </article>
-  </main>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

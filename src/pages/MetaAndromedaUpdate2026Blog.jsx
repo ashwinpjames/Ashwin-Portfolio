@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleCta } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import ashwinPortrait from '../assets/ashwin-home-portrait.webp'
 
@@ -35,28 +36,33 @@ export default function MetaAndromedaUpdate2026Blog() {
     mainEntityOfPage: 'https://www.ashwinjames.com/blog/meta-andromeda-update-2026',
   }
 
-  return <main className="pms-blog-page">
+  return <ArticleShell faq={faqs} toc={[{"id": "first-what-does-andromeda-actually-do", "label": "First, what does Andromeda actually do?"}, {"id": "what-changed-in-the-october-2026-update", "label": "What changed in the October 2026 update?"}, {"id": "what-do-metas-reported-performance-figures-mean", "label": "What do Meta’s reported performance figures mean?"}, {"id": "what-should-advertisers-change-in-response", "label": "What should advertisers change in response?"}, {"id": "creative-diversity-think-in-concepts-not-cosmetic-variations", "label": "Creative diversity: think in concepts, not cosmetic variations"}, {"id": "do-not-make-these-five-mistakes", "label": "Do not make these five mistakes"}, {"id": "a-practical-testing-framework-for-the-next-30-days", "label": "A practical testing framework for the next 30 days"}, {"id": "how-this-fits-into-a-broader-meta-ads-system", "label": "How this fits into a broader Meta Ads system"}, {"id": "sources-and-further-reading", "label": "Sources and further reading"}]} category={"Meta Ads"} title={"Meta Andromeda Update 2026: What Changed and What Advertisers Should Do"} lede={"Meta has introduced a next-generation version of Andromeda, its personalised ads retrieval engine. Here is what Meta actually announced, what it means for advertisers, and what should change in your creative and measurement approach."} published="2026-11-04" readTime={"10 min read"} after={<div className="article-after"><section className="andromeda-author" aria-labelledby="andromeda-author-title">
+        <img
+          className="andromeda-author-photo"
+          src={ashwinPortrait}
+          alt="Ashwin James, UAE-based performance marketing specialist"
+          loading="lazy"
+          decoding="async"
+        />
+        <div className="andromeda-author-copy">
+          <p className="pms-eyebrow">ABOUT THE AUTHOR</p>
+          <h2 id="andromeda-author-title">Ashwin James</h2>
+          <p>UAE-based performance marketing professional working across paid acquisition, lead generation, CRM workflows, analytics and conversion optimization.</p>
+          <Link to="/">Explore my performance marketing work <span aria-hidden="true">→</span></Link>
+        </div>
+      </section></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">← Back to all blogs</Link>
-        <p className="pms-eyebrow">META ADS · PLATFORM UPDATE</p>
-        <div className="pms-meta"><span>Meta Ads</span><span>•</span><span>10 min read</span><span>•</span><span>Updated November 2026</span></div>
-        <h1>Meta Andromeda Update 2026: What Changed and What Advertisers Should Do</h1>
-        <p className="pms-lede">Meta has introduced a next-generation version of Andromeda, its personalised ads retrieval engine. Here is what Meta actually announced, what it means for advertisers, and what should change in your creative and measurement approach.</p>
-      </header>
-
-      <div className="pms-content">
+    <div className="pms-content">
         <p>Meta advertising has become increasingly dependent on machine learning to decide which ads are considered relevant to each person. On 28 October 2026, Meta published a technical update explaining the next generation of <strong>Andromeda</strong>, the retrieval system that helps select candidate ads before the later ranking stages.</p>
         <p>This is worth understanding, but it is also worth separating the engineering announcement from the advice circulating around it. Meta has described changes to its retrieval architecture and infrastructure. It has not announced a new campaign objective, a mandatory Ads Manager setting, or a universal number of creatives every advertiser must upload.</p>
 
         <div className="algorithm-callout"><strong>The short version</strong><p>Andromeda is the retrieval layer, not the entire Meta Ads algorithm. The October 2026 update makes that retrieval layer more capable and efficient. Advertisers cannot configure Andromeda directly, but they can improve the quality and diversity of the ads, offers and conversion signals they provide to the system.</p></div>
 
-        <h2>First, what does Andromeda actually do?</h2>
+        <h2 id="first-what-does-andromeda-actually-do">First, what does Andromeda actually do?</h2>
         <p>Meta’s ad recommendation process has multiple stages. Retrieval is an early stage: it narrows a very large pool of eligible ads to a smaller group of candidates that are worth evaluating more deeply. Later ranking systems assess those candidates and help determine which ad is ultimately shown.</p>
         <p>That distinction matters. Andromeda does not independently decide every aspect of campaign delivery, nor does it replace the auction. It improves the system’s ability to find relevant candidate ads at scale. Meta’s original December 2024 engineering announcement described Andromeda as a personalised ads retrieval engine designed to work with the growth in ad candidates and creative variations. <a href="https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/" target="_blank" rel="noreferrer">Read Meta’s original Andromeda announcement</a>.</p>
 
-        <h2>What changed in the October 2026 update?</h2>
+        <h2 id="what-changed-in-the-october-2026-update">What changed in the October 2026 update?</h2>
         <p>Meta’s 28 October 2026 engineering article describes a redesigned retrieval system built through closer co-design of the machine-learning model, serving system and GPU hardware. Three parts of the update are especially relevant.</p>
         <figure className="andromeda-figure">
           <img src="/images/meta-andromeda-moe-architecture.webp" alt="Diagram of Meta Andromeda's Mixture-of-Experts retrieval architecture, showing user signals, specialised user experts, contextualised ad inputs and relevance scoring." loading="lazy" decoding="async" />
@@ -83,17 +89,18 @@ export default function MetaAndromedaUpdate2026Blog() {
           <img src="/images/-%20meta-andromeda-throughput.webp" alt="Bar chart from the supplied Meta and NVIDIA collaboration graphic comparing throughput for the interaction network, index matching and end-to-end retrieval pipeline." loading="lazy" decoding="async" />
           <figcaption>Throughput comparison reproduced from the supplied Meta and NVIDIA collaboration graphic. These are component-level engineering figures, not campaign delivery metrics.</figcaption>
         </figure>
+        <ArticleCta variant="mid" />
 
 
-        <h2>What do Meta’s reported performance figures mean?</h2>
+        <h2 id="what-do-metas-reported-performance-figures-mean">What do Meta’s reported performance figures mean?</h2>
         <p>Meta says Andromeda has delivered a <strong>2.4% increase in conversions on Facebook since 2025</strong>. This is a result reported by Meta for its platform. It should not be interpreted as a guaranteed 2.4% improvement in every advertiser’s account, nor as a forecast for a specific campaign.</p>
         <p>The wider point is that Meta is investing in more accurate and efficient ad retrieval as the number of eligible ads grows, including ads created with generative AI tools. Better retrieval can help the system find stronger candidate matches. Advertiser outcomes will still depend on the offer, creative, audience eligibility, conversion event, measurement quality and the business’s ability to convert demand.</p>
 
-        <h2>What should advertisers change in response?</h2>
+        <h2 id="what-should-advertisers-change-in-response">What should advertisers change in response?</h2>
         <p>The most useful response is not to chase a rumoured algorithm trick. It is to improve the inputs and feedback loop that your team can actually control.</p>
         <div className="algorithm-takeaways"><h3>Practical implications for Meta advertisers</h3><ul>{implications.map(([title, description]) => <li key={title}><strong>{title}.</strong> {description}</li>)}</ul></div>
 
-        <h2>Creative diversity: think in concepts, not cosmetic variations</h2>
+        <h2 id="creative-diversity-think-in-concepts-not-cosmetic-variations">Creative diversity: think in concepts, not cosmetic variations</h2>
         <p>Meta’s update does not publish a required creative count. However, its description of a growing candidate pool and more capable retrieval reinforces a useful testing principle: give the system genuinely different ads to evaluate, not a large collection of near-duplicates.</p>
         <p>For one offer, distinct creative hypotheses might include:</p>
         <ul>
@@ -105,7 +112,7 @@ export default function MetaAndromedaUpdate2026Blog() {
         </ul>
         <p>This connects with the idea that <Link to="/blog/creative-is-the-new-targeting">creative can help qualify attention</Link>. The objective is not simply to generate more engagement. It is to attract the people most likely to become valuable customers.</p>
 
-        <h2>Do not make these five mistakes</h2>
+        <h2 id="do-not-make-these-five-mistakes">Do not make these five mistakes</h2>
         <ul>
           <li><strong>Do not assume Andromeda is a new campaign setting.</strong> Meta describes an underlying retrieval system, not a switch advertisers need to enable.</li>
           <li><strong>Do not treat the update as proof that targeting no longer matters.</strong> Advertiser-defined eligibility and targeting rules still play a role in which ads can be considered.</li>
@@ -114,7 +121,7 @@ export default function MetaAndromedaUpdate2026Blog() {
           <li><strong>Do not rebuild a working account based on social media speculation.</strong> Make controlled changes and compare results against a clear baseline.</li>
         </ul>
 
-        <h2>A practical testing framework for the next 30 days</h2>
+        <h2 id="a-practical-testing-framework-for-the-next-30-days">A practical testing framework for the next 30 days</h2>
         <p>Instead of changing the entire account at once, use a structured test cycle. Keep the offer, conversion event and measurement approach stable while testing a small set of genuinely different creative concepts.</p>
         <div className="algorithm-pipeline">
           <div className="algorithm-step"><span>01</span><div><h3>Establish a baseline</h3><p>Record spend, reach, frequency, CTR, CPL, qualified lead rate, contact rate and downstream sales outcomes.</p></div><strong>Days 1–3</strong></div>
@@ -124,36 +131,17 @@ export default function MetaAndromedaUpdate2026Blog() {
         </div>
         <p>This is a suggested operating framework, not a Meta-mandated learning period. Adapt the duration to your budget, conversion volume and sales cycle.</p>
 
-        <h2>How this fits into a broader Meta Ads system</h2>
+        <h2 id="how-this-fits-into-a-broader-meta-ads-system">How this fits into a broader Meta Ads system</h2>
         <p>Andromeda improves one part of the delivery infrastructure. It does not remove the need for a coherent acquisition system: clear positioning, relevant creative, a credible landing page, accurate conversion tracking, CRM feedback and sales follow-up.</p>
         <p>For a deeper explanation of retrieval, ranking and auction mechanics, read <Link to="/blog/how-meta-ads-algorithm-works">how the Meta Ads algorithm works</Link>. If you are reviewing your own account, explore my <Link to="/services/meta-ads">Meta Ads management and optimisation approach</Link> or learn more about how a <Link to="/">performance marketing specialist</Link> connects advertising with lead quality and business outcomes.</p>
 
-        <h2>Frequently asked questions</h2>
-        <div className="pms-faq">{faqs.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div>
-
-        <h2>Sources and further reading</h2>
+        <h2 id="sources-and-further-reading">Sources and further reading</h2>
         <ul>
           <li><a href="https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/" target="_blank" rel="noreferrer">Meta Engineering: Meta Andromeda, next-generation ads retrieval (28 October 2026)</a></li>
           <li><a href="https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/" target="_blank" rel="noreferrer">Meta Engineering: Original Andromeda announcement (2 December 2024)</a></li>
         </ul>
 
-        <section className="pms-cta"><p className="pms-eyebrow">Build a better acquisition system</p><h2>Meta Ads performance is bigger than the algorithm.</h2><p>Creative, conversion tracking, lead quality and sales feedback all influence the results your business gets from paid acquisition.</p><Link to="/contact">Discuss your Meta Ads strategy ↗</Link></section>
+        
       </div>
-      <section className="andromeda-author" aria-labelledby="andromeda-author-title">
-        <img
-          className="andromeda-author-photo"
-          src={ashwinPortrait}
-          alt="Ashwin James, UAE-based performance marketing specialist"
-          loading="lazy"
-          decoding="async"
-        />
-        <div className="andromeda-author-copy">
-          <p className="pms-eyebrow">ABOUT THE AUTHOR</p>
-          <h2 id="andromeda-author-title">Ashwin James</h2>
-          <p>UAE-based performance marketing professional working across paid acquisition, lead generation, CRM workflows, analytics and conversion optimization.</p>
-          <Link to="/">Explore my performance marketing work <span aria-hidden="true">→</span></Link>
-        </div>
-      </section>
-    </article>
-  </main>
+  </ArticleShell>
 }

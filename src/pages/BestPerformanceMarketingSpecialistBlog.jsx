@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleCta } from '../components/blog/ArticleShell.jsx'
 import EditorialRefresh from '../components/blog/EditorialRefresh.jsx'
 import { Link } from 'react-router-dom'
 
@@ -23,35 +24,8 @@ const faqSchema = {
   ].map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })),
 }
 
-function FAQSection() {
-  const faqs = faqSchema.mainEntity
-  return <section className="pms-faq" aria-labelledby="best-pms-faq">
-    <div className="pms-section-label">FAQ</div>
-    <h2 id="best-pms-faq">Frequently asked questions</h2>
-    <div className="pms-faq-list">
-      {faqs.map((item) => <details key={item.name}>
-        <summary>{item.name}<span aria-hidden="true">+</span></summary>
-        <div><p>{item.acceptedAnswer.text}</p></div>
-      </details>)}
-    </div>
-  </section>
-}
-
 export default function BestPerformanceMarketingSpecialistBlog() {
-  return <main className="pms-blog-page">
-    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">← Back to all blogs</Link>
-        <p className="pms-eyebrow">PERFORMANCE MARKETING · LEAD GENERATION · DUBAI</p>
-        <div className="pms-meta"><span>Marketing Strategy</span><span>•</span><span>Lead Generation</span><span>•</span><span>Dubai, UAE</span></div>
-        <h1>Best Performance Marketing Specialist: How to Choose the Right Expert in Dubai</h1>
-        <p className="pms-lede">Choosing the best performance marketing specialist is not simply about finding someone who can run advertisements. It is about finding a professional who can connect marketing spend with qualified opportunities and measurable business outcomes.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing Services</Link><Link to="/case-studies/crm-sales-qualified-lead">CRM Case Study</Link><Link to="/contact">Contact Ashwin</Link></div>
-      </header>
-
-      <section className="pms-funnel" aria-label="Performance marketing funnel">
+  return <ArticleShell readTime="10 min read" faq={faqSchema.mainEntity.map((item) => [item.name, item.acceptedAnswer.text])} toc={[{"id": "role", "label": "What does a performance marketing specialist do?"}, {"id": "qualities", "label": "7 qualities to look for in the best performance marketing specialist"}, {"id": "case-study", "label": "A real CRM case study: why lead quality matters more than volume"}, {"id": "evaluate", "label": "How to evaluate a performance marketing specialist's case studies"}, {"id": "questions", "label": "Questions to ask before hiring a performance marketing specialist in Dubai"}, {"id": "cost", "label": "What does a performance marketing specialist cost in Dubai?"}, {"id": "why-choose-a-specialist-who-understands-the-full-funnel", "label": "Why choose a specialist who understands the full funnel?"}, {"id": "conclusion", "label": "Final thoughts"}]} category={"Marketing Strategy"} title={"Best Performance Marketing Specialist: How to Choose the Right Expert in Dubai"} lede={"Choosing the best performance marketing specialist is not simply about finding someone who can run advertisements. It is about finding a professional who can connect marketing spend with qualified opportunities and measurable business outcomes."} updated="2026-11-14" cta={{ title: "Looking for a performance marketing specialist to improve your lead generation?", text: "Discuss your marketing goals, campaign challenges and opportunities for improvement." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing Services</Link><Link to="/case-studies/crm-sales-qualified-lead">CRM Case Study</Link><Link to="/contact">Contact Ashwin</Link></>} before={<div className="article-before"><section className="pms-funnel" aria-label="Performance marketing funnel">
         <div className="pms-section-label">THE FULL ACQUISITION JOURNEY</div>
         <h2>Marketing performance is bigger than the first form submission.</h2>
         <div className="pms-funnel-flow">
@@ -63,19 +37,12 @@ export default function BestPerformanceMarketingSpecialistBlog() {
             ['05', 'Business result', 'Customer · CAC · Revenue'],
           ].map(([number, title, detail], index) => <div className="pms-funnel-stage" key={number}><span>{number}</span><strong>{title}</strong><small>{detail}</small>{index < 4 && <i aria-hidden="true">→</i>}</div>)}
         </div>
-      </section>
+      </section></div>} after={<div className="article-after"><EditorialRefresh slug="best-performance-marketing-specialist" />
 
-      <div className="pms-article-grid">
-        <nav className="pms-toc" aria-label="On this page">
-          <span>ON THIS PAGE</span>
-          <a href="#role">What the role involves</a>
-          <a href="#qualities">7 qualities to look for</a>
-          <a href="#case-study">CRM case study</a>
-          <a href="#evaluate">Evaluate case studies</a>
-          <a href="#questions">Questions to ask</a>
-          <a href="#cost">Typical pricing models</a>
-          <a href="#conclusion">Final thoughts</a>
-        </nav>
+    </div>}>
+    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+    
 
         <div className="pms-content">
           <p>For businesses in Dubai and across the UAE, the distinction matters. Generating leads is only one part of the marketing process. Those leads must be relevant, qualified, contacted by the sales team and converted into customers.</p>
@@ -128,6 +95,7 @@ export default function BestPerformanceMarketingSpecialistBlog() {
           <h3>7. Clear reporting and accountability</h3>
           <p>A useful report explains what happened, why it may have happened and what should happen next. It should cover advertising spend, leads, qualified leads, conversion rates, cost per qualified lead and relevant sales outcomes.</p>
           <p>Where possible, reports should distinguish between platform reported conversions and CRM verified outcomes. The specialist should also explain the next steps, such as testing creatives, refining audience criteria, improving a landing page, correcting tracking or working with sales to improve feedback.</p>
+        <ArticleCta variant="mid" />
 
           <h2 id="case-study">A real CRM case study: why lead quality matters more than volume</h2>
           <p>In my <Link to="/case-studies/crm-sales-qualified-lead">CRM Sales Qualified Lead case study</Link>, I analysed 4,499 CRM leads recorded between August 2025 and July 2026 to understand how leads progressed through the qualification process.</p>
@@ -189,7 +157,7 @@ export default function BestPerformanceMarketingSpecialistBlog() {
           </ul>
           <p>When comparing proposals, separate the specialist's fee from the advertising budget and additional costs for creative production, landing pages, analytics implementation or CRM work. Ask for a clear scope and agree on how progress will be evaluated.</p>
 
-          <h2>Why choose a specialist who understands the full funnel?</h2>
+          <h2 id="why-choose-a-specialist-who-understands-the-full-funnel">Why choose a specialist who understands the full funnel?</h2>
           <p>A specialist who understands only advertising platform metrics may miss problems that occur after the click. A stronger approach connects audience research, creative strategy, landing page experience, tracking, CRM qualification and sales feedback.</p>
           <p>My work focuses on paid advertising and lead generation, with an emphasis on understanding how marketing activity connects to qualified opportunities. My professional experience spans five years and more than 12 brands. My approach combines campaign management with practical measurement, including UTM parameters and HubSpot CRM to help assess lead quality.</p>
           <p>The objective is not simply to generate more enquiries. It is to build a measurable process that helps businesses understand where leads originate, which prospects qualify and where improvements are needed.</p>
@@ -198,17 +166,5 @@ export default function BestPerformanceMarketingSpecialistBlog() {
           <p>Choosing the best performance marketing specialist means looking beyond advertisements, clicks and lead counts. The right professional should understand your business objectives, identify your ideal customers, build an effective acquisition strategy, measure performance accurately and investigate what happens after an enquiry enters the CRM.</p>
           <p>For businesses in Dubai, these capabilities are valuable when customer acquisition involves qualification, consultations or longer sales cycles. Review relevant case studies, ask how success is measured and ensure that marketing and sales teams agree on what makes a lead valuable.</p>
         </div>
-      </div>
-
-      <FAQSection />
-
-      <EditorialRefresh slug="best-performance-marketing-specialist" />
-<footer className="pms-cta">
-        <span>PERFORMANCE MARKETING · LEAD GENERATION</span>
-        <h2>Looking for a performance marketing specialist to improve your lead generation?</h2>
-        <p>Discuss your marketing goals, campaign challenges and opportunities for improvement.</p>
-        <div><Link to="/contact">Contact me</Link><Link to="/case-studies/crm-sales-qualified-lead">Explore the CRM case study</Link></div>
-      </footer>
-    </article>
-  </main>
+  </ArticleShell>
 }

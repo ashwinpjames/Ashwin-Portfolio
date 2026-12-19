@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import EditorialRefresh from '../components/blog/EditorialRefresh.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/crm-lead-tracking-paid-ads.md?raw'
@@ -115,32 +116,17 @@ function MeasurementCards() {
   return <section className="pms-metric-panel" aria-label="CRM measurement layers"><div className="pms-section-label">FOUR MEASUREMENT LAYERS</div><h2>Connect the metric to the decision it should improve.</h2><div className="pms-metric-grid">{cards.map(([label, title, text]) => <div className="pms-metric-card" key={label}><b>{label}</b><strong>{title}</strong><p>{text}</p></div>)}</div></section>
 }
 
-function FAQSection() {
-  return <section className="pms-faq" aria-labelledby="crm-lead-tracking-faq-heading"><div className="pms-section-label">FAQ</div><h2 id="crm-lead-tracking-faq-heading">Frequently asked questions</h2><div className="pms-faq-list">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><div><p>{answer}</p></div></details>)}</div></section>
-}
 
 export default function CrmLeadTrackingPaidAdsBlog() {
 
 
   const renderedArticle = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="pms-blog-page"><script type="application/ld+json">{JSON.stringify(articleSchema)}</script><script type="application/ld+json">{JSON.stringify(faqSchema)}</script><article className="pms-blog-shell">
-    <header className="pms-hero">
-      <Link to="/blog" className="pms-back">Back to all blogs</Link>
-      <p className="pms-eyebrow">PERFORMANCE MARKETING · CRM · LEAD QUALITY</p>
-      <div className="pms-meta"><span>Lead Gen</span><span>•</span><span>12 min read</span><span>•</span><span>September 15, 2026</span></div>
-      <h1>How to Connect Paid Ads With CRM Data for Better Lead Quality</h1>
-      <p className="pms-lede">Paid ads can generate leads without generating enough qualified opportunities. Connecting advertising data with CRM outcomes creates the feedback loop needed to optimise for lead quality, not just lead volume.</p>
-      <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/lead-generation">Lead Generation</Link><Link to="/services/hubspot-crm-integration">HubSpot CRM</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link><Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link><Link to="/case-studies/crm-sales-qualified-lead">CRM Lead Qualification Case Study</Link></div>
-    </header>
-    <CRMDataFlow />
-    <div className="pms-article-grid">
-      <aside className="pms-toc"><span>ON THIS PAGE</span><a href="#why-paid-ad-metrics-alone-can-mislead-you">Why ad metrics can mislead</a><a href="#what-crm-lead-tracking-actually-connects">What CRM tracking connects</a><a href="#the-measurement-chain-you-should-build">Measurement chain</a><a href="#where-lead-scoring-fits">Lead scoring</a><a href="#send-sales-outcomes-back-to-marketing">Sales feedback</a><a href="#how-to-diagnose-a-lead-quality-problem">Diagnosis</a><a href="#a-practical-crm-lead-tracking-dashboard">Dashboard</a><a href="#conclusion">Conclusion</a></aside>
-      <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-    </div>
-    <MeasurementCards />
-    <FAQSection />
-    <EditorialRefresh slug="crm-lead-tracking-paid-ads" />
-<footer className="pms-cta"><span>PAID ADS · CRM · SALES</span><h2>Stop optimising the lead before you know what happens after it.</h2><p>Connect acquisition, qualification and sales outcomes so your next campaign decision is based on lead quality and commercial value.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-  </article></main>
+  return <ArticleShell category={"Lead Gen"} title={"How to Connect Paid Ads With CRM Data for Better Lead Quality"} lede={"Paid ads can generate leads without generating enough qualified opportunities. Connecting advertising data with CRM outcomes creates the feedback loop needed to optimise for lead quality, not just lead volume."} published="2026-09-15" updated="2026-11-14" readTime={"12 min read"} toc={[{"id": "why-paid-ad-metrics-alone-can-mislead-you", "label": "Why ad metrics can mislead"}, {"id": "what-crm-lead-tracking-actually-connects", "label": "What CRM tracking connects"}, {"id": "the-measurement-chain-you-should-build", "label": "Measurement chain"}, {"id": "where-lead-scoring-fits", "label": "Lead scoring"}, {"id": "send-sales-outcomes-back-to-marketing", "label": "Sales feedback"}, {"id": "how-to-diagnose-a-lead-quality-problem", "label": "Diagnosis"}, {"id": "a-practical-crm-lead-tracking-dashboard", "label": "Dashboard"}, {"id": "conclusion", "label": "Conclusion"}]} faq={faq} cta={{ title: "Stop optimising the lead before you know what happens after it.", text: "Connect acquisition, qualification and sales outcomes so your next campaign decision is based on lead quality and commercial value." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/lead-generation">Lead Generation</Link><Link to="/services/hubspot-crm-integration">HubSpot CRM</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link><Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link><Link to="/case-studies/crm-sales-qualified-lead">CRM Lead Qualification Case Study</Link></>} before={<div className="article-before"><CRMDataFlow /></div>} after={<div className="article-after"><MeasurementCards />
+    
+    <EditorialRefresh slug="crm-lead-tracking-paid-ads" /></div>}>
+    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

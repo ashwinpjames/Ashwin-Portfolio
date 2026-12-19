@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml, tocFromHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/creative-is-the-new-targeting.md?raw'
 
@@ -55,30 +56,14 @@ function renderMarkdown(markdown) {
 export default function CreativeIsTheNewTargetingBlog() {
   const body = articleMarkdown.replace(/^# .+\n\n/, '').replace(/\n## Suggested Visuals[\s\S]*?\n## Suggested Internal Links/, '').replace(/\n## FAQ[\s\S]*$/, '')
   const renderedArticle = renderMarkdown(body)
-  return <main className="pms-blog-page">
-    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">PERFORMANCE MARKETING · META ADS · CREATIVE STRATEGY</p>
-        <div className="pms-meta"><span>Performance Marketing</span><span>•</span><span>12 min read</span><span>•</span><span>September 3, 2026</span></div>
-        <h1>Creative Is the New Targeting: How the Right Message Finds the Right Customer</h1>
-        <p className="pms-lede">Targeting and creative are no longer separate levers in Meta Ads. The right message can pre-qualify leads, shape response, and improve lead quality — not just CTR.</p>
-        <div className="pms-links"><span>Meta Ads</span><span>Creative Strategy</span><span>Lead Quality</span><span>Performance Marketing</span></div>
-      </header>
-      <section className="creative-targeting-angle-grid" aria-label="Creative targeting framework">
+  return <ArticleShell faq={faq} category={"Performance Marketing"} title={"Creative Is the New Targeting: How the Right Message Finds the Right Customer"} lede={"Targeting and creative are no longer separate levers in Meta Ads. The right message can pre-qualify leads, shape response, and improve lead quality — not just CTR."} published="2026-09-03" readTime={"12 min read"} toc={tocFromHtml(renderedArticle)} cta={{ title: "Stop optimizing creative for cheap attention.", text: "Write ads to attract the right attention, then measure what happens after the click." }} topics={<><span>Meta Ads</span><span>Creative Strategy</span><span>Lead Quality</span><span>Performance Marketing</span></>} before={<div className="article-before"><section className="creative-targeting-angle-grid" aria-label="Creative targeting framework">
         <div><span>01 · FILTER</span><strong>Creative filters attention.</strong><p>The message influences who stops, clicks, and converts.</p></div>
         <div><span>02 · FRAME</span><strong>Words shape self-selection.</strong><p>Spend vs. invest can attract different mindsets.</p></div>
         <div><span>03 · TEST</span><strong>Test reasons to buy.</strong><p>Strategic angles can matter more than cosmetic variants.</p></div>
         <div><span>04 · MEASURE</span><strong>Judge downstream quality.</strong><p>CTR is interest. Revenue is the outcome.</p></div>
-      </section>
-      <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      <section className="pms-faq" aria-labelledby="creative-targeting-faq-heading">
-        <p>FAQ</p><h2 id="creative-targeting-faq-heading">Frequently asked questions</h2>
-        {faq.map(([question, answer]) => <details key={question}><summary>{question}<span>+</span></summary><div><p>{answer}</p></div></details>)}
-      </section>
-      <footer className="pms-cta"><span>THE TAKEAWAY</span><h2>Stop optimizing creative for cheap attention.</h2><p>Write ads to attract the right attention, then measure what happens after the click.</p><Link to="/contact">Work with Ashwin</Link></footer>
-    </article>
-  </main>
+      </section></div>}>
+    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

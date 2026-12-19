@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml, tocFromHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/freelance-marketing-consultant-uae.md?raw'
 
@@ -100,21 +101,9 @@ export default function FreelanceMarketingConsultantUaeBlog() {
 
   const html = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Marketing Strategy"} title={"Freelance Marketing Consultant in UAE: What They Do, When You Need One and How to Choose"} lede={"A practical guide for UAE businesses that want marketing decisions connected to acquisition, lead quality, CRM, sales and revenue."} published="2026-09-09" readTime={"8 min read"} toc={tocFromHtml(html)} cta={{ title: "Need marketing that connects advertising to revenue?", text: "Let us look at your acquisition funnel, identify the biggest constraint and build a clearer path from paid traffic to qualified opportunities and customers." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/meta-ads">Meta Ads</Link><Link to="/contact">Work with Ashwin</Link></>} before={<div className="article-before"><GrowthSystemGraphic /></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">FREELANCE CONSULTING · UAE · PERFORMANCE MARKETING</p>
-        <div className="pms-meta"><span>Marketing Strategy</span><span>•</span><span>8 min read</span><span>•</span><span>September 9, 2026</span></div>
-        <h1>Freelance Marketing Consultant in UAE: What They Do, When You Need One and How to Choose</h1>
-        <p className="pms-lede">A practical guide for UAE businesses that want marketing decisions connected to acquisition, lead quality, CRM, sales and revenue.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/meta-ads">Meta Ads</Link><Link to="/contact">Work with Ashwin</Link></div>
-      </header>
-      <GrowthSystemGraphic />
-      <div className="pms-content"><ConsultantGraphic /><div dangerouslySetInnerHTML={{ __html: html }} /><MeasurementGraphic /></div>
-      <footer className="pms-cta"><span>FREELANCE MARKETING CONSULTING · UAE</span><h2>Need marketing that connects advertising to revenue?</h2><p>Let us look at your acquisition funnel, identify the biggest constraint and build a clearer path from paid traffic to qualified opportunities and customers.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-    </article>
-  </main>
+    <div className="pms-content"><ConsultantGraphic /><ArticleHtml html={html} /><MeasurementGraphic /></div>
+  </ArticleShell>
 }

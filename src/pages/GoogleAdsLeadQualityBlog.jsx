@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/google-ads-lead-quality.md?raw'
 
@@ -169,22 +170,6 @@ function QualityCards() {
   )
 }
 
-function FAQSection() {
-  return (
-    <section className="pms-faq" aria-labelledby="google-ads-lead-quality-faq-heading">
-      <div className="pms-section-label">FAQ</div>
-      <h2 id="google-ads-lead-quality-faq-heading">Frequently asked questions</h2>
-      <div className="pms-faq-list">
-        {faq.map(([question, answer]) => (
-          <details key={question}>
-            <summary>{question}<span aria-hidden="true">+</span></summary>
-            <div><p>{answer}</p></div>
-          </details>
-        ))}
-      </div>
-    </section>
-  )
-}
 
 export default function GoogleAdsLeadQualityBlog() {
 
@@ -192,58 +177,14 @@ export default function GoogleAdsLeadQualityBlog() {
   const renderedArticle = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
 
   return (
-    <main className="pms-blog-page">
-      <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-      <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-      <article className="pms-blog-shell">
-        <header className="pms-hero">
-          <Link to="/blog" className="pms-back">Back to all blogs</Link>
-          <p className="pms-eyebrow">GOOGLE ADS · LEAD QUALITY · CONVERSION OPTIMISATION</p>
-          <div className="pms-meta"><span>Google Ads</span><span>•</span><span>14 min read</span><span>•</span><span>September 15, 2026</span></div>
-          <h1>How to Optimise Google Ads for Qualified Leads Instead of More Leads</h1>
-          <p className="pms-lede">A practical framework for improving lead quality by aligning search intent, ad messaging, landing pages, qualification, conversion tracking and CRM outcomes.</p>
-          <div className="pms-links">
-            <Link to="/services/google-ads">Google Ads</Link>
+    <ArticleShell category={"Google Ads"} title={"How to Optimise Google Ads for Qualified Leads Instead of More Leads"} lede={"A practical framework for improving lead quality by aligning search intent, ad messaging, landing pages, qualification, conversion tracking and CRM outcomes."} published="2026-09-15" readTime={"14 min read"} toc={[{"id": "the-real-problem-with-optimising-for-lead-volume", "label": "Lead volume"}, {"id": "what-counts-as-a-qualified-lead", "label": "Qualified lead"}, {"id": "1-start-with-search-intent-not-keyword-volume", "label": "Search intent"}, {"id": "2-make-the-ad-pre-qualify-the-click", "label": "Ad qualification"}, {"id": "3-match-the-landing-page-to-the-promise", "label": "Landing page"}, {"id": "5-separate-primary-conversion-signals-from-diagnostic-events", "label": "Conversion signals"}, {"id": "6-feed-qualified-lead-data-back-into-google-ads", "label": "Offline outcomes"}, {"id": "11-measure-cost-per-qualified-lead-not-only-cpl", "label": "Measurement"}, {"id": "conversion-optimisation-should-follow-the-bottleneck", "label": "Optimisation"}, {"id": "what-to-do-this-week", "label": "What to do this week"}, {"id": "conclusion", "label": "Conclusion"}]} faq={faq} cta={{ title: "Stop optimising for leads that sales cannot use.", text: "Build a measurement and optimisation system that connects paid search with qualification, sales and business outcomes." }} topics={<><Link to="/services/google-ads">Google Ads</Link>
             <Link to="/blog/google-ads-clicks-not-turning-into-leads">Why Google Ads Clicks Are Not Turning Into Leads</Link>
             <Link to="/blog/google-ads-keyword-intent">Google Ads Keyword Intent</Link>
             <Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link>
-            <Link to="/resources/lead-quality-framework">Lead Quality Framework</Link>
-          </div>
-        </header>
-
-        <QualityFlow />
-
-        <div className="pms-article-grid">
-          <aside className="pms-toc">
-            <span>ON THIS PAGE</span>
-            <a href="#the-real-problem-with-optimising-for-lead-volume">Lead volume</a>
-            <a href="#what-counts-as-a-qualified-lead">Qualified lead</a>
-            <a href="#1-start-with-search-intent-not-keyword-volume">Search intent</a>
-            <a href="#2-make-the-ad-pre-qualify-the-click">Ad qualification</a>
-            <a href="#3-match-the-landing-page-to-the-promise">Landing page</a>
-            <a href="#5-separate-primary-conversion-signals-from-diagnostic-events">Conversion signals</a>
-            <a href="#6-feed-qualified-lead-data-back-into-google-ads">Offline outcomes</a>
-            <a href="#11-measure-cost-per-qualified-lead-not-only-cpl">Measurement</a>
-            <a href="#conversion-optimisation-should-follow-the-bottleneck">Optimisation</a>
-            <a href="#what-to-do-this-week">What to do this week</a>
-            <a href="#conclusion">Conclusion</a>
-          </aside>
-          <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-        </div>
-
-        <QualityCards />
-        <FAQSection />
-
-        <footer className="pms-cta">
-          <span>GOOGLE ADS · LEAD QUALITY</span>
-          <h2>Stop optimising for leads that sales cannot use.</h2>
-          <p>Build a measurement and optimisation system that connects paid search with qualification, sales and business outcomes.</p>
-          <div>
-            <Link to="/services/google-ads">Explore Google Ads</Link>
-            <Link to="/contact">Start a Conversation</Link>
-          </div>
-        </footer>
-      </article>
-    </main>
+            <Link to="/resources/lead-quality-framework">Lead Quality Framework</Link></>} before={<div className="article-before"><QualityFlow /></div>} after={<div className="article-after"><QualityCards /></div>}>
+    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
   )
 }

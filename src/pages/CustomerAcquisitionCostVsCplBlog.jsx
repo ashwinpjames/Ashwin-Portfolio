@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import EditorialRefresh from '../components/blog/EditorialRefresh.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/customer-acquisition-cost-vs-cpl.md?raw'
@@ -97,36 +98,17 @@ function MetricCards() {
   return <section className="pms-metric-panel" aria-label="CAC and CPL principles"><div className="pms-section-label">FOUR PRACTICAL PRINCIPLES</div><h2>CPL is a signal. CAC is closer to the outcome.</h2><div className="pms-metric-grid">{cards.map(([label, title, text]) => <div className="pms-metric-card" key={label}><b>{label}</b><strong>{title}</strong><p>{text}</p></div>)}</div></section>
 }
 
-function FAQSection() {
-  return <section className="pms-faq" aria-labelledby="cac-cpl-faq"><div className="pms-section-label">FAQ</div><h2 id="cac-cpl-faq">Frequently asked questions</h2><div className="pms-faq-list">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><div><p>{answer}</p></div></details>)}</div></section>
-}
 
 export default function CustomerAcquisitionCostVsCplBlog() {
 
 
   const renderedArticle = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Performance Marketing"} title={"What Is Customer Acquisition Cost and Why Does It Matter More Than CPL?"} lede={"A low CPL can make a campaign look efficient while the business still struggles to acquire customers profitably. This guide explains why customer acquisition cost matters, how CAC differs from CPL, and how to connect paid acquisition with customer outcomes."} published="2026-09-15" updated="2026-11-14" readTime={"12 min read"} toc={[{"id": "customer-acquisition-cost-at-a-glance", "label": "CAC at a glance"}, {"id": "what-is-cpl", "label": "What is CPL?"}, {"id": "cac-vs-cpl-what-is-the-difference", "label": "CAC vs CPL"}, {"id": "why-a-lower-cpl-can-produce-a-higher-cac", "label": "Why CPL can mislead"}, {"id": "why-cac-matters-more-for-business-decisions", "label": "Why CAC matters"}, {"id": "when-cpl-is-the-right-metric-to-optimise-for", "label": "When CPL works"}, {"id": "when-cac-should-become-the-primary-business-metric", "label": "When CAC matters"}, {"id": "how-crm-data-changes-the-cac-calculation", "label": "CRM data"}, {"id": "a-practical-framework-for-deciding-what-to-optimise", "label": "Decision framework"}, {"id": "conclusion-optimise-for-customers-diagnose-with-cpl", "label": "Conclusion"}]} faq={faq} cta={{ title: "Optimise for the customer, diagnose with the lead.", text: "Connect paid acquisition, lead quality, CRM outcomes and customer economics so campaign decisions reflect the result the business actually needs." }} topics={<><Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link><Link to="/blog/cost-per-lead-vs-cost-per-customer">Cost Per Lead vs Cost Per Customer</Link><Link to="/blog/crm-lead-tracking-paid-ads">CRM Lead Tracking</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link><Link to="/services/performance-marketing-services">Performance Marketing</Link></>} before={<div className="article-before"><AcquisitionFlow /></div>} after={<div className="article-after"><MetricCards />
+      
+      <EditorialRefresh slug="customer-acquisition-cost-vs-cpl" /></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">PERFORMANCE MARKETING · ACQUISITION · CAC</p>
-        <div className="pms-meta"><span>Performance Marketing</span><span>•</span><span>12 min read</span><span>•</span><span>September 15, 2026</span></div>
-        <h1>What Is Customer Acquisition Cost and Why Does It Matter More Than CPL?</h1>
-        <p className="pms-lede">A low CPL can make a campaign look efficient while the business still struggles to acquire customers profitably. This guide explains why customer acquisition cost matters, how CAC differs from CPL, and how to connect paid acquisition with customer outcomes.</p>
-        <div className="pms-links"><Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link><Link to="/blog/cost-per-lead-vs-cost-per-customer">Cost Per Lead vs Cost Per Customer</Link><Link to="/blog/crm-lead-tracking-paid-ads">CRM Lead Tracking</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link><Link to="/services/performance-marketing-services">Performance Marketing</Link></div>
-      </header>
-      <AcquisitionFlow />
-      <div className="pms-article-grid">
-        <aside className="pms-toc"><span>ON THIS PAGE</span><a href="#customer-acquisition-cost-at-a-glance">CAC at a glance</a><a href="#what-is-cpl">What is CPL?</a><a href="#cac-vs-cpl-what-is-the-difference">CAC vs CPL</a><a href="#why-a-lower-cpl-can-produce-a-higher-cac">Why CPL can mislead</a><a href="#why-cac-matters-more-for-business-decisions">Why CAC matters</a><a href="#when-cpl-is-the-right-metric-to-optimise-for">When CPL works</a><a href="#when-cac-should-become-the-primary-business-metric">When CAC matters</a><a href="#how-crm-data-changes-the-cac-calculation">CRM data</a><a href="#a-practical-framework-for-deciding-what-to-optimise">Decision framework</a><a href="#conclusion-optimise-for-customers-diagnose-with-cpl">Conclusion</a></aside>
-        <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      </div>
-      <MetricCards />
-      <FAQSection />
-      <EditorialRefresh slug="customer-acquisition-cost-vs-cpl" />
-<footer className="pms-cta"><span>CAC · CPL · CUSTOMER ECONOMICS</span><h2>Optimise for the customer, diagnose with the lead.</h2><p>Connect paid acquisition, lead quality, CRM outcomes and customer economics so campaign decisions reflect the result the business actually needs.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-    </article>
-  </main>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

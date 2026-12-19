@@ -53,3 +53,10 @@
     transition: none;
   }
 }
+
+/* Phone bar: "Book a call" is the main action, WhatsApp sits beside it. */
+.mobile-action-bar a.is-primary {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #080d1b !important;
+}

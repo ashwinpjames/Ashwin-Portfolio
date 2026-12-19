@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml, tocFromHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/paid-ads-specialist-uae.md?raw'
 
@@ -99,21 +100,9 @@ export default function PaidAdsSpecialistUaeBlog() {
 
   const html = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Paid Advertising"} title={"Paid Ads Specialist in UAE: What They Do, What They Manage and How to Choose One"} lede={"A practical guide to paid advertising for UAE businesses, from Meta Ads and Google Ads to lead quality, CRM, sales and revenue."} published="2026-09-09" readTime={"10 min read"} toc={tocFromHtml(html)} cta={{ title: "Want paid advertising connected to real business outcomes?", text: "Let us look at your acquisition funnel, identify the biggest constraint and build a clearer path from paid traffic to qualified opportunities, customers and revenue." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/meta-ads">Meta Ads</Link><Link to="/contact">Work with Ashwin</Link></>} before={<div className="article-before"><FunnelGraphic /></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">PAID ADVERTISING · UAE · PERFORMANCE MARKETING</p>
-        <div className="pms-meta"><span>Paid Advertising</span><span>•</span><span>10 min read</span><span>•</span><span>September 9, 2026</span></div>
-        <h1>Paid Ads Specialist in UAE: What They Do, What They Manage and How to Choose One</h1>
-        <p className="pms-lede">A practical guide to paid advertising for UAE businesses, from Meta Ads and Google Ads to lead quality, CRM, sales and revenue.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/services/meta-ads">Meta Ads</Link><Link to="/contact">Work with Ashwin</Link></div>
-      </header>
-      <FunnelGraphic />
-      <div className="pms-content"><SpecialistGraphic /><div dangerouslySetInnerHTML={{ __html: html }} /><MetricsGraphic /></div>
-      <footer className="pms-cta"><span>PAID ADS SPECIALIST · UAE</span><h2>Want paid advertising connected to real business outcomes?</h2><p>Let us look at your acquisition funnel, identify the biggest constraint and build a clearer path from paid traffic to qualified opportunities, customers and revenue.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-    </article>
-  </main>
+    <div className="pms-content"><SpecialistGraphic /><ArticleHtml html={html} /><MetricsGraphic /></div>
+  </ArticleShell>
 }

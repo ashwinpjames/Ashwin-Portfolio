@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/performance-marketing-salary.md?raw'
 
@@ -95,33 +96,7 @@ export default function PerformanceMarketingSalaryBlog() {
 
   const renderedArticle = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="pms-blog-page">
-    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">PERFORMANCE MARKETING · SALARY · DUBAI</p>
-        <div className="pms-meta"><span>Performance Marketing</span><span>•</span><span>10 min read</span><span>•</span><span>September 29, 2026</span></div>
-        <h1>Is Performance Marketing a High Paying Career in 2026?</h1>
-        <p className="pms-lede">A practical guide to performance marketing salary in Dubai, career progression, essential skills and the factors that can influence earning potential.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/blog/performance-marketing-specialist-in-dubai">Performance Marketing Specialist</Link><Link to="/blog/performance-marketing-dubai">What Is Performance Marketing?</Link><Link to="/contact">Work with Ashwin</Link></div>
-      </header>
-      <div className="pms-article-grid">
-        <aside className="pms-toc">
-          <span>ON THIS PAGE</span>
-          <a href="#what-is-the-average-performance-marketing-salary-in-dubai-in-2026">Salary in Dubai</a>
-          <a href="#performance-marketing-salary-in-dubai-by-experience-and-role">Salary by experience</a>
-          <a href="#why-is-performance-marketing-a-high-paying-career">Why it can pay well</a>
-          <a href="#skills-that-can-increase-your-performance-marketing-salary">Skills</a>
-          <a href="#performance-marketing-career-opportunities-in-dubai">Career opportunities</a>
-          <a href="#how-to-increase-your-performance-marketing-salary">Increase salary</a>
-          <a href="#is-performance-marketing-a-good-long-term-career">Long term career</a>
-          <a href="#frequently-asked-questions">FAQ</a>
-        </aside>
-        <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      </div>
-      <section className="pms-metric-panel" aria-label="Performance marketing career progression">
+  return <ArticleShell faq={faq} category={"Performance Marketing"} title={"Is Performance Marketing a High Paying Career in 2026?"} lede={"A practical guide to performance marketing salary in Dubai, career progression, essential skills and the factors that can influence earning potential."} published="2026-09-29" readTime={"10 min read"} toc={[{"id": "what-is-the-average-performance-marketing-salary-in-dubai-in-2026", "label": "Salary in Dubai"}, {"id": "performance-marketing-salary-in-dubai-by-experience-and-role", "label": "Salary by experience"}, {"id": "why-is-performance-marketing-a-high-paying-career", "label": "Why it can pay well"}, {"id": "skills-that-can-increase-your-performance-marketing-salary", "label": "Skills"}, {"id": "performance-marketing-career-opportunities-in-dubai", "label": "Career opportunities"}, {"id": "how-to-increase-your-performance-marketing-salary", "label": "Increase salary"}, {"id": "is-performance-marketing-a-good-long-term-career", "label": "Long term career"}, {"id": "frequently-asked-questions", "label": "FAQ"}]} cta={{ title: "Build the skills that connect marketing activity to business outcomes.", text: "Use practical campaign experience, analytics, CRM knowledge and measurable results to build a stronger performance marketing career." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/blog/performance-marketing-specialist-in-dubai">Performance Marketing Specialist</Link><Link to="/blog/performance-marketing-dubai">What Is Performance Marketing?</Link><Link to="/contact">Work with Ashwin</Link></>} after={<div className="article-after"><section className="pms-metric-panel" aria-label="Performance marketing career progression">
         <div className="pms-section-label">CAREER PROGRESSION</div>
         <h2>Build from execution into broader commercial responsibility.</h2>
         <div className="pms-metric-grid">
@@ -131,19 +106,9 @@ export default function PerformanceMarketingSalaryBlog() {
           <div className="pms-metric-card"><b>04</b><strong>Leadership</strong><p>Own teams, planning, business economics and wider acquisition strategy.</p></div>
         </div>
       </section>
-      <section className="pms-faq" aria-labelledby="pms-salary-faq-heading">
-        <div className="pms-section-label">FAQ</div>
-        <h2 id="pms-salary-faq-heading">Frequently asked questions</h2>
-        <div className="pms-faq-list">
-          {faq.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><div><p>{answer}</p></div></details>)}
-        </div>
-      </section>
-      <footer className="pms-cta">
-        <span>PERFORMANCE MARKETING CAREER</span>
-        <h2>Build the skills that connect marketing activity to business outcomes.</h2>
-        <p>Use practical campaign experience, analytics, CRM knowledge and measurable results to build a stronger performance marketing career.</p>
-        <div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div>
-      </footer>
-    </article>
-  </main>
+      </div>}>
+    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }
