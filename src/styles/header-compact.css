@@ -17,6 +17,27 @@
 .hm-header.is-collapsed .hm-btn{animation:hm-gulp .55s cubic-bezier(.3,1.4,.6,1) .18s both}
 @keyframes hm-gulp{0%{transform:scale(1)}40%{transform:scale(1.18)}100%{transform:scale(1)}}
 
+/* Once the links have folded away the bar goes too: the logo and hamburger float over the page. */
+header.site-header.hm-header,header.site-header.hm-header.is-scrolled,header.site-header.hm-header .nav-wrap{transition:background .3s ease .2s,box-shadow .3s ease .2s,border-color .3s ease .2s}
+header.site-header.hm-header.is-collapsed,header.site-header.hm-header.is-collapsed .nav-wrap{background:transparent!important;border-color:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+header.site-header.hm-header.is-collapsed::before,header.site-header.hm-header.is-collapsed::after{display:none!important}
+/* Keep the click-through: only the logo and button take clicks while the bar is empty. */
+header.site-header.hm-header.is-collapsed:not(.has-menu-open){pointer-events:none}
+header.site-header.hm-header.is-collapsed .hm-btn{pointer-events:auto}
+/* With no bar behind them, the logo would sit on top of page text, so it fades out and the hamburger gets its own small ivory disc. */
+.hm-header .nav-wrap>.brand{transition:opacity .3s ease,transform .45s cubic-bezier(.7,0,.2,1)}
+header.site-header.hm-header.is-collapsed .nav-wrap>.brand{opacity:0;transform:translateY(-8px);pointer-events:none}
+.hm-btn::before{content:'';position:absolute;inset:0;border-radius:999px;background:rgba(251,248,243,0.86);box-shadow:0 6px 20px rgba(28,24,20,0.12),inset 0 0 0 1px rgba(28,24,20,0.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transform:scale(.6);transition:opacity .3s ease .15s,transform .45s cubic-bezier(.3,1.4,.6,1) .15s}
+.hm-header.is-collapsed:not(.has-menu-open) .hm-btn::before{opacity:1;transform:none}
+.hm-header.is-collapsed:not(.has-menu-open) .hm-btn{overflow:visible}
+.hm-header.is-collapsed .hm-btn{width:52px;height:52px;margin-right:-4px}
+.hm-header.is-collapsed .hm-btn span{right:13px}
+.hm-header.is-collapsed .hm-btn span:nth-child(1){top:18px;width:20px}
+.hm-header.is-collapsed .hm-btn span:nth-child(2){top:25px;width:26px}
+.hm-header.is-collapsed .hm-btn span:nth-child(3){top:32px;width:20px}
+@media (hover:hover){.hm-header.is-collapsed .hm-btn:hover span{width:26px}}
+.hm-header.is-collapsed .hm-btn.open span:nth-child(2){width:26px}
+
 /* Hamburger: three lines, the middle one longer. Opening slides the outer two away and keeps the middle as the close mark. */
 .hm-btn{position:relative;width:48px;height:44px;margin-right:-6px;padding:0;border:0;border-radius:.6rem;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;overflow:hidden}
 .hm-btn span{position:absolute;right:6px;height:2px;border-radius:2px;background:#1c1814;transition:transform .45s cubic-bezier(.7,0,.2,1),opacity .35s ease,width .3s ease,background .2s ease .28s}
