@@ -118,18 +118,18 @@
 }
 .about-page .about-bio-copy p {
   margin: 0 0 1.1rem;
-  color: #b9c5d9;
+  color: #4c4237;
   font-size: 1rem;
   line-height: 1.75;
 }
 .about-page .about-bio-copy a,
 .about-page .about-expertise-card a {
-  color: #a8c5ff;
+  color: #9a3c23;
   text-underline-offset: .2em;
 }
 .about-page .about-bio-copy a:focus-visible,
 .about-page .about-expertise-card a:focus-visible {
-  outline: 2px solid #93c5fd;
+  outline: 2px solid #9a3c23;
   outline-offset: 4px;
 }
 .about-page .about-expertise-grid {
@@ -141,9 +141,9 @@
 .about-page .about-expertise-card {
   min-width: 0;
   padding: clamp(1.25rem, 2.2vw, 1.75rem);
-  border: 1px solid rgba(148,163,184,.2);
+  border: 1px solid rgba(109,93,78,0.2);
   border-radius: 1rem;
-  background: rgba(20,29,48,.5);
+  background: rgba(233,223,208,0.5);
 }
 .about-page .about-expertise-card h3 {
   margin: 0 0 .75rem;
@@ -152,7 +152,7 @@
 }
 .about-page .about-expertise-card p {
   margin: 0;
-  color: #b9c5d9;
+  color: #4c4237;
   font-size: .95rem;
   line-height: 1.65;
 }
@@ -196,15 +196,15 @@
   justify-content: center;
   min-height: 145px;
   padding: clamp(1.25rem, 2vw, 1.6rem);
-  border: 1px solid rgba(148,163,184,.14);
+  border: 1px solid rgba(109,93,78,0.14);
   border-radius: 14px;
-  background: #0d1424;
+  background: #eee7dc;
   transition: border-color .2s ease, background .2s ease, transform .2s ease;
 }
 .about-page.about-editorial .about-expertise-card:hover,
 .about-page.about-editorial .about-expertise-card:focus-within {
-  border-color: rgba(125,163,232,.42);
-  background: #111c30;
+  border-color: rgba(204,80,47,0.42);
+  background: #e9e0d2;
   transform: translateY(-2px);
 }
 .about-page.about-editorial .about-expertise-card h3 {
@@ -215,17 +215,17 @@
   letter-spacing: -.025em;
 }
 .about-page.about-editorial .about-expertise-card h3 a {
-  color: #e7efff;
+  color: #27211c;
   text-decoration: none;
 }
 .about-page.about-editorial .about-expertise-card h3 a:hover {
-  color: #a8c5ff;
+  color: #9a3c23;
 }
 .about-page.about-editorial .about-expertise-card p {
   max-width: 55ch;
   font-size: clamp(.84rem, 1vw, .92rem);
   line-height: 1.65;
-  color: #aab8ce;
+  color: #584c3f;
 }
 @media (max-width: 767px) {
   .about-page.about-editorial .about-expertise-section { padding-block: 3.25rem; }

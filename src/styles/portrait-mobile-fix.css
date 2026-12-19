@@ -27,7 +27,7 @@
   .about-editorial .about-portrait-overlay {
     inset: .4rem !important;
     border-radius: 1rem !important;
-    background: linear-gradient(to bottom, rgba(12,17,43,.03) 25%, rgba(7,11,29,.08) 48%, rgba(7,11,29,.78) 68%, #070b1d 100%) !important;
+    background: linear-gradient(to bottom, rgba(236,229,216,0.03) 25%, rgba(242,236,228,0.08) 48%, rgba(242,236,228,0.78) 68%, #f2ece4 100%) !important;
   }
 
   .about-editorial .about-portrait-info {
@@ -45,7 +45,7 @@
   .about-editorial .about-portrait-quote {
     position: static !important;
     margin: 0 !important;
-    color: #f8fafc !important;
+    color: #201c17 !important;
     font-size: .78rem !important;
     line-height: 1.45 !important;
     font-weight: 700 !important;

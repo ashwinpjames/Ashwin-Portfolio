@@ -1,12 +1,12 @@
 /* Brand accent system: blue to purple gradient from the approved reference. */
 :root{
-  --brand-blue:#4F8FF7;
-  --brand-purple:#9B7BFF;
-  --brand-gradient:linear-gradient(90deg,#4F8FF7 0%,#9B7BFF 100%);
-  --brand-blue-soft:rgba(79,143,247,.18);
-  --brand-purple-soft:rgba(155,123,255,.16);
-  --color-blue:#4F8FF7;
-  --color-violet:#9B7BFF;
+  --brand-blue:#9a3c23;
+  --brand-purple:#9a3c23;
+  --brand-gradient:linear-gradient(90deg,#9a3c23 0%,#9a3c23 100%);
+  --brand-blue-soft:rgba(189,74,43,0.18);
+  --brand-purple-soft:rgba(209,87,54,0.16);
+  --color-blue:#9a3c23;
+  --color-violet:#9a3c23;
 }
 
 /* Shared accent text */
@@ -22,14 +22,14 @@
   color:transparent;
 }
 
-/* Hero headline words stay white with the existing layout and spacing. */
+/* Hero headline words stay #ffffff with the existing layout and spacing. */
 .home-hero h1.hero-headline{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:.22em;row-gap:.08em;max-width:68rem;margin:0 auto 1.5rem;padding:.08em 0 .12em}
-.home-hero h1 .hero-word{position:relative;display:inline-block;flex:0 0 auto;margin:0;padding:0;color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important;cursor:default;outline:none;white-space:nowrap}
+.home-hero h1 .hero-word{position:relative;display:inline-block;flex:0 0 auto;margin:0;padding:0;color:#1c1814!important;-webkit-text-fill-color:#1c1814!important;background:none!important;cursor:default;outline:none;white-space:nowrap}
 @media(max-width:600px){.home-hero h1.hero-headline{column-gap:.18em;row-gap:.1em;max-width:100%;padding-inline:.2rem;margin-bottom:1.25rem}.home-hero h1 .hero-word{white-space:normal}}
 
 /* Hero accent */
 .home-hero-glow{
-  background:linear-gradient(115deg,transparent 12%,rgba(79,143,247,.012) 30%,rgba(155,123,255,.022) 50%,rgba(79,143,247,.012) 70%,transparent 88%);
+  background:linear-gradient(115deg,transparent 12%,rgba(189,74,43,0.012) 30%,rgba(209,87,54,0.022) 50%,rgba(189,74,43,0.012) 70%,transparent 88%);
   filter:blur(70px);
   opacity:.55;
   box-shadow:none;
@@ -37,44 +37,44 @@
 
 /* Accent controls and navigation */
 .desktop-nav a::after{background:var(--brand-gradient)}
-.consultation-icon{background:linear-gradient(135deg,#4F8FF7,#9B7BFF)}
-.consultation-link:hover .consultation-icon{background:linear-gradient(135deg,#4F8FF7,#9B7BFF);box-shadow:0 4px 12px rgba(79,143,247,.28)}
+.consultation-icon{background:linear-gradient(135deg,#9a3c23,#9a3c23)}
+.consultation-link:hover .consultation-icon{background:var(--color-cta-hover);box-shadow:0 4px 12px rgba(189,74,43,0.28)}
 
 /* Cards, borders and interactive accents */
-.problem-grid span,.service-card .service-icon,.approach-mark{color:#4F8FF7}
-.audience-card:hover,.approach-card:hover{border-color:rgba(79,143,247,.45);background:linear-gradient(135deg,rgba(79,143,247,.05),rgba(155,123,255,.04))}
-.service-card:hover{border-color:rgba(79,143,247,.7);background:linear-gradient(135deg,rgba(79,143,247,.05),rgba(155,123,255,.04))}
-.process-card:hover{border-color:rgba(79,143,247,.55);background:linear-gradient(135deg,rgba(79,143,247,.05),rgba(155,123,255,.04))}
-.case-card:hover{border-color:rgba(79,143,247,.55)}
+.problem-grid span,.service-card .service-icon,.approach-mark{color:#9a3c23}
+.audience-card:hover,.approach-card:hover{border-color:rgba(189,74,43,0.45);background:linear-gradient(135deg,rgba(189,74,43,0.05),rgba(209,87,54,0.04))}
+.service-card:hover{border-color:rgba(189,74,43,0.7);background:linear-gradient(135deg,rgba(189,74,43,0.05),rgba(209,87,54,0.04))}
+.process-card:hover{border-color:rgba(189,74,43,0.55);background:linear-gradient(135deg,rgba(189,74,43,0.05),rgba(209,87,54,0.04))}
+.case-card:hover{border-color:rgba(189,74,43,0.55)}
 
-/* Home buttons retain the white reference treatment. */
-.home-button.primary{background:#fff;color:#050816;box-shadow:0 10px 30px rgba(79,143,247,.12)}
-.home-button.primary:hover{background:#fff}
-.home-button.secondary{border-color:rgba(79,143,247,.4)}
-.home-button.secondary:hover{border-color:rgba(155,123,255,.65)}
-.home-button:focus-visible{outline-color:#4F8FF7}
+/* Home buttons retain the #ffffff reference treatment. */
+.home-button.primary{background:var(--color-cta);color:var(--color-cta-text);box-shadow:0 10px 30px rgba(189,74,43,0.12)}
+.home-button.primary:hover{background:var(--color-cta-hover)}
+.home-button.secondary{border-color:rgba(189,74,43,0.4)}
+.home-button.secondary:hover{border-color:rgba(209,87,54,0.65)}
+.home-button:focus-visible{outline-color:#9a3c23}
 
 /* Case study graphic accent */
-.case-graph{background:linear-gradient(135deg,rgba(79,143,247,.12),rgba(155,123,255,.08),rgba(11,15,25,.7))}
-.case-graph>div:first-child span{border-color:rgba(79,143,247,.25)}
-.graph-line:after{background:linear-gradient(90deg,#4F8FF7 0%,#9B7BFF 100%);box-shadow:0 0 18px rgba(79,143,247,.28)}
+.case-graph{background:linear-gradient(135deg,rgba(189,74,43,0.12),rgba(209,87,54,0.08),rgba(242,236,228,0.7))}
+.case-graph>div:first-child span{border-color:rgba(189,74,43,0.25)}
+.graph-line:after{background:linear-gradient(90deg,#9a3c23 0%,#9a3c23 100%);box-shadow:0 0 18px rgba(189,74,43,0.28)}
 
 /* Shared links and review controls */
-.google-review-button{border-color:rgba(79,143,247,.45);background:linear-gradient(135deg,rgba(79,143,247,.14),rgba(155,123,255,.12))}
-.google-review-button:hover{border-color:rgba(155,123,255,.8);background:linear-gradient(135deg,rgba(79,143,247,.2),rgba(155,123,255,.18))}
+.google-review-button{border-color:rgba(189,74,43,0.45);background:linear-gradient(135deg,rgba(189,74,43,0.14),rgba(209,87,54,0.12))}
+.google-review-button:hover{border-color:rgba(209,87,54,0.8);background:linear-gradient(135deg,rgba(189,74,43,0.2),rgba(209,87,54,0.18))}
 
 /* Footer CTA */
-.footer-primary-cta{border-color:rgba(79,143,247,.35);background:linear-gradient(135deg,rgba(79,143,247,.14),rgba(155,123,255,.12))}
-.footer-primary-cta:hover{background:linear-gradient(135deg,rgba(79,143,247,.22),rgba(155,123,255,.2));border-color:rgba(155,123,255,.7)}
+.footer-primary-cta{border-color:rgba(189,74,43,0.35);background:linear-gradient(135deg,rgba(189,74,43,0.14),rgba(209,87,54,0.12))}
+.footer-primary-cta:hover{background:linear-gradient(135deg,rgba(189,74,43,0.22),rgba(209,87,54,0.2));border-color:rgba(209,87,54,0.7)}
 
 /* Replace the old cyan hero eyebrow treatment with the approved gradient. */
-.home-eyebrow{color:#93c5fd}
+.home-eyebrow{color:#9a3c23}
 
 /* Homepage services and expertise pill tags */
 .expertise-tags-section{padding:clamp(4rem,8vw,7rem) 0;text-align:center;position:relative}
 .expertise-tags-section h2{max-width:760px;margin:.65rem auto 1rem}
-.expertise-tags-copy{max-width:680px;margin:0 auto 2rem;color:var(--text-muted,#A1A9B8);line-height:1.75}
+.expertise-tags-copy{max-width:680px;margin:0 auto 2rem;color:var(--text-muted,#675849);line-height:1.75}
 .expertise-tags-list{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;max-width:1000px;margin:0 auto}
-.expertise-pill{display:inline-flex;text-decoration:none;cursor:pointer;align-items:center;border:1px solid rgba(79,143,247,.28);border-radius:999px;padding:.68rem 1.05rem;background:linear-gradient(135deg,rgba(79,143,247,.09),rgba(155,123,255,.07));color:#DCE7FF;font-size:.9rem;line-height:1.25;white-space:normal;transition:none}
-.expertise-pill:focus-visible{outline:2px solid #8BB8FF;outline-offset:3px}
+.expertise-pill{display:inline-flex;text-decoration:none;cursor:pointer;align-items:center;border:1px solid rgba(189,74,43,0.28);border-radius:999px;padding:.68rem 1.05rem;background:linear-gradient(135deg,rgba(189,74,43,0.09),rgba(209,87,54,0.07));color:#2c251f;font-size:.9rem;line-height:1.25;white-space:normal;transition:none}
+.expertise-pill:focus-visible{outline:2px solid #9a3c23;outline-offset:3px}
 @media(max-width:600px){.expertise-tags-section{padding:3.5rem 0}.expertise-tags-list{gap:.5rem}.expertise-pill{font-size:.82rem;padding:.58rem .82rem}}

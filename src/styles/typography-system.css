@@ -23,9 +23,9 @@ main [class*="meta"]{line-height:1.4}
 
 /* Hero headline hover styling is managed in brand-accent.css to keep spacing and colors consistent. */
 
-.blog-home-link-note{max-width:780px;margin:0 auto;padding:1.5rem 24px 2.5rem;text-align:center;color:#8f96ab;font-size:.88rem;line-height:1.72}
-.blog-home-link-note a{color:#7c86ff;font-weight:700;text-decoration:none}
-.blog-home-link-note a:hover{color:#9aa2ff}
+.blog-home-link-note{max-width:780px;margin:0 auto;padding:1.5rem 24px 2.5rem;text-align:center;color:#6e5e4f;font-size:.88rem;line-height:1.72}
+.blog-home-link-note a{color:#9a3c23;font-weight:700;text-decoration:none}
+.blog-home-link-note a:hover{color:#9a3c23}
 
 @media(max-width:767px){
   main h1{line-height:1.04;letter-spacing:-.04em}
