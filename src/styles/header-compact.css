@@ -1,35 +1,76 @@
-/* Compact header: three key links + Book a call in the bar, every page in the Menu panel. */
-.nav-actions{display:flex;align-items:center;gap:.6rem}
-.desktop-nav{gap:2rem;font-size:.92rem}
-.nav-wrap .brand,.desktop-nav a{display:inline-flex;align-items:center}
-.desktop-nav a::after{bottom:.45rem}
-.menu-button-label{display:none}
-.site-menu-panel{display:none}
+/* Header: full bar at the top of the page, folds into the hamburger on scroll, full-screen menu on click.
+   Menu animation follows the Dear Us site: the panel drops from the top, then the logo, links and CTA drop in one by one. */
 
-@media (min-width:768px){
-  .site-header .menu-button{display:inline-flex;align-items:center;gap:.5rem;width:auto;min-width:44px;height:44px;padding:0 .85rem;border:1px solid rgba(28,24,20,0.14);border-radius:.75rem;background:rgba(255,253,249,0.6);color:#1c1814;font-size:.875rem;font-weight:700;line-height:1}
-  .site-header .menu-button:hover,.site-header.has-menu-open .menu-button{background:#fffdf9;border-color:rgba(28,24,20,0.28)}
-  .site-header .menu-button svg{width:1.15rem;height:1.15rem}
-  .menu-button-label{display:inline}
-  .site-header .consultation-link{display:inline-flex;height:44px}
+.hm-header .nav-wrap{gap:1rem}
+.hm-header .brand{display:inline-flex;align-items:center;min-height:44px}
+.hm-right{position:relative;z-index:2;display:flex;align-items:center;gap:1.25rem}
+.hm-bar{display:flex;align-items:center;gap:2rem;font-size:.92rem;line-height:1.2;white-space:nowrap}
+.hm-bar a{display:inline-flex;align-items:center;min-height:44px;color:#6d5d4e;text-decoration:none;transform-origin:100% 50%;transition:opacity .32s ease,transform .5s cubic-bezier(.7,0,.2,1),color .2s ease,background .2s ease;transition-delay:calc((3 - var(--i,0)) * 45ms)}
+.hm-bar a:hover,.hm-bar a.active{color:#1c1814}
+.hm-bar a.active{text-decoration:underline;text-decoration-color:#b8482a;text-decoration-thickness:1px;text-underline-offset:.45rem}
+.hm-bar .hm-book{padding:0 1.1rem;border-radius:.75rem;background:var(--color-cta);color:var(--color-cta-text);font-weight:700;box-shadow:0 6px 18px rgba(28,24,20,0.08)}
+.hm-bar .hm-book:hover{background:var(--color-cta-hover);color:var(--color-cta-text)}
 
-  .site-menu-panel{position:absolute;top:calc(100% - .25rem);right:max(1.25rem,calc((100vw - 80rem) / 2 + 1.25rem));display:grid;grid-template-columns:1.35fr 1fr;gap:2rem;width:min(40rem,calc(100vw - 2.5rem));padding:1.75rem;border:1px solid rgba(28,24,20,0.1);border-radius:1.1rem;background:#fbf8f3;box-shadow:0 24px 60px rgba(28,24,20,0.16),0 2px 6px rgba(28,24,20,0.06);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s ease,transform .18s cubic-bezier(.2,0,0,1),visibility .18s}
-  .site-menu-panel.open{opacity:1;visibility:visible;transform:none}
-  .site-menu-eyebrow{grid-column:1/-1;margin:0 0 .6rem;color:#9a3c23;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-  .site-menu-links{display:grid;grid-template-columns:1fr 1fr;align-content:start;column-gap:1rem}
-  .site-menu-links a{display:flex;align-items:center;min-height:44px;padding:0 .7rem;margin-inline:-.7rem;border-radius:.6rem;color:#201c17;font-family:var(--font-heading);font-size:1.02rem;font-weight:700;letter-spacing:-.02em;text-decoration:none}
-  .site-menu-links a:hover{background:rgba(28,24,20,0.05)}
-  .site-menu-links a.active{color:#a64126}
-  .site-menu-contact{display:flex;flex-direction:column;align-items:flex-start;gap:.15rem;padding-left:2rem;border-left:1px solid rgba(28,24,20,0.1)}
-  .site-menu-contact a{display:flex;align-items:center;min-height:40px;color:#41372e;font-size:.85rem;text-decoration:none;overflow-wrap:anywhere}
-  .site-menu-contact a:hover{color:#1c1814;text-decoration:underline;text-underline-offset:3px}
-  .site-menu-contact .site-menu-cta{margin-bottom:.5rem;padding:0 1rem;border-radius:.7rem;background:var(--color-cta);color:var(--color-cta-text);font-weight:700}
-  .site-menu-contact .site-menu-cta:hover{background:var(--color-cta-hover);color:var(--color-cta-text);text-decoration:none}
+/* Scrolled: each item slides right into the hamburger, the one nearest it first. */
+.hm-header.is-collapsed .hm-bar{pointer-events:none}
+.hm-header.is-collapsed .hm-bar a{opacity:0;transform:translateX(calc(3rem + var(--i,0) * 5.5rem)) scale(.4);transition-delay:calc(var(--i,0) * 45ms)}
+.hm-header.is-collapsed .hm-btn{animation:hm-gulp .55s cubic-bezier(.3,1.4,.6,1) .18s both}
+@keyframes hm-gulp{0%{transform:scale(1)}40%{transform:scale(1.18)}100%{transform:scale(1)}}
+
+/* Hamburger: three lines, the middle one longer. Opening slides the outer two away and keeps the middle as the close mark. */
+.hm-btn{position:relative;width:48px;height:44px;margin-right:-6px;padding:0;border:0;border-radius:.6rem;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;overflow:hidden}
+.hm-btn span{position:absolute;right:6px;height:2px;border-radius:2px;background:#1c1814;transition:transform .45s cubic-bezier(.7,0,.2,1),opacity .35s ease,width .3s ease,background .2s ease .28s}
+.hm-btn span:nth-child(1){top:13px;width:24px}
+.hm-btn span:nth-child(2){top:21px;width:34px}
+.hm-btn span:nth-child(3){top:29px;width:24px}
+@media (hover:hover){.hm-btn:hover span{width:34px}}
+.hm-btn.open span{background:#f4f0e9}
+.hm-btn.open span:nth-child(2){width:34px}
+.hm-btn.open span:nth-child(1){transform:translateX(-40px);opacity:0}
+.hm-btn.open span:nth-child(3){transform:translateX(40px);opacity:0}
+.hm-btn:focus{outline:none}
+.hm-btn:focus-visible{outline:2px solid #b8482a;outline-offset:2px}
+
+/* Open menu: lift the header above the chat button and drop the glass blur, which would trap the fixed panel inside the bar. */
+.site-header.has-menu-open{z-index:1000;background:transparent!important;border-color:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.has-menu-open .nav-wrap>.brand{visibility:hidden}
+html.hm-locked,html.hm-locked body{overflow:hidden!important}
+
+.hm-panel{position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;padding:0 1.25rem calc(1.75rem + env(safe-area-inset-bottom));background:#1c1814;color:#f4f0e9;overflow-y:auto;visibility:hidden;transform:translate3d(0,-100%,0);transition:transform .5s cubic-bezier(.7,0,.84,0),visibility 0s .5s;will-change:transform}
+.hm-panel.show{visibility:visible;transform:none;transition:transform .78s cubic-bezier(.6,0,.12,1)}
+.hm-top{display:flex;align-items:center;width:100%;max-width:77.5rem;height:76px;margin:0 auto;flex:none}
+.hm-top .brand{color:#f4f0e9}
+.hm-header .hm-top .brand span{color:#e08a66}
+.hm-links{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;padding:1.5rem 0}
+.hm-links a{font-family:var(--font-heading);font-size:clamp(1.9rem,4.2vw,3.1rem);font-weight:600;line-height:1.3;letter-spacing:-.035em;color:#f4f0e9;text-decoration:none;transition:opacity .25s ease,color .2s ease}
+.hm-links a.active{color:#e08a66}
+.hm-links a:hover{color:#f4f0e9}
+@media (hover:hover){.hm-panel.show .hm-links:has(a:hover) a{opacity:.32}.hm-panel.show .hm-links:has(a:hover) a:hover{opacity:1}}
+.hm-panel.show .hm-links:has(a:focus-visible) a{opacity:.32}
+.hm-panel.show .hm-links a:focus-visible{opacity:1;outline:none;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.4rem}
+.hm-foot{display:flex;flex-direction:column;align-items:center;gap:1rem;flex:none}
+.hm-cta{display:inline-flex;align-items:center;justify-content:center;width:100%;max-width:20rem;min-height:3.25rem;padding:0 1.5rem;border-radius:999px;background:#b8482a;color:#fff;font-weight:700;font-size:.95rem;text-decoration:none}
+.hm-cta:hover{background:#c95434}
+.hm-contact{display:flex;gap:1.5rem}
+.hm-contact a{display:inline-flex;align-items:center;min-height:44px;color:#c9bcad;font-size:.85rem;text-decoration:none}
+.hm-contact a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.hm-panel.show .hm-top,.hm-panel.show .hm-links a,.hm-panel.show .hm-foot{animation:hm-fall .75s cubic-bezier(.3,1.35,.6,1) backwards}
+.hm-panel.show .hm-top{animation-delay:.34s}
+.hm-panel.show .hm-links a{animation-delay:calc(.4s + var(--i,0) * 55ms)}
+.hm-panel.show .hm-foot{animation-delay:.85s}
+@keyframes hm-fall{from{opacity:0;transform:translate3d(0,-56px,0)}to{opacity:1;transform:none}}
+
+/* Phone: no room for the bar, so it is logo + hamburger from the start (the bottom bar carries Book a call). */
+@media (max-width:767px){
+  .hm-bar{display:none}
+  .hm-top{height:72px}
 }
+@media (min-width:768px) and (max-width:1023px){.hm-bar{gap:1.25rem;font-size:.875rem}}
 
-/* Tablet: the bar has room for the CTA and Menu only. */
-@media (min-width:768px) and (max-width:1023px){
-  .site-header .desktop-nav{display:none}
+@media (prefers-reduced-motion:reduce){
+  .hm-bar a,.hm-btn span{transition:none}
+  .hm-header.is-collapsed .hm-btn{animation:none}
+  .hm-panel{transform:none;opacity:0;transition:opacity .2s ease,visibility 0s .2s}
+  .hm-panel.show{opacity:1;transition:opacity .2s ease}
+  .hm-panel.show .hm-top,.hm-panel.show .hm-links a,.hm-panel.show .hm-foot{animation:none}
 }
-
-@media (prefers-reduced-motion:reduce){.site-menu-panel{transition:none}}

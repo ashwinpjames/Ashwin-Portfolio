@@ -6,64 +6,60 @@ import { whatsappUrl } from '../../utils/contact.js'
 
 const calendlyUrl = 'https://calendly.com/ashwinjames-marketing/30min'
 
+// At the top of the page the bar shows three key links and Book a call. Once the visitor scrolls,
+// they slide right one by one and fold into the hamburger. The hamburger opens a full-screen
+// panel that drops from the top, with every page dropping in after it (same pattern as the Dear Us site).
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
   const scrolled = useScroll(24)
   const { pathname } = useLocation()
-  const headerRef = useRef(null)
+  const buttonRef = useRef(null)
 
   useEffect(() => {
     setMenuOpen(false)
   }, [pathname])
 
   useEffect(() => {
-    const onKeyDown = (event) => { if (event.key === 'Escape') setMenuOpen(false) }
-    const onPointerDown = (event) => { if (menuOpen && headerRef.current && !headerRef.current.contains(event.target)) setMenuOpen(false) }
+    document.documentElement.classList.toggle('hm-locked', menuOpen)
+    if (!menuOpen) return undefined
+    const onKeyDown = (event) => {
+      if (event.key !== 'Escape') return
+      setMenuOpen(false)
+      buttonRef.current?.focus()
+    }
     document.addEventListener('keydown', onKeyDown)
-    document.addEventListener('pointerdown', onPointerDown)
-    document.body.classList.toggle('menu-open', menuOpen)
-    return () => { document.removeEventListener('keydown', onKeyDown); document.removeEventListener('pointerdown', onPointerDown); document.body.classList.remove('menu-open') }
+    return () => { document.removeEventListener('keydown', onKeyDown); document.documentElement.classList.remove('hm-locked') }
   }, [menuOpen])
 
-  const headerClassName = ['site-header', scrolled ? 'is-scrolled' : '', menuOpen ? 'has-menu-open' : ''].filter(Boolean).join(' ')
+  const headerClassName = ['site-header', 'hm-header', scrolled ? 'is-scrolled is-collapsed' : '', menuOpen ? 'has-menu-open' : ''].filter(Boolean).join(' ')
   const linkClassName = ({ isActive }) => isActive ? 'active' : undefined
+  const close = () => setMenuOpen(false)
+  const collapsed = scrolled || undefined
 
-  return <header ref={headerRef} className={headerClassName}>
+  return <header className={headerClassName}>
     <div className="nav-wrap">
       <NavLink className="brand" to="/" aria-label="Ashwin James home">ASHWIN<span>.</span></NavLink>
-      <nav className="desktop-nav" aria-label="Primary navigation">{primaryNavigation.map((item) => <NavLink key={item.path} className={linkClassName} to={item.path}>{item.label}</NavLink>)}</nav>
-      <div className="nav-actions">
-        <a className="consultation-link" href={calendlyUrl} target="_blank" rel="noreferrer" data-cta="header-book">Book a call <span className="consultation-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M6 4H12V10" /></svg></span></a>
-        <button className="menu-button" type="button" aria-expanded={menuOpen} aria-controls="mobile-menu site-menu-panel" aria-label={menuOpen ? 'Close menu' : 'Open menu'} onClick={() => setMenuOpen((value) => !value)}><span className="menu-button-label" aria-hidden="true">Menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">{menuOpen ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}</svg></button>
+      <div className="hm-right">
+        <nav className="hm-bar" aria-label="Primary navigation" inert={collapsed}>
+          {primaryNavigation.map((item, index) => <NavLink key={item.path} className={linkClassName} to={item.path} style={{ '--i': primaryNavigation.length - index }}>{item.label}</NavLink>)}
+          <a className="hm-book" href={calendlyUrl} target="_blank" rel="noreferrer" data-cta="header-book" style={{ '--i': 0 }}>Book a call</a>
+        </nav>
+        <button ref={buttonRef} className={`hm-btn${menuOpen ? ' open' : ''}`} type="button" aria-expanded={menuOpen} aria-controls="site-menu" aria-label={menuOpen ? 'Close menu' : 'Open menu'} onClick={() => setMenuOpen((value) => !value)}><span /><span /><span /></button>
       </div>
     </div>
-    <div id="site-menu-panel" className={`site-menu-panel${menuOpen ? ' open' : ''}`} aria-hidden={!menuOpen} inert={!menuOpen}>
-      <nav className="site-menu-links" aria-label="Site menu">
-        <p className="site-menu-eyebrow">Pages</p>
-        {navigation.map((item) => <NavLink key={item.path} className={linkClassName} to={item.path} end={item.path === '/' || item.path === '/resources'}>{item.label}</NavLink>)}
-      </nav>
-      <div className="site-menu-contact">
-        <p className="site-menu-eyebrow">Get in touch</p>
-        <a className="site-menu-cta" href={calendlyUrl} target="_blank" rel="noreferrer">Book a 30 minute call</a>
-        <a href={whatsappUrl} target="_blank" rel="noreferrer">Message on WhatsApp</a>
-        <a href="mailto:ashwinjames2720@gmail.com">ashwinjames2720@gmail.com</a>
-        <a href="https://www.linkedin.com/in/ashwin-james" target="_blank" rel="noreferrer">LinkedIn</a>
+    <div id="site-menu" className={`hm-panel${menuOpen ? ' show' : ''}`} role="dialog" aria-modal="true" aria-label="Menu" aria-hidden={!menuOpen} inert={!menuOpen}>
+      <div className="hm-top">
+        <NavLink className="brand" to="/" aria-label="Ashwin James home" onClick={close}>ASHWIN<span>.</span></NavLink>
       </div>
-    </div>
-    <div id="mobile-menu" className={`mobile-menu${menuOpen ? ' open' : ''}`} aria-hidden={!menuOpen}>
-      <div className="mobile-menu-header">
-        <NavLink className="brand mobile-menu-brand" to="/" aria-label="Ashwin James home">ASHWIN<span>.</span></NavLink>
-        <button className="mobile-menu-close" type="button" aria-label="Close menu" onClick={() => setMenuOpen(false)}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg></button>
-      </div>
-      <nav className="mobile-menu-links" aria-label="Mobile navigation">
-        {navigation.map((item) => <NavLink key={item.path} className={linkClassName} to={item.path} end={item.path === '/'}>{item.label}</NavLink>)}
+      <nav className="hm-links" aria-label="All pages">
+        {navigation.map((item, index) => <NavLink key={item.path} className={linkClassName} to={item.path} end={item.path === '/' || item.path === '/resources'} style={{ '--i': index }} onClick={close}>{item.label}</NavLink>)}
       </nav>
-      <div className="mobile-menu-footer">
-        <a className="mobile-menu-email" href="mailto:ashwinjames2720@gmail.com">ASHWINJAMES2720@GMAIL.COM</a>
-        <a className="mobile-menu-cta" href={whatsappUrl} target="_blank" rel="noreferrer">↗ MESSAGE ON WHATSAPP</a>
-        <div className="mobile-menu-socials">
-          <a href="https://www.linkedin.com/in/ashwin-james" target="_blank" rel="noreferrer">↗ LINKEDIN</a>
-          <a href="mailto:ashwinjames2720@gmail.com">↗ EMAIL</a>
+      <div className="hm-foot">
+        <a className="hm-cta" href={calendlyUrl} target="_blank" rel="noreferrer" data-cta="menu-book">Book a 30 minute call</a>
+        <div className="hm-contact">
+          <a href={whatsappUrl} target="_blank" rel="noreferrer">WhatsApp</a>
+          <a href="mailto:ashwinjames2720@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/ashwin-james" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
       </div>
     </div>
