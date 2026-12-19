@@ -37,7 +37,7 @@ test('build provides a noindex 404 and does not rewrite unknown URLs to the home
   const html = fs.readFileSync('dist/404.html', 'utf8')
   assert.ok(html.includes('noindex,follow'))
   assert.ok(html.includes('This page took a wrong turn.'))
-  assert.ok(!html.includes('Growth Driven</span>'))
+  assert.ok(!html.includes('id="hh-title"'))
   assert.ok(!fs.existsSync('dist/services/performance-growth-marketing/index.html'))
 })
 
