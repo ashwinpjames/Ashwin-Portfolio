@@ -19,6 +19,9 @@
 
 /* Once the links have folded away the bar goes too: the logo and hamburger float over the page. */
 header.site-header.hm-header,header.site-header.hm-header.is-scrolled,header.site-header.hm-header .nav-wrap{transition:background .3s ease .2s,box-shadow .3s ease .2s,border-color .3s ease .2s}
+header.site-header.hm-header .nav-wrap{transition:background .3s ease .2s,box-shadow .3s ease .2s,border-color .3s ease .2s,max-width .6s cubic-bezier(.6,0,.2,1) .1s}
+/* Collapsed: the hamburger glides out to the viewport edge, in line with the chat and page buttons (1.25rem in). */
+header.site-header.hm-header.is-collapsed:not(.has-menu-open) .nav-wrap{max-width:100%}
 header.site-header.hm-header.is-collapsed,header.site-header.hm-header.is-collapsed .nav-wrap{background:transparent!important;border-color:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 header.site-header.hm-header.is-collapsed::before,header.site-header.hm-header.is-collapsed::after{display:none!important}
 /* Keep the click-through: only the logo and button take clicks while the bar is empty. */
@@ -27,10 +30,10 @@ header.site-header.hm-header.is-collapsed .hm-btn{pointer-events:auto}
 /* With no bar behind them, the logo would sit on top of page text, so it fades out and the hamburger gets its own small ivory disc. */
 .hm-header .nav-wrap>.brand{transition:opacity .3s ease,transform .45s cubic-bezier(.7,0,.2,1)}
 header.site-header.hm-header.is-collapsed .nav-wrap>.brand{opacity:0;transform:translateY(-8px);pointer-events:none}
-.hm-btn::before{content:'';position:absolute;inset:0;border-radius:999px;background:rgba(251,248,243,0.86);box-shadow:0 6px 20px rgba(28,24,20,0.12),inset 0 0 0 1px rgba(28,24,20,0.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transform:scale(.6);transition:opacity .3s ease .15s,transform .45s cubic-bezier(.3,1.4,.6,1) .15s}
+.hm-btn::before{content:'';position:absolute;inset:0;border-radius:999px;background:rgba(251,248,243,0.86);box-shadow:0 10px 28px rgba(28,24,20,0.18),0 2px 6px rgba(28,24,20,0.08),inset 0 0 0 1px rgba(28,24,20,0.07);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transform:scale(.6);transition:opacity .3s ease .15s,transform .45s cubic-bezier(.3,1.4,.6,1) .15s}
 .hm-header.is-collapsed:not(.has-menu-open) .hm-btn::before{opacity:1;transform:none}
 .hm-header.is-collapsed:not(.has-menu-open) .hm-btn{overflow:visible}
-.hm-header.is-collapsed .hm-btn{width:52px;height:52px;margin-right:-4px}
+.hm-header.is-collapsed .hm-btn{width:52px;height:52px;margin-right:0;border-radius:999px}
 .hm-header.is-collapsed .hm-btn span{right:13px}
 .hm-header.is-collapsed .hm-btn span:nth-child(1){top:18px;width:20px}
 .hm-header.is-collapsed .hm-btn span:nth-child(2){top:25px;width:26px}
@@ -85,6 +88,7 @@ html.hm-locked,html.hm-locked body{overflow:hidden!important}
 @media (max-width:767px){
   .hm-bar{display:none}
   .hm-top{height:72px}
+  header.site-header.hm-header.is-collapsed:not(.has-menu-open) .nav-wrap{padding-inline:.75rem!important}
 }
 @media (min-width:768px) and (max-width:1023px){.hm-bar{gap:1.25rem;font-size:.875rem}}
 
