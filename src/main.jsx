@@ -17,6 +17,7 @@ import './styles/homepage-hero-redesign.css'
 import './styles/ui-ux-refinement.css'
 import './styles/sitewide-type-scale.css'
 import './styles/header-compact.css'
+import './styles/stacked-sections.css'
 
 hydrateRoot(
   document.getElementById('root'),

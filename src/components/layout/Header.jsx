@@ -1,14 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
-import { navigation, primaryNavigation } from '../../data/navigation.js'
+import { navigation } from '../../data/navigation.js'
 import { useScroll } from '../../hooks/useScroll.js'
 import { whatsappUrl } from '../../utils/contact.js'
 
 const calendlyUrl = 'https://calendly.com/ashwinjames-marketing/30min'
 
-// At the top of the page the bar shows three key links and Book a call. Once the visitor scrolls,
-// they slide right one by one and fold into the hamburger. The hamburger opens a full-screen
-// panel that drops from the top, with every page dropping in after it (same pattern as the Dear Us site).
+// Desktop (1024px and up): the full bar with every page and Let's Talk, as before.
+// Phone and tablet: logo + hamburger; on scroll the logo fades and the hamburger floats on its own disc.
+// The hamburger opens a full-screen panel that drops from the top, with every page dropping in after it
+// (same pattern as the Dear Us site).
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
   const scrolled = useScroll(24)
@@ -34,16 +35,13 @@ export default function Header() {
   const headerClassName = ['site-header', 'hm-header', scrolled ? 'is-scrolled is-collapsed' : '', menuOpen ? 'has-menu-open' : ''].filter(Boolean).join(' ')
   const linkClassName = ({ isActive }) => isActive ? 'active' : undefined
   const close = () => setMenuOpen(false)
-  const collapsed = scrolled || undefined
 
   return <header className={headerClassName}>
     <div className="nav-wrap">
       <NavLink className="brand" to="/" aria-label="Ashwin James home">ASHWIN<span>.</span></NavLink>
+      <nav className="desktop-nav" aria-label="Primary navigation">{navigation.map((item) => <NavLink key={item.path} className={linkClassName} to={item.path} end={item.path === '/' || item.path === '/resources'}>{item.label}</NavLink>)}</nav>
       <div className="hm-right">
-        <nav className="hm-bar" aria-label="Primary navigation" inert={collapsed}>
-          {primaryNavigation.map((item, index) => <NavLink key={item.path} className={linkClassName} to={item.path} style={{ '--i': primaryNavigation.length - index }}>{item.label}</NavLink>)}
-          <a className="hm-book" href={calendlyUrl} target="_blank" rel="noreferrer" data-cta="header-book" style={{ '--i': 0 }}>Book a call</a>
-        </nav>
+        <a className="consultation-link" href={whatsappUrl} target="_blank" rel="noreferrer">Let’s Talk <span className="consultation-icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M6 4H12V10" /></svg></span></a>
         <button ref={buttonRef} className={`hm-btn${menuOpen ? ' open' : ''}`} type="button" aria-expanded={menuOpen} aria-controls="site-menu" aria-label={menuOpen ? 'Close menu' : 'Open menu'} onClick={() => setMenuOpen((value) => !value)}><span /><span /><span /></button>
       </div>
     </div>
