@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleCta } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/meta-ads-leads-no-sales.md?raw'
 
@@ -100,7 +101,7 @@ function MetricsGraphic() {
 export default function MetaAdsLeadsNoSalesBlog() {
 
 
-  const renderedArticle = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
+  const renderedArticle = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, '')).replace('<h2>1. ', '<h2 id="s1">1. ').replace('<h2>Conclusion', '<h2 id="conclusion">Conclusion')
   const [introAndOne, afterOne = ''] = renderedArticle.split('<h2>2. Why Cheap Leads')
   const [sectionTwo, afterTwo = ''] = afterOne.split('<h2>3. Your Lead Generation')
   const [sectionThree, afterThree = ''] = afterTwo.split('<h2>4. The Problem May Happen')
@@ -108,43 +109,19 @@ export default function MetaAdsLeadsNoSalesBlog() {
   const [sectionFive, afterFive = ''] = afterFour.split('<h2>6. How a Performance')
   const [sectionSix, sectionSeven = ''] = afterFive.split('<h2>7. How to Fix')
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Meta Ads"} title={"Why Your Meta Ads Are Generating Leads but Not Sales"} lede={"Meta Ads bringing in leads but not customers? A performance marketing specialist in UAE explains why cheap leads don't convert and how to fix it."} published="2026-09-09" readTime={"7 min read"} toc={[{"id": "s1", "label": "1. The Meta Ads \"Working\" Trap"}, {"id": "s2", "label": "2. Why Cheap Leads Don't Necessarily Become Customers"}, {"id": "s3", "label": "3. Your Lead Generation Process May Be Attracting the Wrong People"}, {"id": "s4", "label": "4. The Problem May Happen After the Lead Is Generated"}, {"id": "s5", "label": "5. Why Businesses Need to Measure the Full Funnel"}, {"id": "s6", "label": "6. How a Performance Marketing Specialist Diagnoses the Problem"}, {"id": "s7", "label": "7. How to Fix a Meta Ads Campaign That Generates Leads but No Sales"}, {"id": "conclusion", "label": "Conclusion"}]} cta={{ title: "Stop optimizing for cheap leads. Start optimizing for customers.", text: "See how performance marketing connects advertising, lead quality, CRM data and sales outcomes into one measurable acquisition system." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link></>} before={<div className="article-before"><FunnelGraphic /></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">META ADS · LEAD GENERATION · PERFORMANCE MARKETING</p>
-        <div className="pms-meta"><span>Meta Ads</span><span>•</span><span>7 min read</span><span>•</span><span>September 9, 2026</span></div>
-        <h1>Why Your Meta Ads Are Generating Leads but Not Sales</h1>
-        <p className="pms-lede">Meta Ads bringing in leads but not customers? A performance marketing specialist in UAE explains why cheap leads don't convert and how to fix it.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link></div>
-      </header>
-
-      <FunnelGraphic />
-
-      <div className="pms-content">
+    <div className="pms-content">
         <div dangerouslySetInnerHTML={{ __html: introAndOne }} />
         <CampaignComparison />
-        <div dangerouslySetInnerHTML={{ __html: `<h2>2. Why Cheap Leads${sectionTwo}` }} />
-        <div dangerouslySetInnerHTML={{ __html: `<h2>3. Your Lead Generation${sectionThree}` }} />
-        <div dangerouslySetInnerHTML={{ __html: `<h2>4. The Problem May Happen${sectionFour}` }} />
-      </div>
-
-      <div className="meta-sales-inline-visual"><ResponseGraphic /></div>
-
-      <div className="pms-content">
-        <div dangerouslySetInnerHTML={{ __html: `<h2>5. Why Businesses Need${sectionFive}` }} />
+        <div dangerouslySetInnerHTML={{ __html: `<h2 id="s2">2. Why Cheap Leads${sectionTwo}` }} />
+        <div dangerouslySetInnerHTML={{ __html: `<h2 id="s3">3. Your Lead Generation${sectionThree}` }} />
+        <div dangerouslySetInnerHTML={{ __html: `<h2 id="s4">4. The Problem May Happen${sectionFour}` }} />
+        <ArticleCta variant="mid" />
+        <div dangerouslySetInnerHTML={{ __html: `<h2 id="s5">5. Why Businesses Need${sectionFive}` }} />
         <MetricsGraphic />
-        <div dangerouslySetInnerHTML={{ __html: `<h2>6. How a Performance${sectionSix}` }} />
-        <div dangerouslySetInnerHTML={{ __html: `<h2>7. How to Fix${sectionSeven}` }} />
+        <div dangerouslySetInnerHTML={{ __html: `<h2 id="s6">6. How a Performance${sectionSix}` }} />
+        <div dangerouslySetInnerHTML={{ __html: `<h2 id="s7">7. How to Fix${sectionSeven}` }} />
       </div>
-
-      <footer className="pms-cta">
-        <span>PERFORMANCE MARKETING</span>
-        <h2>Stop optimizing for cheap leads. Start optimizing for customers.</h2>
-        <p>See how performance marketing connects advertising, lead quality, CRM data and sales outcomes into one measurable acquisition system.</p>
-        <div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Work with Ashwin</Link></div>
-      </footer>
-    </article>
-  </main>
+  </ArticleShell>
 }

@@ -64,6 +64,38 @@ export function LeadMagnetCard({ type = 'leadQuality' }) {
   </aside>
 }
 
+const plain = (value) => value.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim()
+const slugify = (value) => plain(value).toLowerCase().replace(/[^a-z0-9 ]/g, '').trim().replace(/\s+/g, '-')
+
+// Gives every second-level heading in article HTML an id, so the contents list can link to it.
+export function withHeadingIds(html = '') {
+  return html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, label) => `<h2 id="${slugify(label)}">${label}</h2>`)
+}
+
+// Headings in rendered article HTML, for the contents list.
+export function tocFromHtml(html = '') {
+  return [...withHeadingIds(html).matchAll(/<h2 id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map(([, id, label]) => ({ id, label: plain(label) }))
+}
+
+// Splits article HTML at the second-level heading nearest 40% of the way through.
+export function splitHtmlForCta(html = '') {
+  const starts = [...html.matchAll(/<h2[\s>]/g)].map((match) => match.index).filter((index) => index > 0)
+  if (!starts.length) return [html, '']
+  const target = html.length * 0.4
+  const cut = starts.reduce((best, index) => Math.abs(index - target) < Math.abs(best - target) ? index : best, starts[0])
+  return [html.slice(0, cut), html.slice(cut)]
+}
+
+// Article body from HTML, with the mid-article call to action placed between sections.
+export function ArticleHtml({ html, className }) {
+  const [first, rest] = splitHtmlForCta(withHeadingIds(html))
+  return <>
+    <div className={className} dangerouslySetInnerHTML={{ __html: first }} />
+    {rest && <ArticleCta variant="mid" />}
+    {rest && <div className={className} dangerouslySetInnerHTML={{ __html: rest }} />}
+  </>
+}
+
 function Toc({ items }) {
   if (!items?.length) return null
   const links = items.map((item) => <li key={item.id}><a href={`#${item.id}`}>{item.label}</a></li>)
@@ -94,12 +126,12 @@ function AuthorBox() {
   </section>
 }
 
-export default function ArticleShell({ category, title, lede, published, updated, readTime, toc, faq, service, leadMagnet, sources, cta, before, after, children }) {
+export default function ArticleShell({ category, title, lede, published, updated, readTime, toc, faq, service, leadMagnet, sources, cta, topics, crumb, before, after, children }) {
   const magnet = leadMagnet || pickLeadMagnet(`${category} ${title}`)
   const showUpdated = updated && updated !== published
   return <main className="pms-blog-page article-page">
     <article className="article-shell">
-      <nav className="article-breadcrumbs" aria-label="Breadcrumb"><ol><li><Link to="/">Home</Link></li><li><Link to="/blog">Blog</Link></li><li aria-current="page">{title}</li></ol></nav>
+      <nav className="article-breadcrumbs" aria-label="Breadcrumb"><ol><li><Link to="/">Home</Link></li><li><Link to="/blog">Blog</Link></li><li aria-current="page">{crumb || title}</li></ol></nav>
       <header className="article-hero">
         {category && <p className="article-kicker">{category}</p>}
         <h1>{title}</h1>
@@ -111,9 +143,10 @@ export default function ArticleShell({ category, title, lede, published, updated
             <p className="article-byline-meta">{published && <>Published <time dateTime={published}>{formatArticleDate(published)}</time></>}{showUpdated && <> · Updated <time dateTime={updated}>{formatArticleDate(updated)}</time></>}{readTime && <> · {readTime}</>}</p>
           </div>
         </div>
+        {topics && <div className="article-topics">{topics}</div>}
       </header>
       {before}
-      <div className="article-grid">
+      <div className={`article-grid${toc?.length ? '' : ' no-toc'}`}>
         <Toc items={toc} />
         <div className="article-body">
           {children}

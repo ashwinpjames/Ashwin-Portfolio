@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/roas-vs-roi.md?raw'
 
@@ -90,9 +91,6 @@ function MetricStrip() {
   return <section className="pms-metric-panel" aria-label="ROAS and ROI comparison"><div className="pms-section-label">THE METRIC LAYER</div><h2>Use the metric that matches the decision.</h2><div className="pms-metric-grid">{metrics.map(([label, title, text]) => <div className="pms-metric-card" key={label}><b>{label}</b><strong>{title}</strong><p>{text}</p></div>)}</div></section>
 }
 
-function FAQSection() {
-  return <section className="pms-faq" aria-labelledby="roas-vs-roi-faq"><div className="pms-section-label">FAQ</div><h2 id="roas-vs-roi-faq">Frequently asked questions</h2><div className="pms-faq-list">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><div><p>{answer}</p></div></details>)}</div></section>
-}
 
 export default function RoasVsRoiBlog() {
 
@@ -100,25 +98,9 @@ export default function RoasVsRoiBlog() {
   const cleanedMarkdown = articleMarkdown.replace(/cite[^]+/g, '').replace(/url[^]*/g, '')
   const renderedArticle = renderMarkdown(cleanedMarkdown.replace(/^# .+\n\n/, ''))
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Performance Marketing"} title={"ROAS vs ROI: What Is the Difference?"} lede={"Understand what ROAS and ROI actually measure, why the numbers can tell different stories, and how to use both metrics to make better advertising decisions."} published="2026-09-15" readTime={"12 min read"} toc={[{"id": "roas-vs-roi-the-short-answer", "label": "Short answer"}, {"id": "what-is-roas", "label": "What is ROAS?"}, {"id": "what-is-roi", "label": "What is ROI?"}, {"id": "why-roas-and-roi-can-tell-different-stories", "label": "Different stories"}, {"id": "advertising-roi-for-lead-generation-businesses", "label": "Lead generation"}, {"id": "should-you-report-both-roas-and-roi", "label": "Reporting both"}, {"id": "roas-vs-roi-and-incrementality", "label": "Incrementality"}, {"id": "conclusion-roas-vs-roi-is-really-about-the-decision", "label": "Conclusion"}]} faq={faq} cta={{ title: "Measure advertising in the language of the business.", text: "Use ROAS to understand media efficiency, ROI to understand economics, and downstream data to connect advertising activity with real business outcomes." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link><Link to="/blog/conversion-tracking-performance-marketing">Conversion Tracking</Link><Link to="/blog/customer-acquisition-cost-vs-cpl">Customer Acquisition Cost</Link></>} before={<div className="article-before"><MetricStrip /></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">PERFORMANCE MARKETING · ADVERTISING · ANALYTICS</p>
-        <div className="pms-meta"><span>Performance Marketing</span><span>•</span><span>12 min read</span><span>•</span><span>September 15, 2026</span></div>
-        <h1>ROAS vs ROI: What Is the Difference?</h1>
-        <p className="pms-lede">Understand what ROAS and ROI actually measure, why the numbers can tell different stories, and how to use both metrics to make better advertising decisions.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link><Link to="/blog/conversion-tracking-performance-marketing">Conversion Tracking</Link><Link to="/blog/customer-acquisition-cost-vs-cpl">Customer Acquisition Cost</Link></div>
-      </header>
-      <MetricStrip />
-      <div className="pms-article-grid">
-        <aside className="pms-toc"><span>ON THIS PAGE</span><a href="#roas-vs-roi-the-short-answer">Short answer</a><a href="#what-is-roas">What is ROAS?</a><a href="#what-is-roi">What is ROI?</a><a href="#why-roas-and-roi-can-tell-different-stories">Different stories</a><a href="#advertising-roi-for-lead-generation-businesses">Lead generation</a><a href="#should-you-report-both-roas-and-roi">Reporting both</a><a href="#roas-vs-roi-and-incrementality">Incrementality</a><a href="#conclusion-roas-vs-roi-is-really-about-the-decision">Conclusion</a></aside>
-        <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      </div>
-      <FAQSection />
-      <footer className="pms-cta"><span>ROAS VS ROI</span><h2>Measure advertising in the language of the business.</h2><p>Use ROAS to understand media efficiency, ROI to understand economics, and downstream data to connect advertising activity with real business outcomes.</p><div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-    </article>
-  </main>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

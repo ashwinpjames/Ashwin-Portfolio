@@ -21,12 +21,13 @@ export default function EditorialSections({ sections, startIndex = 0 }) {
   </section>)
 }
 
-export function EditorialNextSteps({ content }) {
+export function EditorialNextSteps({ content, compact = false }) {
   return <aside className="editorial-next" aria-label="Related guidance and next steps">
     {content.sources?.length > 0 && <><h2>Official references</h2><ul>{content.sources.map((source) => <li key={source.url}><a href={source.url}>{source.label}</a></li>)}</ul></>}
-    <h2>Put the framework into practice</h2>
+    {!compact && <><h2>Put the framework into practice</h2>
     <p><Link to={content.service}>Explore the relevant service</Link> or <Link to="/contact">{content.cta.toLowerCase()}</Link>.</p>
-    <p>Written by <Link to="/about">Ashwin James</Link>, a <Link to="/">performance marketing specialist</Link> based in Dubai.</p>
+    <p>Written by <Link to="/about">Ashwin James</Link>, a <Link to="/">performance marketing specialist</Link> based in Dubai.</p></>}
+    {compact && <h2>Related guides</h2>}
     <ul>{content.related.map((url) => <li key={url}><Link to={url}>{allRouteMeta[url]?.[0].replace(/ \| Ashwin James$/, '') || 'Related guidance'}</Link></li>)}</ul>
   </aside>
 }

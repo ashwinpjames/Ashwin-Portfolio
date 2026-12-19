@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import EditorialRefresh from '../components/blog/EditorialRefresh.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/google-ads-conversion-tracking.md?raw'
@@ -173,66 +174,20 @@ function ImplementationModel() {
   </section>
 }
 
-function FAQSection() {
-  return <section className="pms-faq" aria-labelledby="conversion-tracking-faq-heading">
-    <div className="pms-section-label">FAQ</div>
-    <h2 id="conversion-tracking-faq-heading">Frequently asked questions</h2>
-    <div className="pms-faq-list">
-      {faq.map(([question, answer]) => <details key={question}>
-        <summary>{question}<span aria-hidden="true">+</span></summary>
-        <div><p>{answer}</p></div>
-      </details>)}
-    </div>
-  </section>
-}
 
 export default function GoogleAdsConversionTrackingBlog() {
 
 
   const renderedArticle = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, '').replace(/\n## FAQ[\s\S]*$/, ''))
 
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Google Ads"} title={"Google Ads Conversion Tracking: What Businesses Need to Measure"} lede={"A practical guide to measuring the actions that matter, connecting Google Ads with GA4 and Google Tag Manager, and turning conversion data into better acquisition decisions."} published="2026-09-15" updated="2026-11-14" readTime={"14 min read"} toc={[{"id": "what-google-ads-conversion-tracking-actually-measures", "label": "What it measures"}, {"id": "the-conversion-actions-businesses-should-usually-measure", "label": "Conversion actions"}, {"id": "google-tag-manager-ga4-and-google-ads-what-each-tool-does", "label": "GTM, GA4 and Google Ads"}, {"id": "how-google-ads-conversion-tracking-works-technically", "label": "How it works"}, {"id": "google-tag-manager-implementation-the-practical-sequence", "label": "GTM implementation"}, {"id": "lead-quality-is-the-missing-layer-in-many-tracking-setups", "label": "Lead quality"}, {"id": "common-google-ads-conversion-tracking-mistakes", "label": "Common mistakes"}, {"id": "the-measurement-model-i-would-use-for-a-lead-generation-business", "label": "Measurement model"}]} faq={faq} cta={{ title: "Measure the business outcome, not just the event.", text: "Better tracking starts with a clear definition of value and ends with data that can explain which acquisition activity produces customers." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link>
+          <Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link>
+          <Link to="/resources/lead-quality-framework">Lead Quality Framework</Link></>} before={<div className="article-before"><TrackingFlow /></div>} after={<div className="article-after"><MeasurementCards />
+      <ImplementationModel />
+      
+      <EditorialRefresh slug="google-ads-conversion-tracking" /></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">GOOGLE ADS · CONVERSION TRACKING · ANALYTICS</p>
-        <div className="pms-meta"><span>Google Ads</span><span>•</span><span>14 min read</span><span>•</span><span>September 15, 2026</span></div>
-        <h1>Google Ads Conversion Tracking: What Businesses Need to Measure</h1>
-        <p className="pms-lede">A practical guide to measuring the actions that matter, connecting Google Ads with GA4 and Google Tag Manager, and turning conversion data into better acquisition decisions.</p>
-        <div className="pms-links">
-          <Link to="/services/performance-marketing-services">Performance Marketing</Link>
-          <Link to="/blog/performance-marketing-metrics">Performance Marketing Metrics</Link>
-          <Link to="/resources/lead-quality-framework">Lead Quality Framework</Link>
-        </div>
-      </header>
-      <TrackingFlow />
-      <div className="pms-article-grid">
-        <aside className="pms-toc">
-          <span>ON THIS PAGE</span>
-          <a href="#what-google-ads-conversion-tracking-actually-measures">What it measures</a>
-          <a href="#the-conversion-actions-businesses-should-usually-measure">Conversion actions</a>
-          <a href="#google-tag-manager-ga4-and-google-ads-what-each-tool-does">GTM, GA4 and Google Ads</a>
-          <a href="#how-google-ads-conversion-tracking-works-technically">How it works</a>
-          <a href="#google-tag-manager-implementation-the-practical-sequence">GTM implementation</a>
-          <a href="#lead-quality-is-the-missing-layer-in-many-tracking-setups">Lead quality</a>
-          <a href="#common-google-ads-conversion-tracking-mistakes">Common mistakes</a>
-          <a href="#the-measurement-model-i-would-use-for-a-lead-generation-business">Measurement model</a>
-          <a href="#conclusion">Conclusion</a>
-        </aside>
-        <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      </div>
-      <MeasurementCards />
-      <ImplementationModel />
-      <FAQSection />
-      <EditorialRefresh slug="google-ads-conversion-tracking" />
-<footer className="pms-cta">
-        <span>GOOGLE ADS CONVERSION TRACKING</span>
-        <h2>Measure the business outcome, not just the event.</h2>
-        <p>Better tracking starts with a clear definition of value and ends with data that can explain which acquisition activity produces customers.</p>
-        <div><Link to="/services/performance-marketing-services">Explore Performance Marketing</Link><Link to="/contact">Start a Conversation</Link></div>
-      </footer>
-    </article>
-  </main>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

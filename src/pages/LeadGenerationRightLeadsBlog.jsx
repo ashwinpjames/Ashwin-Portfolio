@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml, tocFromHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/lead-generation-right-leads.md?raw'
 
@@ -101,52 +102,15 @@ function VisualCard({ item }) {
   )
 }
 
-function FAQSection() {
-  return (
-    <section className="pms-faq" aria-labelledby="lead-quality-faq-heading">
-      <div className="lead-quality-faq-heading">
-        <span>FAQ</span>
-        <h2 id="lead-quality-faq-heading">Frequently asked questions</h2>
-        <p>Quick answers to the questions marketers ask most often about lead quality and qualification.</p>
-      </div>
-      <div className="pms-faq-list">
-        {faq.map(([question, answer]) => (
-          <details className="lead-quality-faq-item" key={question}>
-            <summary>{question}<span aria-hidden="true">+</span></summary>
-            <div className="lead-quality-faq-answer"><p>{answer}</p></div>
-          </details>
-        ))}
-      </div>
-    </section>
-  )
-}
 
 export default function LeadGenerationRightLeadsBlog() {
   const body = articleMarkdown.replace(/^# .+\n\n/, '').replace(/\n## FAQ[\s\S]*$/, '')
   const renderedArticle = renderMarkdown(body)
-  return <main className="pms-blog-page">
+  return <ArticleShell category={"Lead Gen"} title={"Lead Generation Is Not About More Leads. It's About the Right Leads."} lede={"Cheap leads aren't the same as good leads. Learn how targeting, creative, offer, and form design work together as a filtering system for lead quality."} published="2026-09-03" readTime={"9 min read"} toc={tocFromHtml(renderedArticle)} faq={faq} cta={{ title: "Do not optimize for the lead. Optimize for the opportunity.", text: "The campaign is doing its job when the right people raise their hand and the wrong ones self-select out before sales spends the time." }} topics={<><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link></>} before={<div className="article-before"><section className="lead-quality-visual-grid" aria-label="Lead quality visual summary">
+        {visuals.map(item => <VisualCard key={item.label} item={item} />)}
+      </section></div>}>
     <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
     <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-    <article className="pms-blog-shell">
-      <header className="pms-hero">
-        <Link to="/blog" className="pms-back">Back to all blogs</Link>
-        <p className="pms-eyebrow">LEAD GENERATION · PAID ADS · FUNNEL STRATEGY</p>
-        <div className="pms-meta"><span>Lead Gen</span><span>•</span><span>9 min read</span><span>•</span><span>September 3, 2026</span></div>
-        <h1>Lead Generation Is Not About More Leads. It's About the Right Leads.</h1>
-        <p className="pms-lede">Cheap leads aren't the same as good leads. Learn how targeting, creative, offer, and form design work together as a filtering system for lead quality.</p>
-        <div className="pms-links"><Link to="/services/performance-marketing-services">Performance Marketing</Link><Link to="/resources/lead-quality-framework">Lead Quality Framework</Link></div>
-      </header>
-      <section className="lead-quality-visual-grid" aria-label="Lead quality visual summary">
-        {visuals.map(item => <VisualCard key={item.label} item={item} />)}
-      </section>
-      <div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} />
-      <FAQSection />
-      <footer className="pms-cta">
-        <span>LEAD GENERATION</span>
-        <h2>Do not optimize for the lead. Optimize for the opportunity.</h2>
-        <p>The campaign is doing its job when the right people raise their hand and the wrong ones self-select out before sales spends the time.</p>
-        <div><Link to="/contact">Work with Ashwin</Link><Link to="/blog">Read more insights</Link></div>
-      </footer>
-    </article>
-  </main>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

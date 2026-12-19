@@ -84,3 +84,12 @@ body:has(.article-page) .blog-home-link-note,body:has(.article-page) .seo-author
   .article-breadcrumbs li{max-width:28ch}
 }
 @media(prefers-reduced-motion:reduce){.article-button,.article-faq summary span{transition:none}}
+.article-grid.no-toc{grid-template-columns:minmax(0,780px)}
+.article-topics{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.4rem}
+.article-topics a{padding:.45rem .75rem;border:1px solid var(--a-line);border-radius:999px;color:#c6cce0;text-decoration:none;font-size:.8rem}
+.article-topics a:hover{border-color:rgba(122,162,255,.5)}
+/* Keep the shell's boxes styled the same when they sit inside a post's own .pms-content. */
+.pms-content .article-cta h2,.pms-content .article-lead h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.4vw,1.75rem)}
+.pms-content .article-cta p,.pms-content .article-lead p{margin:0;color:var(--a-text);font-size:.98rem}
+.article-before,.article-after{margin:0 0 3rem}
+.article-topics span{padding:.45rem .75rem;border:1px solid var(--a-line);border-radius:999px;color:#c6cce0;font-size:.8rem}

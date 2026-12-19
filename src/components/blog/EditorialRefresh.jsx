@@ -8,6 +8,6 @@ export default function EditorialRefresh({ slug }) {
     <p className="editorial-update">Practical guide updated <time dateTime="2026-11-14">14 November 2026</time></p>
     <h2>{content.title}</h2>
     <EditorialSections sections={content.sections} />
-    <EditorialNextSteps content={content} />
+    <EditorialNextSteps content={content} compact />
   </section>
 }

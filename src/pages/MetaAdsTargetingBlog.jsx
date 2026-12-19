@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleHtml } from '../components/blog/ArticleShell.jsx'
 import { Link } from 'react-router-dom'
 import articleMarkdown from '../content/meta-ads-targeting.md?raw'
 
@@ -69,17 +70,13 @@ function ComparisonCards() {
   return <section className="pms-metric-panel" aria-label="Broad and detailed targeting comparison"><div className="pms-section-label">BROAD VS DETAILED</div><h2>The right audience setup depends on the decision you need to make.</h2><div className="pms-metric-grid">{items.map(([metric, label, text]) => <div className="pms-metric-card" key={metric}><b>{metric}</b><strong>{label}</strong><p>{text}</p></div>)}</div></section>
 }
 
-function FAQSection() { return <section className="pms-faq" aria-labelledby="meta-targeting-faq-heading"><div className="pms-section-label">FAQ</div><h2 id="meta-targeting-faq-heading">Frequently asked questions</h2><div className="pms-faq-list">{faq.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><div><p>{answer}</p></div></details>)}</div></section> }
-
 export default function MetaAdsTargetingBlog() {
 
   const renderedArticle = renderMarkdown(articleMarkdown.replace(/^# .+\n\n/, ''))
-  return <main className="pms-blog-page"><script type="application/ld+json">{JSON.stringify(articleSchema)}</script><script type="application/ld+json">{JSON.stringify(faqSchema)}</script><article className="pms-blog-shell">
-    <header className="pms-hero"><Link to="/blog" className="pms-back">Back to all blogs</Link><p className="pms-eyebrow">META ADS · TARGETING · AUDIENCE STRATEGY</p><div className="pms-meta"><span>Meta Ads</span><span>•</span><span>14 min read</span><span>•</span><span>September 15, 2026</span></div><h1>Meta Ads Targeting: Broad vs Detailed Targeting</h1><p className="pms-lede">A practical framework for deciding when broad targeting makes sense, when detailed targeting adds useful control and how to test both without confusing audience strategy with creative strategy.</p><div className="pms-links"><Link to="/services/meta-ads">Meta Ads</Link><Link to="/blog/meta-ads-campaign-structure">Campaign Structure</Link><Link to="/blog/creative-is-the-new-targeting">Creative Is the New Targeting</Link><Link to="/resources/meta-ads-launch-checklist">Meta Ads Launch Checklist</Link></div></header>
-    <TargetingFlow />
-    <ComparisonCards />
-    <div className="pms-article-grid"><aside className="pms-toc"><span>ON THIS PAGE</span><a href="#what-is-the-difference-between-broad-and-detailed-targeting">Broad vs detailed</a><a href="#why-the-broad-versus-detailed-debate-is-often-framed-incorrectly">The real question</a><a href="#when-broad-targeting-makes-sense">Broad targeting</a><a href="#when-detailed-targeting-makes-sense">Detailed targeting</a><a href="#the-real-role-of-creative-in-broad-targeting">Creative</a><a href="#how-to-compare-broad-and-detailed-targeting-properly">Testing</a><a href="#what-should-you-measure">Measurement</a><a href="#how-to-decide-between-broad-and-detailed-targeting">Decision framework</a><a href="#common-meta-ads-targeting-mistakes">Mistakes</a><a href="#conclusion">Conclusion</a></aside><div className="pms-content" dangerouslySetInnerHTML={{ __html: renderedArticle }} /></div>
-    <FAQSection />
-    <footer className="pms-cta"><span>META ADS TARGETING</span><h2>Make audience strategy a testable decision.</h2><p>Use real business constraints, meaningful audience hypotheses, strong creative and downstream quality data instead of adding targeting options for the sake of precision.</p><div><Link to="/services/meta-ads">Explore Meta Ads</Link><Link to="/contact">Start a Conversation</Link></div></footer>
-  </article></main>
+  return <ArticleShell category={"Meta Ads"} title={"Meta Ads Targeting: Broad vs Detailed Targeting"} lede={"A practical framework for deciding when broad targeting makes sense, when detailed targeting adds useful control and how to test both without confusing audience strategy with creative strategy."} published="2026-09-15" readTime={"14 min read"} toc={[{"id": "what-is-the-difference-between-broad-and-detailed-targeting", "label": "Broad vs detailed"}, {"id": "why-the-broad-versus-detailed-debate-is-often-framed-incorrectly", "label": "The real question"}, {"id": "when-broad-targeting-makes-sense", "label": "Broad targeting"}, {"id": "when-detailed-targeting-makes-sense", "label": "Detailed targeting"}, {"id": "the-real-role-of-creative-in-broad-targeting", "label": "Creative"}, {"id": "how-to-compare-broad-and-detailed-targeting-properly", "label": "Testing"}, {"id": "what-should-you-measure", "label": "Measurement"}, {"id": "how-to-decide-between-broad-and-detailed-targeting", "label": "Decision framework"}, {"id": "common-meta-ads-targeting-mistakes", "label": "Mistakes"}, {"id": "conclusion", "label": "Conclusion"}]} faq={faq} cta={{ title: "Make audience strategy a testable decision.", text: "Use real business constraints, meaningful audience hypotheses, strong creative and downstream quality data instead of adding targeting options for the sake of precision." }} topics={<><Link to="/services/meta-ads">Meta Ads</Link><Link to="/blog/meta-ads-campaign-structure">Campaign Structure</Link><Link to="/blog/creative-is-the-new-targeting">Creative Is the New Targeting</Link><Link to="/resources/meta-ads-launch-checklist">Meta Ads Launch Checklist</Link></>} before={<div className="article-before"><TargetingFlow />
+    <ComparisonCards /></div>}>
+    <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
+    <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+    <ArticleHtml html={renderedArticle} className="pms-content" />
+  </ArticleShell>
 }

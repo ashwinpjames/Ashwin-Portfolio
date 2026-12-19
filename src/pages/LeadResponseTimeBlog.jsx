@@ -1,3 +1,4 @@
+import ArticleShell, { ArticleCta } from '../components/blog/ArticleShell.jsx'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 
@@ -54,34 +55,34 @@ function LeadResponseChart() {
   </figure>
 }
 export default function LeadResponseTimeBlog(){
- return <main className="pms-blog-page"><script type="application/ld+json">{JSON.stringify(schema)}</script><article className="pms-blog-shell">
-  <header className="pms-hero"><Link to="/blog" className="pms-back">← All articles</Link><p className="pms-eyebrow">LEAD GENERATION / SALES OPERATIONS / CRM</p><p className="pms-meta"><time dateTime="2026-11-15">15 November 2026</time> · 8 min read</p><h1>Lead Response Time: How Fast Do Sales Leads Go Cold?</h1><p className="pms-lede">Generating an enquiry is only the beginning. A landmark Harvard Business Review analysis found a striking association between follow-up speed and the chance of reaching a decision maker. Explore the evidence, then learn how to measure your own lead response process.</p></header>
-  <LeadResponseChart/>
-  <div className="pms-content">
-    <h2>What the Harvard Business Review study actually found</h2>
+ return <ArticleShell toc={[{"id": "what-the-harvard-business-review-study-actually-found", "label": "What the Harvard Business Review study actually found"}, {"id": "why-response-time-matters-after-a-form-submission", "label": "Why response time matters after a form submission"}, {"id": "what-the-separate-responsetime-audit-revealed", "label": "What the separate response-time audit revealed"}, {"id": "how-to-measure-speed-to-lead-in-your-crm", "label": "How to measure speed to lead in your CRM"}, {"id": "build-a-practical-followup-workflow", "label": "Build a practical follow-up workflow"}, {"id": "a-measurement-example", "label": "A measurement example"}, {"id": "important-limitations-before-using-the-statistics", "label": "Important limitations before using the statistics"}, {"id": "frequently-asked-questions", "label": "Frequently asked questions"}, {"id": "final-takeaway", "label": "Final takeaway"}]} readTime="8 min read" category={"Lead Generation / Sales Operations / Crm"} title={"Lead Response Time: How Fast Do Sales Leads Go Cold?"} lede={"Generating an enquiry is only the beginning. A landmark Harvard Business Review analysis found a striking association between follow-up speed and the chance of reaching a decision maker. Explore the evidence, then learn how to measure your own lead response process."} published="2026-11-15" before={<div className="article-before"><LeadResponseChart/></div>}>
+    <script type="application/ld+json">{JSON.stringify(schema)}</script>
+    <div className="pms-content">
+    <h2 id="what-the-harvard-business-review-study-actually-found">What the Harvard Business Review study actually found</h2>
     <p>In <a href={SOURCE} target="_blank" rel="noopener noreferrer">The Short Life of Online Sales Leads</a> (March 2011), James B. Oldroyd, Kristina McElheran and David Elkington described research involving <strong>1.25 million online sales leads across 42 US companies</strong>: 29 business-to-consumer and 13 business-to-business organisations.</p>
     <p>Companies attempting contact within one hour were <strong>nearly seven times as likely to qualify a lead</strong> as those attempting contact even one hour later, and <strong>more than 60 times as likely</strong> as those waiting 24 hours or longer. The researchers defined qualification as a meaningful conversation with a key decision maker. These are relative comparisons, not lead-to-customer conversion rates.</p>
-    <h2>Why response time matters after a form submission</h2>
+    <h2 id="why-response-time-matters-after-a-form-submission">Why response time matters after a form submission</h2>
     <p>When someone submits a form after seeing a Meta Ad, clicking a Google Search Ad or reading a landing page, their intent is current. A delayed callback creates an avoidable gap between the moment they ask for help and the moment the business responds. But speed alone cannot rescue poor targeting, an irrelevant offer or a weak sales conversation.</p>
     <p>That distinction matters for <Link to="/">performance marketing specialists</Link>: advertising dashboards usually record the lead at submission, while the actual business outcome depends on what happens afterwards. Treat response time as a controllable part of the acquisition funnel, not as a substitute for lead quality.</p>
-    <h2>What the separate response-time audit revealed</h2>
+    <h2 id="what-the-separate-responsetime-audit-revealed">What the separate response-time audit revealed</h2>
     <p>The same HBR article also reported a separate audit of <strong>2,241 US companies</strong> using test web enquiries. Of those businesses, 37% responded within an hour, 16% within one to 24 hours, 24% after more than 24 hours and 23% did not respond. Among those that replied within 30 days, the average response time was 42 hours. These audit percentages should not be confused with the 1.25-million-lead qualification analysis.</p>
-    <h2>How to measure speed to lead in your CRM</h2>
+        <ArticleCta variant="mid" />
+    <h2 id="how-to-measure-speed-to-lead-in-your-crm">How to measure speed to lead in your CRM</h2>
     <ol><li><strong>Capture the lead-created timestamp.</strong> Preserve the original submission time and lead source, including campaign UTMs when available.</li><li><strong>Record the first human contact attempt.</strong> Distinguish an automated acknowledgement from a genuine call or relevant personal message.</li><li><strong>Calculate elapsed time.</strong> Compare first-attempt time minus submission time, and separately report in-hours versus after-hours enquiries.</li><li><strong>Segment by response window.</strong> Start with under 5 minutes, 5–15 minutes, 15–60 minutes, 1–24 hours and 24 hours or more. These are suggested operational buckets, not HBR's study categories.</li><li><strong>Compare downstream outcomes.</strong> Review valid-lead rate, contact rate, qualified rate, meeting attendance and customer conversion within comparable cohorts.</li></ol>
-    <h2>Build a practical follow-up workflow</h2>
+    <h2 id="build-a-practical-followup-workflow">Build a practical follow-up workflow</h2>
     <p>Connect your landing page or lead form to a CRM such as HubSpot. Assign each enquiry to an owner, notify the responsible person promptly and flag records with no first contact attempt after an agreed interval. Use an escalation rule when an owner is unavailable, and make sure follow-up attempts and outcomes are recorded consistently.</p>
     <p>For Meta Ads and Google Ads, preserve campaign identifiers alongside CRM statuses. This lets you distinguish campaigns that produce cheap but unreachable leads from campaigns that produce genuine sales conversations. For implementation details, see <Link to="/blog/crm-lead-tracking-paid-ads">how to connect paid ads with CRM data</Link> and <Link to="/blog/improve-lead-quality-connection-rates">ways to improve lead quality and connection rates</Link>.</p>
-    <h2>A measurement example</h2>
+    <h2 id="a-measurement-example">A measurement example</h2>
     <p>Suppose two campaigns each generate 100 leads. Campaign A costs less per lead, but many enquiries are contacted late. Campaign B costs more per lead, but receives prompt follow-up and produces more qualified conversations. Without CRM timestamps and qualification outcomes, the lower CPL may appear to win even when it contributes less to pipeline. This is a hypothetical example, not a result from the HBR study.</p>
-    <h2>Important limitations before using the statistics</h2>
+    <h2 id="important-limitations-before-using-the-statistics">Important limitations before using the statistics</h2>
     <p>The research was published in 2011 and examined US businesses. It predates today's widespread WhatsApp workflows, modern CRM automation and many current acquisition channels. The reported multipliers describe associations between response windows and lead qualification; they do not prove that changing response time alone causes the same uplift for every business. The chart intentionally uses an index, not invented conversion percentages.</p>
     <p>Use the study as a reason to investigate your own sales response process, then evaluate improvements using your own industry, audience, operating hours and CRM data.</p>
-    <h2>Frequently asked questions</h2>
+    <h2 id="frequently-asked-questions">Frequently asked questions</h2>
     {faq.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}
-    <h2>Final takeaway</h2>
+    <h2 id="final-takeaway">Final takeaway</h2>
     <p>Better lead generation does not end when someone clicks Submit. It connects relevant advertising, accurate tracking, timely human follow-up and measurable sales outcomes. If your business is investing in paid acquisition, response time deserves a place alongside CPL, lead quality and customer acquisition cost.</p>
-    <div className="pms-cta"><h2>Connect advertising performance with sales outcomes</h2><p>Explore a more complete approach to lead generation, CRM measurement and funnel optimisation.</p><Link to="/services/lead-generation">Explore lead generation services →</Link></div>
+    
     <p className="s2l-source"><strong>Original research:</strong> James B. Oldroyd, Kristina McElheran and David Elkington, <a href={SOURCE} target="_blank" rel="noopener noreferrer">The Short Life of Online Sales Leads</a>, Harvard Business Review, March 2011. Chart independently recreated as an educational interpretation of the cited comparisons.</p>
   </div>
- </article></main>
+  </ArticleShell>
 }
