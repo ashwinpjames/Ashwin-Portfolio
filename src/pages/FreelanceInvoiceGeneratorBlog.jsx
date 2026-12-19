@@ -70,7 +70,7 @@ function renderMarkdown(markdown) {
     if (cta) {
       const label = inlineMarkdown(cta[1])
       const href = escapeHtml(cta[2])
-      html.push(`<div style="text-align:center; margin:32px 0;"><a href="${href}" target="_blank" rel="noreferrer" style="display:inline-flex; align-items:center; justify-content:center; padding:14px 32px; background:linear-gradient(90deg,#5b6cff,#8a5cff); color:#ffffff; font-weight:700; text-decoration:none; border-radius:999px; font-family:inherit;">${label}</a></div>`)
+      html.push(`<div style="text-align:center; margin:32px 0;"><a href="${href}" target="_blank" rel="noreferrer" style="display:inline-flex; align-items:center; justify-content:center; padding:14px 32px; background:linear-gradient(90deg,#9a3c23,#9a3c23); color:#1c1814; font-weight:700; text-decoration:none; border-radius:999px; font-family:inherit;">${label}</a></div>`)
       i += 1
       continue
     }

@@ -13,8 +13,8 @@
 
   .menu-button:active {
     transform: scale(.95);
-    background: rgba(255,255,255,.06);
-    border-color: rgba(255,255,255,.08);
+    background: rgba(28,24,20,0.06);
+    border-color: rgba(28,24,20,0.08);
   }
 
   .mobile-menu {
@@ -27,12 +27,12 @@
 
   .mobile-menu a:active {
     transform: scale(.985);
-    background: rgba(255,255,255,.07);
+    background: rgba(28,24,20,0.07);
   }
 
   .mobile-consultation:active {
-    background: #eff6ff !important;
-    color: #050816 !important;
+    background: var(--color-cta) !important;
+    color: var(--color-cta-text) !important;
   }
 
   .mobile-action-bar a {
@@ -41,8 +41,8 @@
 
   .mobile-action-bar a:active {
     transform: scale(.97);
-    background: rgba(255,255,255,.16);
-    border-color: rgba(255,255,255,.2);
+    background: rgba(28,24,20,0.16);
+    border-color: rgba(28,24,20,0.2);
   }
 }
 
@@ -56,7 +56,7 @@
 
 /* Phone bar: "Book a call" is the main action, WhatsApp sits beside it. */
 .mobile-action-bar a.is-primary {
-  background: #ffffff !important;
-  border-color: #ffffff !important;
-  color: #080d1b !important;
+  background: #1c1814 !important;
+  border-color: #1c1814 !important;
+  color: #f2ede4 !important;
 }

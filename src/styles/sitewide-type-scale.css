@@ -229,6 +229,6 @@ main .about-preview .about-signature-link img { display: block; }
   main .about-preview .about-signature-link:hover { opacity: .82; transform: translateY(-2px); }
 }
 main .about-preview .about-signature-link:focus-visible {
-  outline: 3px solid #93c5fd;
+  outline: 3px solid #9a3c23;
   outline-offset: 4px;
 }

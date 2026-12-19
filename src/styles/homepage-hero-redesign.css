@@ -4,18 +4,18 @@
   min-height: 100svh;
   padding: 8.5rem 0 6.2rem;
   background:
-    radial-gradient(42rem 34rem at 0% 8%, rgba(25, 91, 255, .42), transparent 72%),
-    radial-gradient(38rem 34rem at 100% 23%, rgba(126, 35, 225, .34), transparent 70%),
-    radial-gradient(46rem 22rem at 50% 100%, rgba(15, 83, 201, .28), transparent 76%),
-    #060b19;
+    radial-gradient(42rem 34rem at 0% 8%, rgba(166,65,38,0.42), transparent 72%),
+    radial-gradient(38rem 34rem at 100% 23%, rgba(157,61,36,0.34), transparent 70%),
+    radial-gradient(46rem 22rem at 50% 100%, rgba(135,53,31,0.28), transparent 76%),
+    #f3eee7;
 }
 .home-hero-grid {
   opacity: .7;
   background-size: 49px 49px;
   background-image:
-    linear-gradient(rgba(148, 163, 184, .055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(148, 163, 184, .055) 1px, transparent 1px);
-  mask-image: linear-gradient(to bottom, #000 0%, rgba(0,0,0,.8) 72%, transparent 100%);
+    linear-gradient(rgba(109,93,78,0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(109,93,78,0.055) 1px, transparent 1px);
+  mask-image: linear-gradient(to bottom, #f6f2eb 0%, rgba(246,242,235,0.8) 72%, transparent 100%);
 }
 .home-hero-glow {
   position: absolute;
@@ -23,8 +23,8 @@
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 8% 80%, rgba(34, 57, 255, .2), transparent 34%),
-    radial-gradient(ellipse at 90% 10%, rgba(147, 51, 234, .15), transparent 36%);
+    radial-gradient(ellipse at 8% 80%, rgba(171,67,39,0.2), transparent 34%),
+    radial-gradient(ellipse at 90% 10%, rgba(169,66,39,0.15), transparent 36%);
   filter: blur(36px);
 }
 .home-hero-content {
@@ -45,10 +45,10 @@
   border: 1px solid transparent;
   border-radius: 999px;
   background:
-    linear-gradient(rgba(8, 14, 32, .94), rgba(8, 14, 32, .94)) padding-box,
-    linear-gradient(105deg, #21c8ff, #9b65ff) border-box;
-  color: #e3eaff;
-  -webkit-text-fill-color: #e3eaff;
+    linear-gradient(rgba(241,235,225,0.94), rgba(241,235,225,0.94)) padding-box,
+    linear-gradient(105deg, #9a3c23, #9a3c23) border-box;
+  color: #28231d;
+  -webkit-text-fill-color: #28231d;
   font-size: .92rem;
   font-weight: 700;
   letter-spacing: -.015em;
@@ -58,7 +58,7 @@
 .home-hero .home-hero-title {
   max-width: 66rem;
   margin: 0 auto 1.65rem;
-  color: #f8fafc;
+  color: #201c17;
   font-family: Manrope, Inter, system-ui, sans-serif;
   font-size: clamp(3rem, 7.2vw, 6.15rem);
   font-weight: 800;
@@ -71,7 +71,7 @@
 }
 .home-hero-title .hero-title-accent {
   padding-bottom: .045em;
-  background: linear-gradient(95deg, #4294ff 3%, #657dff 52%, #a56cff 100%);
+  background: linear-gradient(95deg, #9a3c23 3%, #9a3c23 52%, #9a3c23 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -80,7 +80,7 @@
 .home-hero-copy {
   max-width: 56rem;
   margin: 0 auto;
-  color: #bac5d9;
+  color: #4c4136;
   font-size: clamp(1rem, 1.3vw, 1.18rem);
   line-height: 1.8;
   text-wrap: pretty;
@@ -101,24 +101,24 @@
   font-weight: 750;
 }
 .home-hero .home-button.primary {
-  border: 1px solid #2865ff;
-  background: #2865ff;
-  color: #fff;
-  box-shadow: 0 12px 32px rgba(37, 99, 235, .22);
+  border: 1px solid var(--color-cta);
+  background: var(--color-cta);
+  color: var(--color-cta-text);
+  box-shadow: 0 12px 32px rgba(162,64,37,0.22);
 }
 .home-hero .home-button.primary:hover {
-  border-color: #4d7dff;
-  background: #3974ff;
-  box-shadow: 0 14px 38px rgba(37, 99, 235, .3);
+  border-color: var(--color-cta-hover);
+  background: var(--color-cta-hover);
+  box-shadow: 0 14px 38px rgba(162,64,37,0.3);
 }
 .home-hero .home-button.secondary {
-  border: 1px solid rgba(135, 160, 205, .35);
-  background: rgba(8, 15, 33, .48) !important;
-  color: #f4f7ff !important;
+  border: 1px solid rgba(196,77,45,0.35);
+  background: rgba(240,234,225,0.48) !important;
+  color: #211c17 !important;
 }
 .home-hero .home-button.secondary:hover {
-  border-color: rgba(147, 171, 220, .65);
-  background: rgba(255, 255, 255, .06) !important;
+  border-color: rgba(208,82,49,0.65);
+  background: rgba(28,24,20,0.06) !important;
 }
 .home-hero .hero-proof {
   display: flex;
@@ -127,7 +127,7 @@
   flex-wrap: wrap;
   gap: .8rem .85rem;
   margin-top: 2.25rem;
-  color: #d1daec;
+  color: #393129;
   font-size: .82rem;
 }
 .home-hero .hero-proof span {
@@ -135,14 +135,14 @@
   align-items: center;
   gap: .45rem;
   padding: .65rem .95rem;
-  border: 1px solid rgba(130, 155, 204, .28);
+  border: 1px solid rgba(193,75,44,0.28);
   border-radius: 999px;
-  background: rgba(8, 15, 33, .38);
+  background: rgba(240,234,225,0.38);
   line-height: 1.25;
   white-space: nowrap;
 }
 .home-hero .hero-proof span::first-letter {
-  color: #22d3ee;
+  color: #9a3c23;
 }
 .home-hero .hero-platform-marquee {
   position: absolute;
@@ -153,13 +153,13 @@
   width: 100%;
 }
 .home-hero .platform-strip {
-  border-top: 1px solid rgba(148, 163, 184, .15);
+  border-top: 1px solid rgba(109,93,78,0.15);
   border-bottom: 0;
-  background: rgba(4, 8, 20, .3);
+  background: rgba(245,241,235,0.3);
   padding: 1.45rem 0 1.35rem;
 }
 .home-hero .platform-track-react span {
-  color: #71809e;
+  color: #6e5e4f;
   font-size: .78rem;
   letter-spacing: .075em;
 }
@@ -194,7 +194,7 @@
   border: 0;
   border-radius: 0;
   background: none;
-  color: #22d3ee;
+  color: #9a3c23;
   font-size: 1rem;
   font-style: normal;
   line-height: 1;
@@ -202,8 +202,8 @@
 
 /* Keep the keyword label visibly rendered and use the main headline as the page H1. */
 .home-hero p.home-eyebrow {
-  color: #e3eaff !important;
-  -webkit-text-fill-color: #e3eaff;
+  color: #28231d !important;
+  -webkit-text-fill-color: #28231d;
   opacity: 1;
   visibility: visible;
 }
@@ -211,8 +211,8 @@
   background: none;
   -webkit-background-clip: initial;
   background-clip: initial;
-  -webkit-text-fill-color: #f8fafc;
-  color: #f8fafc;
+  -webkit-text-fill-color: #201c17;
+  color: #201c17;
 }
 
 
@@ -376,7 +376,7 @@
 
 /* Improve visibility of content card outlines and neutral button borders. */
 :root {
-  --card-border-visible: rgba(255, 255, 255, 0.50);
+  --card-border-visible: rgba(28,24,20,0.72);
 }
 
 .problem-grid,
@@ -406,18 +406,18 @@
 }
 
 
-/* Homepage primary CTA: use a white filled button instead of blue. */
+/* Homepage primary CTA: use a #ffffff filled button instead of blue. */
 .home-hero .home-button.primary {
-  background: #ffffff !important;
-  border-color: #ffffff !important;
-  color: #080d1b !important;
-  box-shadow: 0 12px 32px rgba(255, 255, 255, 0.10) !important;
+  background: var(--color-cta) !important;
+  border-color: var(--color-cta) !important;
+  color: var(--color-cta-text) !important;
+  box-shadow: 0 12px 32px rgba(28,24,20,0.1) !important;
 }
 .home-hero .home-button.primary:hover {
-  background: #f1f5f9 !important;
-  border-color: #f1f5f9 !important;
-  color: #080d1b !important;
-  box-shadow: 0 14px 38px rgba(255, 255, 255, 0.15) !important;
+  background: var(--color-cta-hover) !important;
+  border-color: var(--color-cta-hover) !important;
+  color: var(--color-cta-text) !important;
+  box-shadow: 0 14px 38px rgba(28,24,20,0.15) !important;
 }
 
 
@@ -429,31 +429,31 @@
 }
 
 .home-hero .home-button.primary {
-  background: #ffffff !important;
-  border: 1px solid #ffffff !important;
-  color: #080d1b !important;
-  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.07) !important;
+  background: var(--color-cta) !important;
+  border: 1px solid var(--color-cta) !important;
+  color: var(--color-cta-text) !important;
+  box-shadow: 0 8px 24px rgba(28,24,20,0.07) !important;
 }
 
 .home-hero .home-button.primary:hover {
-  background: #f1f5f9 !important;
-  border-color: #f1f5f9 !important;
-  color: #080d1b !important;
-  box-shadow: 0 10px 28px rgba(255, 255, 255, 0.11) !important;
+  background: var(--color-cta-hover) !important;
+  border-color: var(--color-cta-hover) !important;
+  color: var(--color-cta-text) !important;
+  box-shadow: 0 10px 28px rgba(28,24,20,0.11) !important;
   transform: translateY(-1px);
 }
 
 .home-hero .home-button.secondary {
-  background: rgba(8, 13, 27, 0.42) !important;
-  border: 1px solid rgba(148, 163, 184, 0.38) !important;
-  color: #f1f5f9 !important;
+  background: rgba(242,237,228,0.42) !important;
+  border: 1px solid rgba(109,93,78,0.38) !important;
+  color: #25201a !important;
   box-shadow: none !important;
 }
 
 .home-hero .home-button.secondary:hover {
-  background: rgba(148, 163, 184, 0.08) !important;
-  border-color: rgba(203, 213, 225, 0.58) !important;
-  color: #ffffff !important;
+  background: rgba(109,93,78,0.08) !important;
+  border-color: rgba(65,55,46,0.58) !important;
+  color: #1c1814 !important;
   transform: translateY(-1px);
 }
 
@@ -694,7 +694,7 @@
 
 /* Use dark blue outlines for content cards and supporting buttons across the portfolio. */
 :root {
-  --card-border-visible: rgba(37, 99, 235, 0.55);
+  --card-border-visible: rgba(162,64,37,0.55);
 }
 
 .problem-grid,
@@ -726,7 +726,7 @@
 
 /* Harmonize card outlines with the portfolio's muted indigo and slate palette. */
 :root {
-  --card-border-visible: rgba(148, 163, 184, 0.28);
+  --card-border-visible: rgba(109,93,78,0.28);
 }
 
 .problem-grid,
@@ -783,8 +783,8 @@
   .resource-card:hover,
   .placeholder-shortcut:hover {
     transform: translateY(-3px);
-    border-color: rgba(148, 163, 184, 0.48) !important;
-    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.09);
+    border-color: rgba(109,93,78,0.48) !important;
+    box-shadow: 0 10px 28px rgba(236,228,215,0.09);
   }
 }
 
@@ -798,7 +798,7 @@
 .insight-card:focus-within,
 .resource-card:focus-within,
 .placeholder-shortcut:focus-within {
-  border-color: rgba(148, 163, 184, 0.48) !important;
+  border-color: rgba(109,93,78,0.48) !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

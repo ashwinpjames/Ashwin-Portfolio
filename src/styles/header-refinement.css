@@ -1,23 +1,23 @@
 /* Apple inspired navigation refinement: restrained elevation, clear hierarchy, and responsive micro interaction. */
 .site-header{transition:background .22s ease,border-color .22s ease,box-shadow .22s ease,backdrop-filter .22s ease}
-.site-header.is-scrolled{background:rgba(5,8,22,.82);border-bottom-color:rgba(255,255,255,.1);box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.site-header.is-scrolled{background:rgba(244,240,233,0.82);border-bottom-color:rgba(28,24,20,0.1);box-shadow:0 10px 30px rgba(0,0,0,0.12)}
 .brand{transition:transform .18s cubic-bezier(.2,0,0,1),color .18s ease}
 .brand:hover{transform:translateY(-1px)}
 .desktop-nav a{position:relative;padding:.35rem .1rem}
-.desktop-nav a::after{content:'';position:absolute;left:50%;right:50%;bottom:-.25rem;height:1px;background:#60a5fa;opacity:0;transition:left .18s ease,right .18s ease,opacity .18s ease}
+.desktop-nav a::after{content:'';position:absolute;left:50%;right:50%;bottom:-.25rem;height:1px;background:#9a3c23;opacity:0;transition:left .18s ease,right .18s ease,opacity .18s ease}
 .desktop-nav a:hover::after,.desktop-nav a.active::after{left:0;right:0;opacity:1}
-.desktop-nav a.active{color:#fff}
-.consultation-link{box-shadow:0 6px 18px rgba(255,255,255,.06);gap:.45rem}
-.consultation-icon{display:inline-flex!important;width:1.1rem;height:1.1rem;align-items:center;justify-content:center;border-radius:50%;background:#2563eb;color:#fff;transition:transform .22s cubic-bezier(.2,0,0,1),background .22s ease,box-shadow .22s ease}
+.desktop-nav a.active{color:#1c1814}
+.consultation-link{box-shadow:0 6px 18px rgba(28,24,20,0.06);gap:.45rem}
+.consultation-icon{display:inline-flex!important;width:1.1rem;height:1.1rem;align-items:center;justify-content:center;border-radius:50%;background:#9a3c23;color:#1c1814;transition:transform .22s cubic-bezier(.2,0,0,1),background .22s ease,box-shadow .22s ease}
 .consultation-icon svg{width:.68rem;height:.68rem;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .22s cubic-bezier(.2,0,0,1)}
-.consultation-link:hover .consultation-icon{transform:rotate(8deg) scale(1.12);background:#1d4ed8;box-shadow:0 4px 12px rgba(37,99,235,.3)}
+.consultation-link:hover .consultation-icon{transform:rotate(8deg) scale(1.12);background:var(--color-cta-hover);box-shadow:0 4px 12px rgba(162,64,37,0.3)}
 .consultation-link:hover .consultation-icon svg{transform:translate(1px,-1px)}
 .menu-button{transition:background .18s ease,transform .18s cubic-bezier(.2,0,0,1)}
-.menu-button:hover{background:rgba(255,255,255,.06)}
+.menu-button:hover{background:rgba(28,24,20,0.06)}
 .menu-button:active{transform:scale(.95)}
 .mobile-menu a{transition:background .18s ease,color .18s ease,transform .18s cubic-bezier(.2,0,0,1)}
 .mobile-menu a:hover{transform:translateX(2px)}
-.mobile-consultation:hover{transform:translateY(-1px)!important;background:#eff6ff!important}
+.mobile-consultation:hover{transform:translateY(-1px)!important;background:var(--color-cta-hover)!important}
 @media(prefers-reduced-motion:reduce){.brand,.desktop-nav a::after,.consultation-link,.consultation-icon,.consultation-icon svg,.menu-button,.mobile-menu a{transition:none}.brand:hover,.mobile-menu a:hover{transform:none}.consultation-link:hover .consultation-icon,.consultation-link:hover .consultation-icon svg{transform:none}}
 
 
@@ -77,7 +77,7 @@
     margin: 0 !important;
     padding: 0 1.35rem calc(1.5rem + env(safe-area-inset-bottom)) !important;
     overflow-y: auto !important;
-    background: #050505 !important;
+    background: #f6f2eb !important;
     border: 0 !important;
     border-radius: 0 !important;
     box-shadow: none !important;
@@ -106,7 +106,7 @@
   .mobile-menu .mobile-menu-brand {
     display: inline-flex !important;
     align-items: center !important;
-    color: #fff !important;
+    color: #1c1814 !important;
     font-size: 1.25rem !important;
     font-weight: 850 !important;
     letter-spacing: -.045em !important;
@@ -114,7 +114,7 @@
   }
 
   .mobile-menu .mobile-menu-brand span {
-    color: #fff !important;
+    color: #1c1814 !important;
   }
 
   .mobile-menu-close {
@@ -125,7 +125,7 @@
     padding: .35rem !important;
     border: 0 !important;
     background: transparent !important;
-    color: #fff !important;
+    color: #1c1814 !important;
     cursor: pointer !important;
   }
 
@@ -153,7 +153,7 @@
     border: 0 !important;
     border-radius: 0 !important;
     background: transparent !important;
-    color: rgba(255,255,255,.9) !important;
+    color: rgba(28,24,20,1) !important;
     font-size: .95rem !important;
     font-weight: 500 !important;
     line-height: 1.3 !important;
@@ -169,7 +169,7 @@
   }
 
   .mobile-menu nav > a.active:not(.mobile-consultation) {
-    color: #fff !important;
+    color: #1c1814 !important;
   }
 
   .mobile-menu .mobile-consultation {
@@ -180,10 +180,10 @@
     min-height: 3.4rem !important;
     margin: 3rem 0 0 !important;
     padding: .8rem 1rem !important;
-    border: 1px solid rgba(255,255,255,.22) !important;
+    border: 1px solid rgba(28,24,20,0.22) !important;
     border-radius: 999px !important;
     background: transparent !important;
-    color: #fff !important;
+    color: #1c1814 !important;
     font-size: .9rem !important;
     font-weight: 750 !important;
     letter-spacing: .02em !important;
@@ -207,7 +207,7 @@
     flex-direction: column !important;
     justify-content: flex-start !important;
     padding: 0 1rem calc(1.2rem + env(safe-area-inset-bottom)) !important;
-    background: rgba(3, 5, 7, .78) !important;
+    background: rgba(246,242,235,0.78) !important;
     -webkit-backdrop-filter: blur(14px) saturate(.8) !important;
     backdrop-filter: blur(14px) saturate(.8) !important;
   }
@@ -265,7 +265,7 @@
     min-height: 0 !important;
     padding: 0 !important;
     margin: 0 !important;
-    color: #f7f8fb !important;
+    color: #211d18 !important;
     font-size: clamp(2.55rem, 10.2vw, 3.65rem) !important;
     font-weight: 450 !important;
     line-height: 1.14 !important;
@@ -277,7 +277,7 @@
   }
 
   .mobile-menu nav.mobile-menu-links > a.active:not(.mobile-consultation) {
-    color: #fff !important;
+    color: #1c1814 !important;
   }
 
   .mobile-menu nav.mobile-menu-links > a::before,
@@ -293,13 +293,13 @@
     align-items: flex-start !important;
     gap: .55rem !important;
     padding: .7rem .1rem 0 !important;
-    color: rgba(255,255,255,.9) !important;
+    color: rgba(28,24,20,1) !important;
   }
 
   .mobile-menu-email,
   .mobile-menu-cta,
   .mobile-menu-socials a {
-    color: #f7f8fb !important;
+    color: #211d18 !important;
     font-size: .75rem !important;
     font-weight: 650 !important;
     letter-spacing: -.01em !important;
