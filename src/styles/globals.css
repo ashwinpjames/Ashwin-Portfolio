@@ -33,3 +33,5 @@ input[aria-invalid="true"],select[aria-invalid="true"],textarea[aria-invalid="tr
 .cl-primary-button,.services-cta-button{color:#fff!important}
 html body .cl-categories button.active,html body .cl-categories>button.active{color:#1c1814!important}
 .mobile-action-bar a.is-primary,.mobile-action-bar a[data-cta="mobile-book"]{background:var(--color-cta)!important;border-color:var(--color-cta)!important;color:#fff!important}
+/* The chat panel stays dark ink; its small print needs a lighter grey */
+.ai-chat-heading span,.ai-chat-privacy,.ai-chat-disclaimer{color:#b8a998!important}
