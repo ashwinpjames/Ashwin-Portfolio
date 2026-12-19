@@ -12,8 +12,8 @@ function RichText({ text }) {
   })
 }
 
-export default function EditorialSections({ sections }) {
-  return sections.map((section, index) => <section className="editorial-section" key={section.title} id={`practical-section-${index + 1}`}>
+export default function EditorialSections({ sections, startIndex = 0 }) {
+  return sections.map((section, index) => <section className="editorial-section" key={section.title} id={`practical-section-${startIndex + index + 1}`}>
     <h2>{section.title}</h2>
     {section.paragraphs.map((paragraph) => <p key={paragraph}><RichText text={paragraph} /></p>)}
     {section.items && <ul>{section.items.map((item) => <li key={item}><RichText text={item} /></li>)}</ul>}
