@@ -69,13 +69,15 @@
 .home-hero-title .hero-title-line {
   display: block;
 }
-.home-hero-title .hero-title-accent {
-  padding-bottom: .045em;
-  background: linear-gradient(95deg, #9a3c23 3%, #9a3c23 52%, #9a3c23 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
+/* Solid terracotta instead of a text-clipped gradient: background-clip:text
+   cut off the descenders (the g in "Marketing") under the tight line-height. */
+.home-hero-title .hero-title-accent,
+.home-hero-title .hero-title-accent .home-blur-word {
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  -webkit-text-fill-color: #9a3c23;
+  color: #9a3c23;
 }
 .home-hero-copy {
   max-width: 56rem;
