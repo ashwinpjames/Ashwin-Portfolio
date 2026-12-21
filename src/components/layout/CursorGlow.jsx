@@ -1,10 +1,17 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 
+// Moves the glow with a transform on its own element. Setting CSS variables on
+// <html> made the browser restyle the whole page on every mouse move, which is
+// what made desktop feel laggy.
 export default function CursorGlow() {
+  const glowRef = useRef(null)
+
   useEffect(() => {
     if (window.matchMedia('(pointer: coarse)').matches) return undefined
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
 
-    const root = document.documentElement
+    const glow = glowRef.current
+    if (!glow) return undefined
     let frame = 0
     let pending = null
 
@@ -13,16 +20,15 @@ export default function CursorGlow() {
       if (frame) return
       frame = window.requestAnimationFrame(() => {
         if (pending) {
-          root.style.setProperty('--cursor-x', `${pending.x}px`)
-          root.style.setProperty('--cursor-y', `${pending.y}px`)
-          root.classList.add('cursor-active')
+          glow.style.transform = `translate3d(${pending.x}px, ${pending.y}px, 0) translate(-50%, -50%)`
+          glow.classList.add('is-active')
         }
         pending = null
         frame = 0
       })
     }
 
-    const leave = () => root.classList.remove('cursor-active')
+    const leave = () => glow.classList.remove('is-active')
 
     window.addEventListener('pointermove', move, { passive: true })
     document.documentElement.addEventListener('mouseleave', leave)
@@ -30,10 +36,10 @@ export default function CursorGlow() {
     return () => {
       window.removeEventListener('pointermove', move)
       document.documentElement.removeEventListener('mouseleave', leave)
-      root.classList.remove('cursor-active')
+      glow.classList.remove('is-active')
       if (frame) window.cancelAnimationFrame(frame)
     }
   }, [])
 
-  return <div className="cursor-glow" aria-hidden="true" />
+  return <div ref={glowRef} className="cursor-glow" aria-hidden="true" />
 }

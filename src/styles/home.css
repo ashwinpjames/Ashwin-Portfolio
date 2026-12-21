@@ -28,7 +28,7 @@
 .insights-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.insight-card{padding:1.5rem;border:1px solid rgba(28,24,20,0.08);border-radius:1rem;transition:border-color .2s,background .2s}.insight-card:hover{border-color:rgba(28,24,20,0.2);background:rgba(28,24,20,0.02)}.insight-card>p{margin:0;color:#9a3c23;font-size:.75rem;font-weight:700}.insight-card h3{margin:1.5rem 0 .75rem;color:#1c1814;font-family:Manrope;font-size:1.2rem;line-height:1.4}.insight-card>span{display:block;color:#6d5d4e;font-size:.82rem;line-height:1.65}.insight-card>a{display:inline-block;margin-top:1.5rem;color:#302922;font-size:.78rem;font-weight:700;text-decoration:none}
 .resource-section{background:#f2ece4}.resource-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}.field-note{width:min(100%,22rem);justify-self:center;padding:.5rem;transform:rotate(-3deg);border:1px solid rgba(28,24,20,0.1);border-radius:1.25rem;background:linear-gradient(#e3d7c4,#efe9df);box-shadow:0 25px 70px rgba(0,0,0,0.4)}.field-note>div{padding:2rem;border:1px solid rgba(28,24,20,0.1);border-radius:.9rem;background:#f2ece4}.field-note p{margin:0;color:#9a3c23;font-size:.75rem;font-weight:800;letter-spacing:.2em}.field-note>div>span{display:block;width:3rem;height:1px;margin-top:4rem;background:#9a3c23}.field-note h3{margin:1.25rem 0;color:#1c1814;font-family:Manrope;font-size:1.9rem;line-height:1.05}.field-note small{display:block;color:#6d5d4e;font-size:.75rem;line-height:1.6}.field-note footer{display:flex;justify-content:space-between;margin-top:3.5rem;padding-top:1rem;border-top:1px solid rgba(28,24,20,0.08);color:#6d5d4e;font-size:.75rem;letter-spacing:.1em}.resource-copy{max-width:42rem;margin:1.25rem 0;color:#6d5d4e;line-height:1.8}.resource-grid form{display:flex;gap:.75rem;max-width:34rem;margin-top:1.5rem}.resource-grid input{min-width:0;flex:1;padding:.9rem 1rem;border:1px solid rgba(28,24,20,0.1);border-radius:.75rem;background:rgba(28,24,20,0.04);color:#1c1814;outline:none}.resource-grid input:focus{border-color:#9a3c23}.resource-grid form button{padding:.9rem 1rem;border:0;border-radius:.75rem;background:#1c1814;color:#f4f0e9;font-weight:700;cursor:pointer}.resource-message{margin-top:.75rem;color:#6d5d4e;font-size:.75rem}
 .home-cta{position:relative;overflow:hidden;padding:8rem 0;background:#f3eee7}.home-cta-glow{position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse at center,rgba(162,64,37,0.24),transparent 65%)}.home-cta-inner{position:relative;z-index:1;max-width:56rem;text-align:center}.home-cta h2{margin:0 0 1rem;font-family:Manrope;color:#201c17;font-size:clamp(2.5rem,6vw,4.5rem);line-height:1;letter-spacing:-.06em}.home-cta p:not(.home-eyebrow){max-width:42rem;margin:0 auto;color:#41372e;line-height:1.8}.home-cta-inner>small{display:block;margin-top:1rem;color:#6d5d4e;font-size:.75rem}
-.reveal-home{opacity:0;transform:translateY(18px);animation:reveal-home .65s ease forwards}@keyframes reveal-home{to{opacity:1;transform:none}}.home-hero .reveal-home:nth-child(1){animation-delay:.05s}.home-hero .reveal-home:nth-child(2){animation-delay:.1s}.home-hero .reveal-home:nth-child(3){animation-delay:.15s}.home-hero .reveal-home:nth-child(4){animation-delay:.2s}.home-hero .reveal-home:nth-child(5){animation-delay:.25s}
+.reveal-home{opacity:0;transform:translateY(12px);animation:reveal-home .45s ease forwards}@keyframes reveal-home{to{opacity:1;transform:none}}.home-hero .reveal-home:nth-child(1){animation-delay:.05s}.home-hero .reveal-home:nth-child(2){animation-delay:.1s}.home-hero .reveal-home:nth-child(3){animation-delay:.15s}.home-hero .reveal-home:nth-child(4){animation-delay:.2s}.home-hero .reveal-home:nth-child(5){animation-delay:.25s}
 @media (prefers-reduced-motion:reduce){.platform-track-react,.testimonial-track,.reveal-home{animation:none}.reveal-home{opacity:1;transform:none}}
 @media (max-width:1100px){.process-grid.six{grid-template-columns:repeat(3,1fr)}.services-grid.six{grid-template-columns:repeat(2,1fr)}.audience-grid,.approach-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){.problem-heading,.resource-grid,.about-preview-grid{grid-template-columns:1fr;gap:3rem}.problem-grid,.results-grid.six{grid-template-columns:repeat(2,1fr)}.result-card:nth-child(3n){border-right:1px solid rgba(28,24,20,0.08)}.result-card:nth-child(2n){border-right:0}.case-grid,.insights-grid{grid-template-columns:1fr}.faq-grid{grid-template-columns:1fr}.split-heading{grid-template-columns:1fr;gap:1.25rem}.portrait-frame{max-width:24rem}.quote-card{right:-1rem}}
@@ -43,13 +43,14 @@
 .home-hero .home-title-blur-reveal .home-blur-word {
   display: inline-block;
   opacity: 0;
-  filter: blur(12px);
-  transform: translateY(16px);
-  animation: home-word-blur-in .85s cubic-bezier(.22,1,.36,1) forwards;
-  animation-delay: calc(.18s + var(--word-index) * .13s);
+  transform: translateY(10px);
+  /* No blur filter: blurring 6rem text every frame was the laggy part on desktop.
+     The whole headline now settles in about 0.7s instead of 1.55s. */
+  animation: home-word-blur-in .45s cubic-bezier(.22,1,.36,1) forwards;
+  animation-delay: calc(.05s + var(--word-index) * .05s);
 }
 @keyframes home-word-blur-in {
-  to { opacity: 1; filter: blur(0); transform: translateY(0); }
+  to { opacity: 1; transform: translateY(0); }
 }
 @media (prefers-reduced-motion: reduce) {
   .home-hero .home-title-blur-reveal .home-blur-word {
