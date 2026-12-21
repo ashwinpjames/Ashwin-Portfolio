@@ -1,0 +1,300 @@
+/* Bento footer: a CTA bar, a terracotta brand block, a links card and four contact tiles. */
+.site-footer.bento-footer {
+  margin-top: clamp(3rem, 6vw, 5rem);
+  border-top: 0;
+  padding: 0 0 clamp(1.25rem, 3vw, 2.5rem);
+  background: transparent;
+  color: var(--color-body);
+}
+
+.bento-footer .bf-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr);
+  gap: clamp(0.75rem, 1.4vw, 1.1rem);
+}
+
+.bento-footer .bf-card {
+  border-radius: 1.35rem;
+  background: var(--color-card);
+  text-decoration: none;
+}
+
+/* Row 1: call to action */
+.bento-footer .bf-cta {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: clamp(1.1rem, 2.2vw, 1.6rem) clamp(1.25rem, 2.6vw, 2.25rem);
+}
+.bento-footer .bf-cta-line {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.15rem, 2.1vw, 1.65rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+  text-wrap: balance;
+}
+.bento-footer .bf-cta-line span { color: #9a3c23; }
+.bento-footer .bf-cta-button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 48px;
+  padding: 0.8rem 1.3rem;
+  border-radius: 0.9rem;
+  background: var(--color-cta);
+  color: var(--color-cta-text);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: 0 10px 24px -10px rgba(184, 72, 42, 0.75);
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.bento-footer .bf-cta-button:hover {
+  background: var(--color-cta-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px -12px rgba(184, 72, 42, 0.85);
+}
+
+/* Row 2 left: brand block */
+.bento-footer .bf-brand {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: clamp(17rem, 28vw, 21rem);
+  padding: clamp(1.75rem, 3.5vw, 3rem);
+  overflow: hidden;
+  background: var(--color-cta);
+  color: #f7f2ea;
+  isolation: isolate;
+}
+.bento-footer .bf-brand::before {
+  /* Concentric arcs, echoing the reference's mark, in our ivory */
+  content: "";
+  position: absolute;
+  right: -5.5rem;
+  bottom: -5.5rem;
+  z-index: -1;
+  width: 15rem;
+  height: 15rem;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, transparent 0 1.6rem, rgba(247, 242, 234, 0.16) 1.6rem 1.9rem);
+}
+.bento-footer .bf-wordmark {
+  font-family: var(--font-heading);
+  font-size: clamp(3rem, 6.6vw, 5.4rem);
+  font-weight: 800;
+  line-height: 0.88;
+  letter-spacing: -0.065em;
+  color: #f7f2ea;
+}
+.bento-footer .bf-wordmark span { color: #1c1814; }
+.bento-footer .bf-wordmark-soft {
+  padding-left: clamp(1.5rem, 4vw, 3.4rem);
+  color: rgba(247, 242, 234, 0.55);
+  font-weight: 600;
+}
+.bento-footer .bf-signature {
+  position: absolute;
+  top: clamp(1rem, 2vw, 1.6rem);
+  right: clamp(1rem, 2vw, 1.6rem);
+  width: clamp(5.5rem, 10vw, 8rem);
+  height: auto;
+  opacity: 0.9;
+  filter: brightness(0) invert(96%) sepia(8%) saturate(300%);
+  transform: rotate(-6deg);
+}
+.bento-footer .bf-role {
+  margin-top: clamp(1.25rem, 2.5vw, 2rem);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #f7f2ea;
+}
+.bento-footer .bf-brand:hover .bf-wordmark span { color: #f7f2ea; }
+
+/* Row 2 right: links card */
+.bento-footer .bf-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: clamp(1.4rem, 2.6vw, 2rem);
+}
+.bento-footer .bf-badge {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 0.65rem;
+  background: #fbf8f3;
+  color: #9a3c23;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 1px 0 rgba(28, 24, 20, 0.06);
+  transition: transform 0.2s ease;
+}
+.bento-footer .bf-badge:hover { transform: translateY(-1px); }
+.bento-footer .bf-badge-stars { letter-spacing: 0.05em; color: var(--color-cta); font-size: 0.75rem; }
+
+.bento-footer .bf-links {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: auto;
+}
+.bento-footer .bf-main-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.6rem;
+}
+.bento-footer .bf-main-links a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-text);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.bento-footer .bf-service-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.1rem 1.1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(28, 24, 20, 0.1);
+}
+.bento-footer .bf-service-links h3 {
+  flex-basis: 100%;
+  margin: 0 0 0.2rem;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+.bento-footer .bf-service-links a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-body);
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.bento-footer .bf-main-links a:hover,
+.bento-footer .bf-service-links a:hover { color: #9a3c23; }
+
+.bento-footer .bf-legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  color: var(--color-muted);
+  font-size: 0.78rem;
+}
+.bento-footer .bf-legal-links { display: flex; gap: 1.25rem; }
+.bento-footer .bf-legal-links a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-text);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.bento-footer .bf-legal-links a:hover { color: #9a3c23; }
+
+/* Row 3: contact tiles */
+.bento-footer .bf-socials {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: inherit;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bento-footer .bf-social {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: clamp(5.5rem, 10vw, 7.5rem);
+  color: var(--color-cta);
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+.bento-footer .bf-social svg {
+  width: clamp(2.2rem, 4vw, 3.4rem);
+  height: auto;
+  transition: transform 0.25s ease;
+}
+.bento-footer .bf-social span {
+  position: absolute;
+  bottom: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: currentColor;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.bento-footer .bf-social:hover,
+.bento-footer .bf-social:focus-visible {
+  background: var(--color-cta);
+  color: #f7f2ea;
+}
+.bento-footer .bf-social:hover svg,
+.bento-footer .bf-social:focus-visible svg { transform: translateY(-6px); }
+.bento-footer .bf-social:hover span,
+.bento-footer .bf-social:focus-visible span { opacity: 1; transform: none; }
+
+.bento-footer a:focus-visible {
+  outline: 2px solid #9a3c23;
+  outline-offset: 3px;
+}
+
+@media (max-width: 860px) {
+  .bento-footer .bf-grid { grid-template-columns: minmax(0, 1fr); }
+  .bento-footer .bf-brand { min-height: 15rem; }
+}
+
+@media (max-width: 640px) {
+  .bento-footer .bf-grid { width: min(100% - 1.5rem, 36rem); }
+  .bento-footer .bf-cta { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .bento-footer .bf-cta-button { align-self: stretch; justify-content: center; }
+  .bento-footer .bf-card { border-radius: 1.1rem; }
+  .bento-footer .bf-main-links { gap: 0 1.25rem; }
+  .bento-footer .bf-legal { flex-direction: column; align-items: flex-start; }
+  .bento-footer .bf-socials { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .bento-footer .bf-social { height: 4.75rem; }
+  .bento-footer .bf-social svg { width: 1.9rem; }
+  .bento-footer .bf-social span { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bento-footer .bf-cta-button,
+  .bento-footer .bf-social,
+  .bento-footer .bf-social svg,
+  .bento-footer .bf-social span,
+  .bento-footer .bf-badge { transition: none; }
+  .bento-footer .bf-cta-button:hover,
+  .bento-footer .bf-social:hover svg,
+  .bento-footer .bf-badge:hover { transform: none; }
+}
