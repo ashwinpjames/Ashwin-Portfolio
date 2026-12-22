@@ -89,6 +89,3 @@ main > .home-cta {
 @media (min-width: 768px) {
   main > .home-cta h2 { font-size: clamp(2rem, min(4.2vw, 9svh), 4rem) !important; }
 }
-
-/* Keep "Performance Marketing" on one line in the platform strip on tablets. */
-main > .home-hero .platform-track-react span { white-space: nowrap; }
