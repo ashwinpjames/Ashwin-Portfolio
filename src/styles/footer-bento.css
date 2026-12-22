@@ -275,6 +275,12 @@
   .bento-footer .bf-brand { min-height: 15rem; }
 }
 
+/* Phones: the fixed Book a call / WhatsApp bar and the round chat button sit
+   over the last ~8.5rem of the screen, so leave that much room under the tiles. */
+@media (max-width: 767px) {
+  .site-footer.bento-footer { padding-bottom: calc(9rem + env(safe-area-inset-bottom)); }
+}
+
 @media (max-width: 640px) {
   .bento-footer .bf-grid { width: min(100% - 1.5rem, 36rem); }
   .bento-footer .bf-cta { flex-direction: column; align-items: flex-start; gap: 1rem; }
