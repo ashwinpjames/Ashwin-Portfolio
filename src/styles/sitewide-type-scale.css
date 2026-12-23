@@ -92,21 +92,22 @@ main .home-hero h1.home-eyebrow {
   width: fit-content;
   max-width: calc(100% - 1rem);
   margin: 0 auto 1.25rem;
-  padding: .55rem 1rem;
-  font-size: clamp(.75rem, .9vw, .875rem) !important;
+  padding: .5rem .75rem;
+  font-size: .75rem !important;
   font-weight: 400 !important;
   line-height: 1.4 !important;
-  letter-spacing: .025em !important;
+  letter-spacing: -.005em !important;
   text-align: center;
   white-space: normal;
 }
 @media (max-width: 767px) {
+  /* Wrapped text would stretch the pill to the full column, so cap it and split the lines evenly. */
   main .home-hero h1.home-eyebrow {
+    max-width: 15rem;
     margin-bottom: 1rem !important;
     padding: .5rem .8rem !important;
-    font-size: .75rem !important;
     line-height: 1.4 !important;
-    letter-spacing: .015em !important;
+    text-wrap: balance;
   }
 }
 
